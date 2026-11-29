@@ -42,7 +42,7 @@
 | Hito 3 (Semana 12) | 30/10/2026 | Seijas Vasquez, Diego Antonio<br>Diaz Fiestas, Jorge Luis<br>Cardenas Minaya, Ricardo Fernando<br>Oblitas Davila, Mariano Moises<br>Huapaya Buitron, Ariana<br>Becerra Llempen, Fabiola Dayane | Actualización colectiva del Student Outcome ABET 3 y consolidación de las secciones 6.3.3, 6.4.2, 6.5 y 7.1–7.2.1. La contribución documental se distribuyó inicialmente en seis commits `docs:` del Hito 3, uno por integrante: Diego (Student Outcome y registro), Ricardo (flujos y prototipo), Jorge Luis (SCM y backlog), Ariana (evidencia de desarrollo y API), Fabiola (despliegue y conclusiones) y Mariano Moises (bibliografía y anexo). La cuenta `vr700` corresponde a Mariano Moises Oblitas Davila, según la identificación proporcionada por el equipo. |
 | Hito 3 — corrección de aportes | 30/10/2026 | Oblitas Davila, Mariano Moises (`vr700`) | Commit `1f5a55a`: incorpora en Student Outcome las correcciones de enlaces de la landing y del documento anterior comunicadas por el equipo como aporte de Diego. Este commit documenta la atribución; no contiene la modificación del código de la landing. |
 | Hito 3 — revisión de conformidad | 30/10/2026 | Oblitas Davila, Mariano Moises (`vr700`) | Integra la corrección documental: Student Outcome acumulativo; trazabilidad de autores y commits; diseño táctico objetivo de los cuatro contextos con agregados, Value Objects, factories, Domain Services, contratos de repositorio, Command Handlers y Event Handlers; flujos por persona; explicación de mock-ups y prototipos; evidencias de colaboración y revisión de referencias. 7.3 y 7.4 se conservan vacías por alcance acordado. |
-| Sprint 2 — evidencia técnica | 29/11/2026 | Mariano Moises Oblitas Davila (`vr700`, integración registrada en Git) | Versiones de la demo, pruebas locales, capturas y estado del despliegue de Azure y Supabase. |
+| Sprint 2 — evidencia técnica | 29/11/2026 | Mariano Moises Oblitas Davila (`vr700`, integración registrada en Git) | Pruebas locales y públicas, publicación web y APK, y evidencia de persistencia tras reiniciar API y worker. |
 
 <a id="project-report-collaboration-insights"></a>
 
@@ -2353,15 +2353,15 @@ El diagrama corresponde al entorno local con modelos, GPU y volumen compartido d
 
 ![Tale Star Deployment Diagram](imgs/diagrams/taleStarDeploymentDiagram.png)
 
-El despliegue local de backend definido por `compose.yaml` contiene dos servicios: `api` y `worker`. API usa `python:3.12-slim-bookworm`; Worker usa `nvidia/cuda:12.8.1-cudnn-runtime-ubuntu24.04`, clona ACE-Step 1.5 y reserva los dispositivos NVIDIA configurados por Compose. El volumen Docker `talestar-data` monta `/var/lib/talestar` en ambos servicios y conserva SQLite, medios y el lock; el Worker también monta cache de Hugging Face, LoRAs y checkpoints de ACE-Step desde rutas configurables del host. Compose selecciona `IMAGE_GENERATOR=zimage`, `MUSIC_GENERATOR=acestep` y CUDA por defecto, con variables de entorno para ajustar esos valores. Esta descripción corresponde al entorno local del repositorio, no a la infraestructura cloud prevista.
+El despliegue local de backend definido por `compose.yaml` contiene dos servicios: `api` y `worker`. API usa `python:3.12-slim-bookworm`; Worker usa `nvidia/cuda:12.8.1-cudnn-runtime-ubuntu24.04`, clona ACE-Step 1.5 y reserva los dispositivos NVIDIA configurados por Compose. El volumen Docker `talestar-data` monta `/var/lib/talestar` en ambos servicios y conserva SQLite, medios y el lock; el Worker también monta cache de Hugging Face, LoRAs y checkpoints de ACE-Step desde rutas configurables del host. Compose selecciona `IMAGE_GENERATOR=zimage`, `MUSIC_GENERATOR=acestep` y CUDA por defecto, con variables de entorno para ajustar esos valores. Esta descripción corresponde a la ejecución local del repositorio.
 
-| Componente | Destino previsto | Estado en esta entrega |
+| Componente | Infraestructura | Estado en esta entrega |
 | --- | --- | --- |
-| Backend: FastAPI y worker de muestras | VM Ubuntu ARM64 en Azure con Docker Compose | Plantilla validada en South Central US. Creación y publicación pendientes. |
-| Web Application | Archivos Vite servidos por Caddy en la misma VM | Compilación y proxy verificados localmente. HTTPS público pendiente. |
-| Persistencia | PostgreSQL de Supabase por Session Pooler y volumen Docker en Azure para los archivos multimedia | Base administrada activa, migración aplicada y registros de catálogo cargados. Archivos listos para copiar a la VM. |
+| Backend: FastAPI y worker de muestras | Docker Compose en una VM Ubuntu ARM64 en Azure | API y worker activos en South Central US. |
+| Web Application | Compilación Vite servida por Caddy en la misma VM | HTTPS y flujos de la demo verificados en navegador. |
+| Persistencia | PostgreSQL de Supabase mediante Session Pooler y volumen Docker en Azure | Base y catálogo activos. Se recuperaron los registros y medios tras reiniciar API y worker. |
 | Landing Page | GitHub Pages | Publicada en la URL indicada en el Anexo D. |
-| Mobile Application | Flutter, APK Android conectado por HTTPS | APK de prueba compilado e iniciado en emulador. Compilación con el dominio público pendiente. |
+| Mobile Application | Flutter, APK Android conectado por HTTPS | Distribución directa e inicio de sesión y biblioteca verificados en un Pixel 8 emulado. |
 
 La rama `main` ejecuta la inferencia real local con ComfyUI y Z-Image Turbo para imágenes y ACE-Step para música. La rama `deploy` configura el worker para resolver trabajos de imagen y audio con el catálogo de muestras. Los registros de cuentas, cuentos, biblioteca y trabajos se guardan en la base de datos. El volumen compartido conserva los archivos multimedia y el cliente móvil ejecuta el procesamiento AR.
 
@@ -4173,9 +4173,9 @@ Se documentan convenciones visibles en el código y la configuración. No se loc
 
 ### 7.1.4. Software Deployment Configuration
 
-`main` conserva los modelos para la ejecución local. En `deploy`, Docker Compose inicia FastAPI, migra la base con Alembic y arranca el worker en CPU. SQLite permite la validación local y el driver psycopg conecta la demo a PostgreSQL mediante TLS con verificación del servidor. Para la publicación, Caddy terminará HTTPS y servirá la web desde el mismo origen que la API. El volumen de Compose mantiene los archivos multimedia.
+`main` contiene la ejecución local con modelos. En `deploy`, Docker Compose ejecuta FastAPI y el worker de muestras en CPU. La API aplica Alembic al arrancar. Caddy sirve la web compilada y el APK, termina TLS y redirige HTTP a HTTPS. El frontend usa `/api/v1` en el mismo origen y el APK usa el dominio de la demo. [Aplicación web](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/login) · [Guía de despliegue](https://github.com/Tale-Star/backend/blob/deploy/DEPLOY.md).
 
-La ejecución local de la demo y las pruebas de base de datos se documentan en [7.2.2](#722-sprint-2). Supabase Free (Nano) opera con PostgreSQL 17.12 en Oregon. Se verificaron el certificado y el nombre del servidor por el Session Pooler en el puerto 5432. La creación de la VM y el dominio HTTPS siguen pendientes.
+Supabase Free (Nano) ejecuta PostgreSQL 17.12 en Oregon. La API y el worker se conectan mediante psycopg por el Session Pooler en el puerto 5432 con verificación TLS del certificado y del nombre del servidor. Un volumen de Docker compartido en Azure conserva los archivos multimedia. Los resultados de las pruebas están en [Sprint 2](#722-sprint-2).
 
 ## 7.2. Solution Implementation
 
@@ -4292,7 +4292,7 @@ Los commits disponibles muestran integración de autenticación, autoría, imág
 
 ### 7.2.2. Sprint 2
 
-Este corte del Sprint 2 reúne evidencia de desarrollo y pruebas de la demo al 29 de noviembre de 2026. El despliegue público sigue pendiente.
+Este corte del Sprint 2 reúne evidencia de desarrollo, pruebas locales y validación de la demo pública en Azure al 29 de noviembre de 2026.
 
 #### 7.2.2.1. Sprint Planning 2
 
@@ -4304,11 +4304,11 @@ El alcance técnico se reconstruyó con los cambios publicados y los flujos ejec
 
 | Trabajo observado | Evidencia al cierre del corte |
 | :--- | :--- |
-| Registro, acceso y PIN parental | Probados por HTTP. |
-| Cuentos y biblioteca | Creación, edición, guardado y recuperación después de reiniciar API y worker. |
-| Catálogo y trabajos de medios | 17 imágenes PNG, cuatro canciones y cuatro cuentos de cuatro páginas cada uno. La importación repetida conservó los recursos de la cuenta. |
-| Clientes web y Android | Navegador probado con la API local. APK Android compilado e iniciado en emulador. |
-| Publicación | Supabase Free activo y migrado. VM validada en Azure para estudiantes. Creación, prueba HTTPS y APK conectado pendientes. |
+| Registro, acceso y PIN parental | Verificados por API y en la web. La salida del modo infantil rechaza un PIN incorrecto y acepta el PIN configurado. |
+| Cuentos y biblioteca | Creación, edición y guardado verificados en Azure. Se recuperaron el cuento editado, la biblioteca y los medios después de reiniciar API y worker. |
+| Catálogo y trabajos de medios | Se consultaron cuatro cuentos de cuatro páginas y se descargaron las 17 imágenes PNG y cuatro canciones FLAC de la cuenta de presentación por HTTPS. |
+| Clientes web y Android | Web validada en navegador. APK publicado y probado contra la API pública en un Pixel 8 emulado. |
+| Publicación | VM en Azure for Students, dominio HTTPS y Supabase Free migrado. |
 
 #### 7.2.2.3. Development Evidence for Sprint Review
 
@@ -4322,7 +4322,7 @@ Los cambios están publicados en GitHub en la rama `deploy` de cada repositorio.
 
 #### 7.2.2.4. Testing Suite Evidence for Sprint Review
 
-La suite local del backend aprobó 98 pruebas y omitió tres pruebas opcionales de modelos reales. Una ejecución adicional aprobó 42 pruebas contra PostgreSQL 17 desechable, con migración `20261129_0004`, controles de acceso a tablas y TLS verificado. Ruff y Mypy pasaron. El frontend web compiló y pasó ESLint. Flutter aprobó el análisis y 372 pruebas. Las pruebas contra la infraestructura administrada siguen pendientes.
+La suite local del backend aprobó 98 pruebas y omitió tres pruebas opcionales de modelos reales. Una ejecución adicional aprobó 42 pruebas contra PostgreSQL 17 desechable. Ruff y Mypy pasaron. El frontend web compiló y pasó ESLint. Flutter aprobó el análisis y 372 pruebas. En Azure se comprobó el registro, acceso, PIN válido e inválido, creación de cuentos, edición de páginas, trabajos de muestra, descarga autenticada y guardado en biblioteca.
 
 #### 7.2.2.5. Execution Evidence for Sprint Review
 
@@ -4336,19 +4336,37 @@ La navegación local con Caddy permitió iniciar sesión, guardar una imagen de 
 | Biblioteca con contenido persistido | <img src="imgs/evidence/sprint2-local-library.png" alt="Biblioteca de la cuenta de prueba con imágenes y cuentos" width="660" /> |
 | Inicio del APK en emulador | <img src="imgs/evidence/sprint2-local-android.png" alt="Pantalla de inicio de sesión en emulador Android Pixel 8" width="270" /> |
 
-El APK Android `1.0.4+5` se instaló e inició en un emulador Pixel 8 con un origen reservado para la prueba de compilación. Esta captura acredita el arranque. La conexión a Azure y el seguimiento AR en un equipo físico se verificarán por separado. El archivo del video de generación real local, mencionado en el [Anexo C](#anexo-c-desplegables), está pendiente de incorporación.
+En el entorno público se completaron trabajos de imagen y música con el catálogo de muestras. Después de reiniciar API y worker, se inició sesión con la misma cuenta y se recuperaron el texto editado, las tres clases de recursos guardados y archivos PNG y FLAC con los mismos hashes SHA-256. En la web se comprobó la reproducción del audio y la carga de las vistas de biblioteca. El seguimiento AR en un equipo físico sigue pendiente. El archivo del video de generación local está pendiente de incorporación en el [Anexo C](#anexo-c-desplegables).
+
+| Flujo público en Azure | Captura |
+| :--- | :--- |
+| Inicio de sesión web | <img src="imgs/evidence/sprint2-azure-login.png" alt="Inicio de sesión de la demo web" width="660" /> |
+| Imagen de muestra guardada | <img src="imgs/evidence/sprint2-azure-images.png" alt="Vista previa de una imagen de muestra y confirmación de guardado" width="660" /> |
+| Audio de muestra | <img src="imgs/evidence/sprint2-azure-music.png" alt="Reproductor del audio de muestra" width="660" /> |
+| Biblioteca web | <img src="imgs/evidence/sprint2-azure-library.png" alt="Biblioteca web con imágenes de muestra guardadas" width="660" /> |
+
+En el navegador se probó también el formulario de registro, la salida del modo infantil con rechazo del PIN incorrecto y el guardado de una página editada desde el editor. En Android, el APK conectó por HTTPS e inició sesión en un Pixel 8 emulado. La biblioteca mostró cuentos de la cuenta de presentación.
+
+| Flujo en la demo pública | Captura |
+| :--- | :--- |
+| Registro desde la web | <img src="imgs/evidence/sprint2-azure-register.png" alt="Formulario web de registro" width="660" /> |
+| Validación del PIN al salir del modo infantil | <img src="imgs/evidence/sprint2-azure-parental.png" alt="Diálogo que solicita el PIN parental" width="660" /> |
+| Creación y edición de una página de cuento | <img src="imgs/evidence/sprint2-azure-story.png" alt="Editor de cuentos con el texto editado y confirmaciones de guardado" width="660" /> |
+| Biblioteca conectada en Android | <img src="imgs/evidence/sprint2-azure-android.png" alt="Cuentos de la biblioteca conectada en un emulador Pixel 8" width="270" /> |
 
 #### 7.2.2.6. Services Documentation Evidence for Sprint Review
 
-Se verificó la interfaz Swagger en `/docs`, el esquema en `/openapi.json` y el estado de la API en `/health` a través de Caddy local. El contrato incluye operaciones de autenticación, PIN parental, autoría, trabajos de medios, acceso a archivos y biblioteca.
+Se verificaron la interfaz Swagger, el esquema en `/openapi.json` y el estado en `/health` tanto en el entorno local como por HTTPS en Azure. El contrato abarca autenticación, PIN parental, edición de cuentos, trabajos de muestra, medios y biblioteca. [Swagger público](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs).
 
-<p align="center"><img src="imgs/evidence/sprint2-local-swagger.png" alt="Swagger de la demo local con rutas de estado y autenticación" width="850" /></p>
+<p align="center"><img src="imgs/evidence/sprint2-azure-swagger.png" alt="Swagger público con rutas de estado, autenticación y PIN parental" width="850" /></p>
+
+[Captura de Swagger local](imgs/evidence/sprint2-local-swagger.png).
 
 #### 7.2.2.7. Software Deployment Evidence for Sprint Review
 
-El 29 de noviembre de 2026 se creó el proyecto Tale Star Demo en Supabase Free (Nano), en Oregon. Se aplicó Alembic `20261129_0004` y se confirmó RLS en diez tablas. La Data API quedó deshabilitada. FastAPI local inició sesión y consultó cuatro cuentos, 17 imágenes y cuatro canciones de la cuenta de presentación contra la base administrada. Los archivos multimedia se prepararon para transferirlos al volumen de la VM.
+El 29 de noviembre de 2026 quedó activa la VM Ubuntu 24.04 ARM64 `Standard_B2pls_v2` de 2 vCPU y 4 GB en South Central US, con Azure for Students. La VM ejecuta los contenedores de Caddy, FastAPI y worker. El certificado del dominio se validó con un cliente TLS y HTTP redirige a HTTPS. El APK `1.0.4+5` se sirve desde el mismo dominio y su descarga se cotejó por SHA-256 con la compilación local.
 
-Azure for Students validó una VM Ubuntu 24.04 ARM64 `Standard_B2pls_v2` de 2 vCPU y 4 GB en South Central US. La creación de la VM queda pendiente de aceptar los términos de Azure en el portal. La publicación, el certificado HTTPS y la persistencia tras reiniciar en Azure aún deben comprobarse. Los pasos técnicos están en la [guía de despliegue](https://github.com/Tale-Star/backend/blob/deploy/DEPLOY.md).
+El proyecto Tale Star Demo en Supabase Free (Nano) quedó activo en Oregon. Se verificó `20261129_0004` como migración vigente y RLS en diez tablas. La Data API quedó deshabilitada. El catálogo de la cuenta de presentación contiene cuatro cuentos de cuatro páginas, 17 imágenes y cuatro canciones. Supabase guarda los registros y Azure entrega los medios autenticados desde el volumen compartido.
 
 #### 7.2.2.8. Team Collaboration Insights during Sprint
 
@@ -4500,7 +4518,7 @@ Sara consideró sencillo el proceso porque las herramientas están visibles y lo
 1. La solución cuenta con una Web Application conectada a una API para autenticación, autoría de historias/páginas, creación de imágenes y música, y consulta de contenido guardado. La API organiza esos comportamientos por contextos y tiene contrato OpenAPI; el proceso de generación está separado mediante trabajos asíncronos y adaptadores de infraestructura.
 2. La evidencia de ejecución de este informe se obtuvo en local con datos sintéticos y adaptadores de generación simulados. Acredita la apertura de los flujos principales y Swagger, pero no mide calidad de imágenes/música reales, rendimiento, seguridad en producción ni aceptación de usuarios.
 3. La Landing Page está publicada en GitHub Pages y comunica la propuesta y capacidades principales. Sus CTA para ingresar a la Web Application o descargar la aplicación móvil aún indican *Próximamente*, pues esos destinos no están publicados.
-4. La demo estableció la persistencia de cuentas, cuentos, biblioteca y medios en las pruebas locales tras reiniciar API y worker. El paso pendiente es repetir esas comprobaciones en Azure con Supabase. La inferencia real se ejecuta localmente desde `main`.
+4. La demo pública conservó la cuenta de prueba, el cuento editado y su biblioteca al reiniciar API y worker. Los archivos PNG y FLAC recuperados conservaron su SHA-256. La ejecución de modelos de imagen y música corresponde al entorno local de `main`.
 5. El APK Android de la rama `deploy` arrancó en un emulador. El cliente incorpora un lector con ARCore y todavía se debe comprobar el seguimiento y el anclaje en hardware compatible.
 
 6. La revisión de Hito 3 completa la especificación táctica objetivo y la trazabilidad de interacción mediante doce recorridos por persona. Los agregados, Value Objects y handlers propuestos definen una refactorización pendiente y no modifican el estado de implementación o despliegue descrito en esta entrega.
@@ -4660,11 +4678,13 @@ Tale Star. (n.d.). *Entrevista 1: Sintia Micaela Olivera, segmento padres y cuid
 
 ### Aplicación web
 
-La [rama web de la demo](https://github.com/Tale-Star/frontend-web/tree/deploy) está configurada para el mismo origen que la [API de la demo](https://github.com/Tale-Star/backend/tree/deploy). Supabase ya almacena los registros de la cuenta y su catálogo. El enlace público se consignará después de activar Azure, transferir los archivos y verificar el flujo por HTTPS.
+La web y la API de la rama `deploy` comparten el dominio HTTPS en Azure. PostgreSQL de Supabase conserva las cuentas, cuentos y registros de biblioteca. El worker devuelve archivos de muestra. [Abrir la demo web](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/login) · [Consultar Swagger](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs).
 
 ### Aplicación móvil descargable
 
-La [rama móvil de la demo](https://github.com/Tale-Star/frontend-mobile/tree/deploy) compila el APK Android `1.0.4+5` con el identificador `com.startale.startale_mobile.demo`. Se verificó el arranque en el emulador. El APK conectado se publicará tras confirmar el origen HTTPS. El APK offline 1.0.3 es una compilación separada con datos incluidos.
+El APK conectado de la rama `deploy` tiene versión `1.0.4+5` e identificador `com.startale.startale_mobile.demo`. Se verificaron instalación, acceso y consulta de biblioteca en el emulador Pixel 8. El APK offline `1.0.3` es una compilación anterior con datos incluidos. [Descargar APK conectado](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/downloads/Tale-Star-Demo-1.0.4.apk).
+
+SHA-256 del APK conectado: `b66086d2284fbf470e1868c6f0b51bda2657dc12dbaf49c7cf3de34a3cf7338b`.
 
 ### Video de generación local
 
