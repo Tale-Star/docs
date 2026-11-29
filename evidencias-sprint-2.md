@@ -85,7 +85,7 @@ La integración se puede rastrear mediante los tres commits de 7.2.2.3 y las cap
 
 ### Aplicación web
 
-La web y la API de la rama `deploy` comparten el dominio HTTPS en Azure. PostgreSQL de Supabase conserva las cuentas, cuentos y registros de biblioteca. El worker devuelve archivos de muestra. [Abrir la demo web](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/login) · [Consultar Swagger](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs).
+Vercel publica la web a partir de la rama `deploy` y reenvía `/api/v1` a la API de Azure. Se verificaron el inicio de sesión y la carga de la biblioteca con imágenes en la URL de producción. Supabase conserva los registros y el worker de Azure sirve las muestras. [Abrir la demo web en Vercel](https://talestar-demo-web.vercel.app/login) · [Consultar Swagger en Azure](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs).
 
 ### Aplicación móvil descargable
 
