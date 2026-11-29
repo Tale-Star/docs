@@ -44,6 +44,8 @@
 | Hito 3 — revisión de conformidad | 30/10/2026 | Oblitas Davila, Mariano Moises (`vr700`) | Integra la corrección documental: Student Outcome acumulativo; trazabilidad de autores y commits; diseño táctico objetivo de los cuatro contextos con agregados, Value Objects, factories, Domain Services, contratos de repositorio, Command Handlers y Event Handlers; flujos por persona; explicación de mock-ups y prototipos; evidencias de colaboración y revisión de referencias. 7.3 y 7.4 se conservan vacías por alcance acordado. |
 | Sprint 2 — evidencia técnica | 29/11/2026 | Mariano Moises Oblitas Davila (`vr700`, integración registrada en Git) | Pruebas locales y públicas, publicación web y APK, y evidencia de persistencia tras reiniciar API y worker. |
 
+[Sprint 2 y Anexo C — validación en Azure, capturas y descarga del APK](evidencias-sprint-2.md).
+
 <a id="project-report-collaboration-insights"></a>
 
 # Project Report Collaboration Insights
