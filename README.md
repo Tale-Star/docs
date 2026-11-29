@@ -2357,9 +2357,9 @@ El despliegue local de backend definido por `compose.yaml` contiene dos servicio
 
 | Componente | Destino previsto | Estado en esta entrega |
 | --- | --- | --- |
-| Backend: FastAPI y worker de muestras | VM Ubuntu en Azure con Docker Compose | Imagen CPU y migraciones preparadas. Pendiente de publicar. |
+| Backend: FastAPI y worker de muestras | VM Ubuntu ARM64 en Azure con Docker Compose | Plantilla validada en South Central US. Creación y publicación pendientes. |
 | Web Application | Archivos Vite servidos por Caddy en la misma VM | Compilación y proxy verificados localmente. HTTPS público pendiente. |
-| Persistencia | PostgreSQL de Supabase por Session Pooler y volumen Docker en Azure para los archivos multimedia | Migración y aislamiento de tablas verificados en PostgreSQL desechable. Conexión al servicio administrado pendiente. |
+| Persistencia | PostgreSQL de Supabase por Session Pooler y volumen Docker en Azure para los archivos multimedia | Base administrada activa, migración aplicada y registros de catálogo cargados. Archivos listos para copiar a la VM. |
 | Landing Page | GitHub Pages | Publicada en la URL indicada en el Anexo D. |
 | Mobile Application | Flutter, APK Android conectado por HTTPS | APK de prueba compilado e iniciado en emulador. Compilación con el dominio público pendiente. |
 
@@ -4175,7 +4175,7 @@ Se documentan convenciones visibles en el código y la configuración. No se loc
 
 `main` conserva los modelos para la ejecución local. En `deploy`, Docker Compose inicia FastAPI, migra la base con Alembic y arranca el worker en CPU. SQLite permite la validación local y el driver psycopg conecta la demo a PostgreSQL mediante TLS con verificación del servidor. Para la publicación, Caddy terminará HTTPS y servirá la web desde el mismo origen que la API. El volumen de Compose mantiene los archivos multimedia.
 
-La ejecución local de la demo y las pruebas contra PostgreSQL desechable se documentan en [7.2.2](#722-sprint-2). La activación de la VM, el proyecto de Supabase y el dominio público siguen pendientes.
+La ejecución local de la demo y las pruebas de base de datos se documentan en [7.2.2](#722-sprint-2). Supabase Free (Nano) opera con PostgreSQL 17.12 en Oregon. Se verificaron el certificado y el nombre del servidor por el Session Pooler en el puerto 5432. La creación de la VM y el dominio HTTPS siguen pendientes.
 
 ## 7.2. Solution Implementation
 
@@ -4308,7 +4308,7 @@ El alcance técnico se reconstruyó con los cambios publicados y los flujos ejec
 | Cuentos y biblioteca | Creación, edición, guardado y recuperación después de reiniciar API y worker. |
 | Catálogo y trabajos de medios | 17 imágenes PNG, cuatro canciones y cuatro cuentos de cuatro páginas cada uno. La importación repetida conservó los recursos de la cuenta. |
 | Clientes web y Android | Navegador probado con la API local. APK Android compilado e iniciado en emulador. |
-| Publicación | Azure, Supabase, dominio y prueba del APK conectado pendientes. |
+| Publicación | Supabase Free activo y migrado. VM validada en Azure para estudiantes. Creación, prueba HTTPS y APK conectado pendientes. |
 
 #### 7.2.2.3. Development Evidence for Sprint Review
 
@@ -4346,7 +4346,9 @@ Se verificó la interfaz Swagger en `/docs`, el esquema en `/openapi.json` y el 
 
 #### 7.2.2.7. Software Deployment Evidence for Sprint Review
 
-El despliegue público está preparado para una VM Ubuntu de Azure con Caddy, FastAPI y worker en Docker Compose. Las cuentas y el catálogo se persistirán en Supabase PostgreSQL. El volumen de la VM conservará los archivos multimedia. La autorización de las herramientas de nube, la habilitación de los servicios y las pruebas con dominio HTTPS siguen pendientes. Los pasos técnicos están en la [guía de despliegue](https://github.com/Tale-Star/backend/blob/deploy/DEPLOY.md).
+El 29 de noviembre de 2026 se creó el proyecto Tale Star Demo en Supabase Free (Nano), en Oregon. Se aplicó Alembic `20261129_0004` y se confirmó RLS en diez tablas. La Data API quedó deshabilitada. FastAPI local inició sesión y consultó cuatro cuentos, 17 imágenes y cuatro canciones de la cuenta de presentación contra la base administrada. Los archivos multimedia se prepararon para transferirlos al volumen de la VM.
+
+Azure for Students validó una VM Ubuntu 24.04 ARM64 `Standard_B2pls_v2` de 2 vCPU y 4 GB en South Central US. La creación de la VM queda pendiente de aceptar los términos de Azure en el portal. La publicación, el certificado HTTPS y la persistencia tras reiniciar en Azure aún deben comprobarse. Los pasos técnicos están en la [guía de despliegue](https://github.com/Tale-Star/backend/blob/deploy/DEPLOY.md).
 
 #### 7.2.2.8. Team Collaboration Insights during Sprint
 
@@ -4658,7 +4660,7 @@ Tale Star. (n.d.). *Entrevista 1: Sintia Micaela Olivera, segmento padres y cuid
 
 ### Aplicación web
 
-La [rama web de la demo](https://github.com/Tale-Star/frontend-web/tree/deploy) está configurada para el mismo origen que la [API de la demo](https://github.com/Tale-Star/backend/tree/deploy). La URL pública se consignará después de aprovisionar Azure, conectar Supabase y verificar el flujo por HTTPS.
+La [rama web de la demo](https://github.com/Tale-Star/frontend-web/tree/deploy) está configurada para el mismo origen que la [API de la demo](https://github.com/Tale-Star/backend/tree/deploy). Supabase ya almacena los registros de la cuenta y su catálogo. El enlace público se consignará después de activar Azure, transferir los archivos y verificar el flujo por HTTPS.
 
 ### Aplicación móvil descargable
 
