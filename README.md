@@ -42,7 +42,7 @@
 | Hito 3 (Semana 12) | 30/10/2026 | Seijas Vasquez, Diego Antonio<br>Diaz Fiestas, Jorge Luis<br>Cardenas Minaya, Ricardo Fernando<br>Oblitas Davila, Mariano Moises<br>Huapaya Buitron, Ariana<br>Becerra Llempen, Fabiola Dayane | Actualización colectiva del Student Outcome ABET 3 y consolidación de las secciones 6.3.3, 6.4.2, 6.5 y 7.1–7.2.1. La contribución documental se distribuyó inicialmente en seis commits `docs:` del Hito 3, uno por integrante: Diego (Student Outcome y registro), Ricardo (flujos y prototipo), Jorge Luis (SCM y backlog), Ariana (evidencia de desarrollo y API), Fabiola (despliegue y conclusiones) y Mariano Moises (bibliografía y anexo). La cuenta `vr700` corresponde a Mariano Moises Oblitas Davila, según la identificación proporcionada por el equipo. |
 | Hito 3 — corrección de aportes | 30/10/2026 | Oblitas Davila, Mariano Moises (`vr700`) | Commit `1f5a55a`: incorpora en Student Outcome las correcciones de enlaces de la landing y del documento anterior comunicadas por el equipo como aporte de Diego. Este commit documenta la atribución; no contiene la modificación del código de la landing. |
 | Hito 3 — revisión de conformidad | 30/10/2026 | Oblitas Davila, Mariano Moises (`vr700`) | Integra la corrección documental: Student Outcome acumulativo; trazabilidad de autores y commits; diseño táctico objetivo de los cuatro contextos con agregados, Value Objects, factories, Domain Services, contratos de repositorio, Command Handlers y Event Handlers; flujos por persona; explicación de mock-ups y prototipos; evidencias de colaboración y revisión de referencias. 7.3 y 7.4 se conservan vacías por alcance acordado. |
-
+| Sprint 2 — evidencia técnica | 29/11/2026 | Mariano Moises Oblitas Davila (`vr700`, integración registrada en Git) | Versiones de la demo, pruebas locales, capturas y estado del despliegue de Azure y Supabase. |
 
 <a id="project-report-collaboration-insights"></a>
 
@@ -50,7 +50,7 @@
 
 Para Hito 3, el equipo registró seis commits documentales iniciales a sus integrantes según el apartado trabajado: Diego Antonio Seijas Vasquez — Student Outcome y registro de versiones; Ricardo Fernando Cardenas Minaya — flujos de aplicación y prototipo; Jorge Luis Diaz Fiestas — gestión de configuración y backlog de Sprint 1; Ariana Huapaya Buitron — evidencia de desarrollo, pruebas inventariadas, ejecución y servicios API; Fabiola Dayane Becerra Llempen — despliegue y conclusiones; Mariano Moises Oblitas Davila — bibliografía y anexo de repositorios. La cuenta Git `vr700` corresponde a Mariano, según la identificación proporcionada por el equipo.
 
-La atribución de cambios anteriores también puede contrastarse con los historiales de los repositorios: Ricardo aparece en los cambios de términos y consentimiento del frontend; la cuenta `vr700` aparece en cambios del backend y frontend y se identifica aquí con Mariano por confirmación del usuario. El estado del backlog de Sprint 1 sigue descrito como reconstrucción del código, porque no se encontró un tablero o acta original.
+La atribución de cambios anteriores también puede contrastarse con los historiales de los repositorios: Ricardo aparece en los cambios de términos y consentimiento del frontend; la cuenta `vr700` aparece en cambios del backend y frontend y se identifica aquí con Mariano por confirmación del usuario. El estado del backlog de Sprint 1 sigue descrito como reconstrucción del código, porque no se encontró un tablero o acta original. Los commits y las pruebas de la demo del Sprint 2 se identifican en [7.2.2](#722-sprint-2).
 
 
 **Repositorios y evidencia de colaboración.** El informe se mantiene en [Tale-Star/docs](https://github.com/Tale-Star/docs). Los historiales de [frontend-web](https://github.com/Tale-Star/frontend-web/commits/main/) y [backend](https://github.com/Tale-Star/backend/commits/main/) permiten contrastar el desarrollo. Los cambios documentales iniciales de Hito 3 son:
@@ -2124,7 +2124,7 @@ Los refinamientos priorizan los escenarios que introducen mayor riesgo arquitect
 | **Stimulus** | El usuario selecciona AR Reading. |
 | **Stimulus Source** | Usuario móvil. |
 | **Environment** | Dispositivo compatible y assets disponibles. |
-| **Artifact** | **Futura Flutter Mobile Application / experiencia AR local prevista** |
+| **Artifact** | **Flutter Mobile Application / experiencia AR nativa en Android** |
 | **Response** | La aplicación móvil iniciará la cámara, detectará una superficie y presentará el Story localmente. |
 | **Response Measure** | Inicio en **≤ 3 segundos** sin endpoint AR. |
 | **Questions** | ¿Qué dispositivos y versiones mínimas se soportarán? |
@@ -2326,14 +2326,14 @@ El modelo C4 presenta la solución de forma progresiva. System Landscape delimit
 
 ![Tale Star System Landscape](imgs/diagrams/taleStarSystemLandscape.png)
 
-El System Landscape amplía la vista más allá del software y sitúa Tale Star en los entornos familiar y educativo. Muestra los actores, los canales de acceso y la plataforma como un sistema; la Mobile Application aparece como alcance planificado, mientras que existen los repositorios de Landing Page, Web Application y Backend REST API. La Landing Page está publicada; la Web Application y el backend aún no tienen un despliegue público. Google Cloud Run y Vercel son los destinos previstos, no una configuración presente en el backend.
+El System Landscape sitúa a Tale Star en los entornos familiar y educativo. La Landing Page está publicada en GitHub Pages. La aplicación web y el cliente móvil Flutter consumen la API REST. La topología elegida para publicar la demo del Sprint 2 se detalla en [4.3.4](#434-software-architecture-deployment-diagram).
 
 <a id="432-software-architecture-context-level-diagram"></a>
 ### 4.3.2. Software Architecture Context Level Diagram
 
 ![Tale Star System Context](imgs/diagrams/taleStarSystemContext.png)
 
-En esta vista el sistema de interés es Tale Star Backend. La Web Application es un cliente que consume su REST API con JSON y Bearer JWT; la Mobile Application se muestra como cliente planificado, no como código publicado. Padres/cuidadores, docentes y niños usan esos canales. SQLite, Worker, runtimes y Bounded Contexts son elementos internos que corresponden a vistas posteriores. No hay integración con un proveedor externo de identidad.
+En esta vista el sistema de interés es Tale Star Backend. La Web Application y la aplicación Flutter consumen su API REST con JSON y Bearer JWT. Padres, cuidadores, docentes y niños usan esos canales. La base de datos, el worker y los contextos son elementos internos que corresponden a vistas posteriores. FastAPI gestiona la identidad de la aplicación.
 
 <a id="433-software-architecture-container-level-diagram"></a>
 ### 4.3.3. Software Architecture Container Level Diagram
@@ -2342,14 +2342,14 @@ El diagrama separa los procesos API y Worker, y muestra sus recursos compartidos
 
 ![Tale Star Container Diagram](imgs/diagrams/taleStarContainerDiagram.png)
 
-Landing Page y Web Application se desarrollan con Vue 3, TypeScript y Vite. La Landing Page está publicada en GitHub Pages; la Web Application y el backend cuentan con código, pero aún no están desplegados públicamente. El objetivo es alojar el frontend de la Web Application en Vercel y el backend en Google Cloud Run. En ese despliegue las solicitudes externas usarán HTTPS en el ingreso de las plataformas, donde Cloud Run termina TLS y Vercel provisiona certificados para los dominios configurados ([HTTPS en Cloud Run][18]; [certificados TLS de Vercel][19]). Docker Compose, usado para ejecutar localmente el API en el puerto 8000, no configura TLS ni un proxy inverso. La aplicación móvil prevista utilizará Flutter y Dart, tendrá como objetivo Android e iOS y ofrecerá lectura con AR; para la prueba final de esta entrega se prioriza Android por los costos de publicación y pruebas en iOS. No hay código móvil publicado.
+Landing Page y Web Application usan Vue 3, TypeScript y Vite. Para la demo del Sprint 2, Caddy sirve el frontend compilado y enruta `/api/v1` a FastAPI desde el mismo dominio. El cliente Flutter usa el origen público configurado al compilar el APK. La lectura con AR se implementó con ARCore en Android. La comprobación de anclaje en un dispositivo físico compatible sigue pendiente.
 
 El backend es un monolito modular Python 3.12/FastAPI que compone los cuatro Bounded Contexts en un proceso API; Docker Compose define además un contenedor Worker separado. SQLite WAL, SQLAlchemy y Alembic persisten los contextos y la cola `generation_jobs`; API y Worker comparten el volumen `talestar-data` para la base de datos, medios y lock de GPU. El Worker reclama un `Pending` con un `UPDATE` condicional y usa un lock de archivo; no hay broker distribuido ni llamada directa API-a-Worker. Cuando está configurado, Z-Image usa `ZImageAdapter` con Diffusers/PyTorch y ACE-Step 1.5 Turbo usa `AceStepAdapter` con su API Python local. `Settings` selecciona generadores fake por defecto; la configuración de Docker Compose los selecciona como `zimage` y `acestep`. Character y StyleProfile de Creative Authoring pueden enriquecer el payload; existen perfiles propios por usuario además del registro JSON de presets/LoRA. Identidad se implementa dentro del backend mediante contraseñas Argon2id y JWT HS256; no se integra Google Identity.
 
 <a id="434-software-architecture-deployment-diagram"></a>
 ### 4.3.4. Software Architecture Deployment Diagram
 
-El diagrama resume la configuración local del backend declarada por Docker Compose —contenedores, volumen compartido, assets de modelos y reserva de GPU—; no representa un despliegue cloud ya realizado.
+El diagrama corresponde al entorno local con modelos, GPU y volumen compartido descrito en el hito anterior. La configuración específica de la demo pública se documenta en la tabla.
 
 ![Tale Star Deployment Diagram](imgs/diagrams/taleStarDeploymentDiagram.png)
 
@@ -2357,14 +2357,13 @@ El despliegue local de backend definido por `compose.yaml` contiene dos servicio
 
 | Componente | Destino previsto | Estado en esta entrega |
 | --- | --- | --- |
-| Backend: REST API y Generation Worker | Google Cloud Run | No desplegado. `compose.yaml` solo define la ejecución local. |
-| Web Application | Vercel | No desplegada; el repositorio contiene el frontend. |
-| Landing Page | GitHub Pages | Publicada en la URL indicada en el Anexo C. |
-| Mobile Application | Flutter + Dart para Android e iOS | Aún sin código móvil publicado. La prueba final se prevé en Android por los costos asociados a la publicación y pruebas en iOS. |
+| Backend: FastAPI y worker de muestras | VM Ubuntu en Azure con Docker Compose | Imagen CPU y migraciones preparadas. Pendiente de publicar. |
+| Web Application | Archivos Vite servidos por Caddy en la misma VM | Compilación y proxy verificados localmente. HTTPS público pendiente. |
+| Persistencia | PostgreSQL de Supabase por Session Pooler y volumen Docker en Azure para los archivos multimedia | Migración y aislamiento de tablas verificados en PostgreSQL desechable. Conexión al servicio administrado pendiente. |
+| Landing Page | GitHub Pages | Publicada en la URL indicada en el Anexo D. |
+| Mobile Application | Flutter, APK Android conectado por HTTPS | APK de prueba compilado e iniciado en emulador. Compilación con el dominio público pendiente. |
 
-El backend actual persiste SQLite WAL y los assets en filesystem local compartido por API y Worker. Cloud Run usa un filesystem de instancia que no persiste al detenerse y no comparte archivos entre instancias; por ello, este modelo local no puede presentarse como una configuración cloud lista para producción. Antes del despliegue se deberá resolver una persistencia durable y compartida para la base de datos y los assets. La ejecución del Worker con GPU también requiere configuración de Cloud Run, revisión de regiones/cuotas y validación de costos; esta integración no está configurada en el repositorio ([contrato de ejecución de Cloud Run][16]; [GPU en Cloud Run][17]).
-
-La Web Application es un cliente externo a los contenedores del backend; el cliente móvil descrito en el diseño también consumirá contenido y assets mediante la REST API cuando se implemente. El backend no contiene servicio de AR ni configura Google Identity. El procesamiento de AR pertenece al cliente móvil objetivo.
+La rama `main` ejecuta la inferencia real local con ComfyUI y Z-Image Turbo para imágenes y ACE-Step para música. La rama `deploy` configura el worker para resolver trabajos de imagen y audio con el catálogo de muestras. Los registros de cuentas, cuentos, biblioteca y trabajos se guardan en la base de datos. El volumen compartido conserva los archivos multimedia y el cliente móvil ejecuta el procesamiento AR.
 
 Compose declara `restart: unless-stopped` y una ventana de apagado de 15 minutos para Worker, pero ese reinicio de proceso no recupera jobs que quedaron en `Processing`; una terminación abrupta puede dejar esos registros detenidos. El directorio persistente mantiene los bytes, mientras que no existe una reconciliación automática entre archivos y metadata. Esta configuración documenta los servicios y volúmenes del repositorio, no una garantía de alta disponibilidad ni la infraestructura donde se ejecutan.
 
@@ -2552,7 +2551,7 @@ El C4 muestra la ruta desde Web Application hasta el servicio y repositorio de C
 
 ![Creative Authoring Component Diagram](assets/diagrams/creative-authoring-component.png)
 
-La interfaz FastAPI adapta esquemas HTTP a entidades; `CreativeAuthoringService` valida ownership y referencias; `SqlAlchemyCreativeAuthoringRepository` implementa el puerto y persiste las seis tablas del contexto. En el despliegue previsto, la Web Application consumirá la API por HTTPS/JSON a través de Vercel y Google Cloud Run; en ejecución local con Docker Compose no se configura TLS. La Web Application y el backend aún no están desplegados públicamente. El módulo de autoría no invoca directamente a los adaptadores de generación.
+La interfaz FastAPI adapta esquemas HTTP a entidades. `CreativeAuthoringService` valida la propiedad y las referencias. `SqlAlchemyCreativeAuthoringRepository` implementa el puerto y persiste las seis tablas del contexto. La topología de la demo publicada en el código prevé HTTPS y JSON mediante Caddy en Azure. El módulo de autoría mantiene sus responsabilidades separadas de los adaptadores de generación.
 
 <a id="516-bounded-context-software-architecture-code-level-diagrams"></a>
 ### 5.1.6. Bounded Context Software Architecture Code Level Diagrams
@@ -2967,7 +2966,7 @@ El outbox, las proyecciones y los nuevos handlers son componentes del diseño ob
 **Componentes de la implementación revisada**
 
 
-El diagrama representa el flujo local entre la Web Application y el backend: la REST API usa HTTP/JSON, pues aún no está desplegada públicamente y Docker Compose no configura TLS. En el despliegue previsto, Vercel y Google Cloud Run expondrán el tráfico externo mediante HTTPS, con TLS terminado por las plataformas. Las operaciones protegidas envían el access token como Bearer token.
+El diagrama representa el flujo local HTTP/JSON entre la Web Application y el backend. La configuración de la demo pública añade Caddy como punto de terminación TLS en Azure. Las operaciones protegidas envían el access token como Bearer token.
 
 ![Identity & Access Component Level Diagram](assets/diagrams/content-identity&access-component.png)
 
@@ -3422,7 +3421,7 @@ La solución articula tres puntos de contacto complementarios:
 
 1. **Landing Page pública:** comunica la propuesta de valor y orienta a padres o cuidadores y docentes hacia las acciones principales.
 2. **Web Application autenticada:** concentra la autoría de cuentos, la generación de imágenes y música, los recursos reutilizables, la biblioteca y la configuración de la cuenta.
-3. **Mobile Application prevista:** se desarrollará con Flutter y Dart para Android e iOS y estará orientada a la lectura compartida, el modo protegido para niños y la experiencia de realidad aumentada. No existe código móvil publicado; para la prueba final de esta entrega se prevé validar Android, debido a los costos de publicación y pruebas en iOS.
+3. **Mobile Application:** el cliente implementado en Flutter y Dart ofrece lectura compartida, modo protegido y lectura AR en Android mediante ARCore. El corte técnico incluye compilación e inicio en emulador. La prueba física de Android y la validación en iOS quedan pendientes.
 
 <a id="621-organization-systems"></a>
 ### 6.2.1. Organization Systems
@@ -3775,7 +3774,7 @@ Los recorridos se derivan de las tareas de las personas de 2.3.1 y del backlog d
 
 **Ruta alternativa:** Sin permiso de cámara o superficie detectable: explicar la causa, reintentar el escaneo o continuar leyendo sin AR. **Recuperación:** Volver a lectura sin cámara.
 
-**Resultado esperado:** El lector conserva salida hacia lectura convencional. Flujo conceptual, no app móvil implementada.
+**Resultado esperado:** El lector conserva la opción de volver a la lectura convencional. Este wireflow documenta el diseño de la interacción. Para el estado del cliente Android, véase [7.2.2](#722-sprint-2).
 
 <a id="wireflow-d01"></a>
 
@@ -3871,7 +3870,7 @@ Los recorridos se derivan de las tareas de las personas de 2.3.1 y del backlog d
 
 **Ruta alternativa:** Sin permiso de cámara o superficie detectable: explicar la causa, reintentar el escaneo o continuar leyendo sin AR. **Recuperación:** Volver a lectura sin cámara.
 
-**Resultado esperado:** El lector conserva salida hacia lectura convencional. Flujo conceptual, no app móvil implementada.
+**Resultado esperado:** El lector conserva la opción de volver a la lectura convencional. El seguimiento físico de la versión Android está pendiente de verificación.
 
 <a id="643-applications-mock-ups"></a>
 ### 6.4.3. Applications Mock-ups
@@ -4011,7 +4010,7 @@ Los recorridos se derivan de las tareas de las personas de 2.3.1 y del backlog d
 
 **Ruta alternativa:** Sin permiso de cámara o superficie detectable: explicar la causa, reintentar el escaneo o continuar leyendo sin AR. **Recuperación:** Volver a lectura sin cámara.
 
-**Resultado esperado:** El lector conserva salida hacia lectura convencional. Flujo conceptual, no app móvil implementada.
+**Resultado esperado:** El lector conserva la opción de volver a la lectura convencional. La captura del mock-up corresponde a la etapa de diseño.
 
 <a id="userflow-d01"></a>
 
@@ -4107,7 +4106,7 @@ Los recorridos se derivan de las tareas de las personas de 2.3.1 y del backlog d
 
 **Ruta alternativa:** Sin permiso de cámara o superficie detectable: explicar la causa, reintentar el escaneo o continuar leyendo sin AR. **Recuperación:** Volver a lectura sin cámara.
 
-**Resultado esperado:** El lector conserva salida hacia lectura convencional. Flujo conceptual, no app móvil implementada.
+**Resultado esperado:** El lector conserva la opción de volver a la lectura convencional. El prototipo precede a la implementación de ARCore descrita en 4.3.4.
 
 <a id="65-applications-prototyping"></a>
 
@@ -4126,7 +4125,7 @@ Las decisiones de interacción priorizan orientación por tarea, un paso activo 
 
 ![Cuadro de la grabación móvil](imgs/evidence/prototype-mobile-video.png)
 
-Los videos se construyeron a partir de capturas secuenciales de la simulación navegable recorrida en Chromium, con texto explicativo en pantalla; no son testimonios de exposición ni pruebas con usuarios. Falta publicar estas grabaciones en Microsoft Stream y registrar las URLs institucionales requeridas por el Statement. Los archivos MP4 versionados permiten revisar el contenido mientras se realiza esa publicación. La funcionalidad móvil y la AR siguen siendo conceptuales.
+Los videos muestran la simulación navegable de este hito con texto explicativo en pantalla. Su registro en Microsoft Stream sigue pendiente. En el Sprint 2 se incorporó un cliente Flutter con lectura AR nativa en Android. El video del prototipo documenta el diseño previo y la evidencia de ejecución disponible del cliente se presenta en [7.2.2](#722-sprint-2).
 
 <a id="capitulo-vii-product-implementation-validation-deployment"></a>
 # Capítulo VII: Product Implementation, Validation & Deployment
@@ -4174,9 +4173,9 @@ Se documentan convenciones visibles en el código y la configuración. No se loc
 
 ### 7.1.4. Software Deployment Configuration
 
-La topología configurada para ejecutar localmente el backend usa una API FastAPI, una base SQLite/volumen de datos y un proceso worker separado para trabajos de imagen o música. La inferencia real puede requerir dependencias de IA, pesos de modelos y GPU. Los adaptadores `fake` permiten levantar una ruta demostrativa sin descargar esos modelos.
+`main` conserva los modelos para la ejecución local. En `deploy`, Docker Compose inicia FastAPI, migra la base con Alembic y arranca el worker en CPU. SQLite permite la validación local y el driver psycopg conecta la demo a PostgreSQL mediante TLS con verificación del servidor. Para la publicación, Caddy terminará HTTPS y servirá la web desde el mismo origen que la API. El volumen de Compose mantiene los archivos multimedia.
 
-Para esta evidencia, API y worker se ejecutaron en la máquina local con generadores simulados y datos sintéticos; la Web Application se abrió contra la API local. Esta ejecución permitió capturar el recorrido y Swagger, pero no es un despliegue accesible por internet ni una prueba de rendimiento. La única URL pública verificada en este corte es la Landing Page de GitHub Pages; Web Application y API no tienen un despliegue público acreditado. El diagrama de despliegue existente representa la topología de contenedores prevista/local, no una infraestructura cloud activa.
+La ejecución local de la demo y las pruebas contra PostgreSQL desechable se documentan en [7.2.2](#722-sprint-2). La activación de la VM, el proyecto de Supabase y el dominio público siguen pendientes.
 
 ## 7.2. Solution Implementation
 
@@ -4293,39 +4292,65 @@ Los commits disponibles muestran integración de autenticación, autoría, imág
 
 ### 7.2.2. Sprint 2
 
-El alcance del hito de semana 12 que se informa aquí corresponde a Sprint 1. No se encontró una fuente suficiente para reconstruir la planificación o ejecución de Sprint 2; se conserva la estructura del informe y se registra la ausencia de evidencia sin inventar backlog, pruebas o despliegues.
+Este corte del Sprint 2 reúne evidencia de desarrollo y pruebas de la demo al 29 de noviembre de 2026. El despliegue público sigue pendiente.
 
 #### 7.2.2.1. Sprint Planning 2
 
-No se encontró acta de planificación ni datos verificables de fechas, asistentes, capacidad o estimaciones para Sprint 2.
+El objetivo reconstruido fue preparar una demo pública con registro, inicio de sesión, PIN parental, edición de cuentos y biblioteca persistente. La demo usa un catálogo de muestras para las solicitudes de imagen y música. La evidencia disponible corresponde a código y pruebas. Quedan sin documentar fechas, asistentes, capacidad y estimaciones de la planificación original.
 
 #### 7.2.2.2. Sprint Backlog 2
 
-No se encontró un tablero de Sprint 2 que permita atribuir historias o estados.
+El alcance técnico se reconstruyó con los cambios publicados y los flujos ejecutados. Los estados de la tabla describen el corte actual.
+
+| Trabajo observado | Evidencia al cierre del corte |
+| :--- | :--- |
+| Registro, acceso y PIN parental | Probados por HTTP. |
+| Cuentos y biblioteca | Creación, edición, guardado y recuperación después de reiniciar API y worker. |
+| Catálogo y trabajos de medios | 17 imágenes PNG, cuatro canciones y cuatro cuentos de cuatro páginas cada uno. La importación repetida conservó los recursos de la cuenta. |
+| Clientes web y Android | Navegador probado con la API local. APK Android compilado e iniciado en emulador. |
+| Publicación | Azure, Supabase, dominio y prueba del APK conectado pendientes. |
 
 #### 7.2.2.3. Development Evidence for Sprint Review
 
-Los commits de los repositorios están relacionados en 7.2.1.3; no se asignan a Sprint 2 por fecha sin evidencia del sprint.
+Los cambios están publicados en GitHub en la rama `deploy` de cada repositorio.
+
+| Repositorio | Commit | Cambio |
+| :--- | :--- | :--- |
+| Backend | [879847f](https://github.com/Tale-Star/backend/commit/879847f3804cac6fc3d6c39c32e739c223f00958) | Conexión PostgreSQL, migración Alembic, worker de muestras y configuración Caddy. |
+| Web | [ea49f7c](https://github.com/Tale-Star/frontend-web/commit/ea49f7c54734f3a3b740fe6229396dd16d4a2a0a) | Conexión de mismo origen, acceso autenticado a medios y avisos de muestra. |
+| Móvil | [07b8322](https://github.com/Tale-Star/frontend-mobile/commit/07b83225b31eab80771cfa4706b4ada2108b191f) | Origen de API configurable e identificador propio para el APK conectado. |
 
 #### 7.2.2.4. Testing Suite Evidence for Sprint Review
 
-No se obtuvo una ejecución de pruebas identificada como Sprint 2.
+La suite local del backend aprobó 98 pruebas y omitió tres pruebas opcionales de modelos reales. Una ejecución adicional aprobó 42 pruebas contra PostgreSQL 17 desechable, con migración `20261129_0004`, controles de acceso a tablas y TLS verificado. Ruff y Mypy pasaron. El frontend web compiló y pasó ESLint. Flutter aprobó el análisis y 372 pruebas. Las pruebas contra la infraestructura administrada siguen pendientes.
 
 #### 7.2.2.5. Execution Evidence for Sprint Review
 
-No se encontró evidencia de ejecución etiquetada como Sprint 2.
+La navegación local con Caddy permitió iniciar sesión, guardar una imagen de muestra, reproducir audio y consultar la biblioteca. La comprobación por HTTP incluyó registro, PIN correcto e incorrecto y la edición de una página. Tras reiniciar API y worker, se recuperaron el cuento editado y el contenido de la biblioteca. Los medios conservaron sus hashes SHA-256.
+
+| Flujo | Captura de la prueba local |
+| :--- | :--- |
+| Inicio de sesión web | <img src="imgs/evidence/sprint2-local-login.png" alt="Inicio de sesión de Tale Star en navegador" width="660" /> |
+| Imagen de muestra guardada | <img src="imgs/evidence/sprint2-local-images.png" alt="Resultado de imagen de muestra en la demo web" width="660" /> |
+| Reproductor de audio de muestra | <img src="imgs/evidence/sprint2-local-music.png" alt="Reproductor de Tale Star con audio de muestra" width="660" /> |
+| Biblioteca con contenido persistido | <img src="imgs/evidence/sprint2-local-library.png" alt="Biblioteca de la cuenta de prueba con imágenes y cuentos" width="660" /> |
+| Inicio del APK en emulador | <img src="imgs/evidence/sprint2-local-android.png" alt="Pantalla de inicio de sesión en emulador Android Pixel 8" width="270" /> |
+
+El APK Android `1.0.4+5` se instaló e inició en un emulador Pixel 8 con un origen reservado para la prueba de compilación. Esta captura acredita el arranque. La conexión a Azure y el seguimiento AR en un equipo físico se verificarán por separado. El archivo del video de generación real local, mencionado en el [Anexo C](#anexo-c-desplegables), está pendiente de incorporación.
 
 #### 7.2.2.6. Services Documentation Evidence for Sprint Review
 
-El contrato API disponible se documenta en 7.2.1.6; no se identificó una versión de Sprint 2.
+Se verificó la interfaz Swagger en `/docs`, el esquema en `/openapi.json` y el estado de la API en `/health` a través de Caddy local. El contrato incluye operaciones de autenticación, PIN parental, autoría, trabajos de medios, acceso a archivos y biblioteca.
+
+<p align="center"><img src="imgs/evidence/sprint2-local-swagger.png" alt="Swagger de la demo local con rutas de estado y autenticación" width="850" /></p>
 
 #### 7.2.2.7. Software Deployment Evidence for Sprint Review
 
-El estado de despliegue público y local se documenta en 7.2.1.7; no se identificó un despliegue de Sprint 2.
+El despliegue público está preparado para una VM Ubuntu de Azure con Caddy, FastAPI y worker en Docker Compose. Las cuentas y el catálogo se persistirán en Supabase PostgreSQL. El volumen de la VM conservará los archivos multimedia. La autorización de las herramientas de nube, la habilitación de los servicios y las pruebas con dominio HTTPS siguen pendientes. Los pasos técnicos están en la [guía de despliegue](https://github.com/Tale-Star/backend/blob/deploy/DEPLOY.md).
 
 #### 7.2.2.8. Team Collaboration Insights during Sprint
 
-No se encontró evidencia específica de colaboración de Sprint 2 que permita atribuir tareas, reuniones u horas.
+La integración se puede rastrear mediante los tres commits de 7.2.2.3 y las capturas registradas en este informe. El historial Git registra cambios por autor. La asignación formal de historias, las reuniones y el esfuerzo por integrante quedan pendientes de documentar con registros del equipo.
 
 <a id="73-validation-interviews"></a>
 ## 7.3. Validation Interviews
@@ -4473,8 +4498,8 @@ Sara consideró sencillo el proceso porque las herramientas están visibles y lo
 1. La solución cuenta con una Web Application conectada a una API para autenticación, autoría de historias/páginas, creación de imágenes y música, y consulta de contenido guardado. La API organiza esos comportamientos por contextos y tiene contrato OpenAPI; el proceso de generación está separado mediante trabajos asíncronos y adaptadores de infraestructura.
 2. La evidencia de ejecución de este informe se obtuvo en local con datos sintéticos y adaptadores de generación simulados. Acredita la apertura de los flujos principales y Swagger, pero no mide calidad de imágenes/música reales, rendimiento, seguridad en producción ni aceptación de usuarios.
 3. La Landing Page está publicada en GitHub Pages y comunica la propuesta y capacidades principales. Sus CTA para ingresar a la Web Application o descargar la aplicación móvil aún indican *Próximamente*, pues esos destinos no están publicados.
-4. La configuración de despliegue de API y worker existe en Docker Compose, pero no se verificó una publicación pública del frontend web o backend. La inferencia real requiere resolver ejecución de modelos, cómputo y persistencia adecuados para una instancia desplegada.
-5. La lectura AR móvil continúa como diseño conceptual. Los wireflows, mock-ups y prototipo navegable ayudan a revisar la interacción, pero no equivalen a un cliente móvil ni a una experiencia AR implementada. No se encontraron resultados de validación del producto con usuarios para este corte.
+4. La demo estableció la persistencia de cuentas, cuentos, biblioteca y medios en las pruebas locales tras reiniciar API y worker. El paso pendiente es repetir esas comprobaciones en Azure con Supabase. La inferencia real se ejecuta localmente desde `main`.
+5. El APK Android de la rama `deploy` arrancó en un emulador. El cliente incorpora un lector con ARCore y todavía se debe comprobar el seguimiento y el anclaje en hardware compatible.
 
 6. La revisión de Hito 3 completa la especificación táctica objetivo y la trazabilidad de interacción mediante doce recorridos por persona. Los agregados, Value Objects y handlers propuestos definen una refactorización pendiente y no modifican el estado de implementación o despliegue descrito en esta entrega.
 
@@ -4484,7 +4509,7 @@ Sara consideró sencillo el proceso porque las herramientas están visibles y lo
 2. Configurar los CTA de la landing con destinos verificados y volver a capturar la página después de publicar esos componentes.
 3. Ejecutar y registrar las suites automatizadas del backend, validaciones del frontend y pruebas manuales del flujo; luego incluir resultados reales con fecha y alcance.
 4. Realizar validaciones con padres/cuidadores y docentes, registrar consentimiento, tareas y hallazgos, y usar los resultados para priorizar ajustes.
-5. Si el alcance móvil se mantiene, implementar y probar la lectura AR en dispositivos reales antes de presentar el wireflow como capacidad disponible.
+5. Probar la lectura AR con un cuento ilustrado en un dispositivo Android compatible y registrar el seguimiento de superficie, el anclaje y la salida al lector convencional.
 6. Mantener un tablero/acta por sprint con objetivo, responsables, estimaciones, criterios de aceptación y evidencia de revisión para que futuras versiones puedan atribuir el trabajo sin reconstrucciones.
 
 <a id="video-about-the-team"></a>
@@ -4633,11 +4658,15 @@ Tale Star. (n.d.). *Entrevista 1: Sintia Micaela Olivera, segmento padres y cuid
 
 ### Aplicación web
 
-La Web Application y el backend aún no están desplegados públicamente. El destino previsto es Vercel para el frontend y Google Cloud Run para el backend; no existe una URL de acceso que pueda publicarse en esta entrega. La configuración cloud de persistencia y del Generation Worker sigue pendiente de adaptación respecto a la ejecución local descrita en 4.3.4.
+La [rama web de la demo](https://github.com/Tale-Star/frontend-web/tree/deploy) está configurada para el mismo origen que la [API de la demo](https://github.com/Tale-Star/backend/tree/deploy). La URL pública se consignará después de aprovisionar Azure, conectar Supabase y verificar el flujo por HTTPS.
 
 ### Aplicación móvil descargable
 
-La aplicación móvil aún no tiene código ni versión descargable publicada. Está prevista con Flutter y Dart para Android e iOS; la prueba final de esta entrega se enfocará en Android por los costos de publicación y pruebas en iOS. La experiencia de lectura AR forma parte del alcance móvil previsto.
+La [rama móvil de la demo](https://github.com/Tale-Star/frontend-mobile/tree/deploy) compila el APK Android `1.0.4+5` con el identificador `com.startale.startale_mobile.demo`. Se verificó el arranque en el emulador. El APK conectado se publicará tras confirmar el origen HTTPS. El APK offline 1.0.3 es una compilación separada con datos incluidos.
+
+### Video de generación local
+
+El equipo conserva un video de la ejecución de `main` con generación real de imágenes y música. Su archivo o enlace está pendiente de incorporarse. La evidencia de esta ejecución corresponde al backend local y se registra por separado del video de exposición.
 
 <a id="anexo-d-landing-page-publicada"></a>
 ## Anexo D. Landing Page publicada
