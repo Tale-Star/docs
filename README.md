@@ -43,6 +43,7 @@
 | Hito 3 — corrección de aportes | 30/10/2026 | Oblitas Davila, Mariano Moises (`vr700`) | Commit `1f5a55a`: incorpora en Student Outcome las correcciones de enlaces de la landing y del documento anterior comunicadas por el equipo como aporte de Diego. Este commit documenta la atribución; no contiene la modificación del código de la landing. |
 | Hito 3 — revisión de conformidad | 30/10/2026 | Oblitas Davila, Mariano Moises (`vr700`) | Integra la corrección documental: Student Outcome acumulativo; trazabilidad de autores y commits; diseño táctico objetivo de los cuatro contextos con agregados, Value Objects, factories, Domain Services, contratos de repositorio, Command Handlers y Event Handlers; flujos por persona; explicación de mock-ups y prototipos; evidencias de colaboración y revisión de referencias. 7.3 y 7.4 se conservan vacías por alcance acordado. |
 | Sprint 2 — evidencia técnica | 29/11/2026 | Mariano Moises Oblitas Davila (`vr700`, integración registrada en Git) | Actualización de arquitectura, persistencia y despliegue. Evidencias de generación de imágenes y lectura AR, validación del APK conectado y propuesta de automatización con n8n. |
+| Trabajo final — diseño y conclusiones | 30/11/2026 | Equipo Tale Star | Integra en 4.1.1 el papel de las tecnologías emergentes y la propuesta de n8n para notificar al adulto. Resume en las conclusiones cómo cada tecnología responde a la necesidad de preparar y recuperar material infantil personalizado. |
 
 [Sprint 2 y Anexo C — validación en Azure, capturas y descarga del APK](evidencias-sprint-2.md).
 
@@ -1868,10 +1869,10 @@ A partir de estas necesidades, el diseño arquitectónico de Tale Star estará g
 
 Las tecnologías emergentes de Tale Star responden a la necesidad de preparar material infantil personalizado y leerlo en distintos contextos, descrita en los [Lean UX Problem Statements](#1221-lean-ux-problem-statements). La IA generativa crea ilustraciones y música a partir de las indicaciones del adulto, quien escribe el texto del cuento. En Android, ARCore detecta una superficie y permite anclar el cuento digital para leerlo página por página. La nube mantiene los recursos disponibles para retomarlos después. Vercel publica la aplicación web, Azure aloja la API, el worker y los archivos multimedia, y Supabase guarda los datos que permiten recuperar las creaciones.
 
-Como mejora futura, al terminar una creación el Worker enviaría un evento a un [webhook autenticado de n8n](https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base-webhook/). El flujo descartaría duplicados, comprobaría el consentimiento y avisaría solo al adulto que lo otorgó; el enlace al resultado exigiría iniciar sesión en Tale Star y los fallos de entrega quedarían registrados mediante un [flujo de errores](https://docs.n8n.io/build/flow-logic/handle-errors-gracefully.md). n8n se justifica porque permite que el adulto continúe con sus actividades en vez de revisar repetidamente si terminó la creación. La automatización es hipotética y no está implementada.
-
 <p align="center"><img src="imgs/diagrams/taleStarN8nProposal.png" alt="Figura 4.1.1. Propuesta futura de aviso al adulto al terminar una creación en Tale Star" title="Figura 4.1.1 — Propuesta futura con n8n" width="100%" /></p>
 <p align="center"><em>Figura 4.1.1. Propuesta futura de aviso y recuperación de una creación.</em></p>
+
+Como mejora futura, al terminar una creación el worker enviaría un evento a un [webhook autenticado de n8n](https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base-webhook/). Esta plataforma de automatización comprobaría el consentimiento, descartaría duplicados y enviaría un correo al adulto que activó el aviso. El enlace al resultado exigiría iniciar sesión en Tale Star y los fallos de entrega quedarían registrados mediante un [flujo de errores](https://docs.n8n.io/build/flow-logic/handle-errors-gracefully.md). El aviso permitiría al adulto seguir con su actividad y retomar la creación cuando esté lista. El flujo se plantea para una versión futura.
 
 <a id="412-attribute-driven-design-inputs"></a>
 ### 4.1.2. Attribute-Driven Design Inputs
@@ -4710,7 +4711,7 @@ La grabación muestra el recorrido de una persona adulta desde el inicio de sesi
 
 6. La revisión de Hito 3 completa la especificación táctica objetivo y la trazabilidad de interacción mediante doce recorridos por persona. Los agregados, Value Objects y handlers propuestos definen una refactorización pendiente y no modifican el estado de implementación o despliegue descrito en esta entrega.
 
-7. La IA generativa, ARCore en Android y la nube de Vercel, Azure y Supabase articulan creación, lectura y continuidad de acceso a los cuentos ante la necesidad de preparar y recuperar material infantil personalizado. El informe presenta esta integración como aporte de diseño, sin atribuirle un impacto medido.
+7. La IA generativa aporta ilustraciones y música que el adulto puede ajustar al tema de la actividad. ARCore permite leer el cuento en una superficie desde un Android compatible, y el despliegue en Vercel, Azure y Supabase conserva y pone al alcance del adulto los cuentos para retomarlos con su grupo o en casa. Las pruebas verificaron los recorridos de preparación, almacenamiento y lectura.
 
 **Recomendaciones**
 
