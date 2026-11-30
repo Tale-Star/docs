@@ -42,7 +42,7 @@
 | Hito 3 (Semana 12) | 30/10/2026 | Seijas Vasquez, Diego Antonio<br>Diaz Fiestas, Jorge Luis<br>Cardenas Minaya, Ricardo Fernando<br>Oblitas Davila, Mariano Moises<br>Huapaya Buitron, Ariana<br>Becerra Llempen, Fabiola Dayane | Actualización colectiva del Student Outcome ABET 3 y consolidación de las secciones 6.3.3, 6.4.2, 6.5 y 7.1–7.2.1. La contribución documental se distribuyó inicialmente en seis commits `docs:` del Hito 3, uno por integrante: Diego (Student Outcome y registro), Ricardo (flujos y prototipo), Jorge Luis (SCM y backlog), Ariana (evidencia de desarrollo y API), Fabiola (despliegue y conclusiones) y Mariano Moises (bibliografía y anexo). La cuenta `vr700` corresponde a Mariano Moises Oblitas Davila, según la identificación proporcionada por el equipo. |
 | Hito 3 — corrección de aportes | 30/10/2026 | Oblitas Davila, Mariano Moises (`vr700`) | Commit `1f5a55a`: incorpora en Student Outcome las correcciones de enlaces de la landing y del documento anterior comunicadas por el equipo como aporte de Diego. Este commit documenta la atribución; no contiene la modificación del código de la landing. |
 | Hito 3 — revisión de conformidad | 30/10/2026 | Oblitas Davila, Mariano Moises (`vr700`) | Integra la corrección documental: Student Outcome acumulativo; trazabilidad de autores y commits; diseño táctico objetivo de los cuatro contextos con agregados, Value Objects, factories, Domain Services, contratos de repositorio, Command Handlers y Event Handlers; flujos por persona; explicación de mock-ups y prototipos; evidencias de colaboración y revisión de referencias. 7.3 y 7.4 se conservan vacías por alcance acordado. |
-| Sprint 2 — evidencia técnica | 29/11/2026 | Mariano Moises Oblitas Davila (`vr700`, integración registrada en Git) | Pruebas locales y públicas, publicación web y APK, y evidencia de persistencia tras reiniciar API y worker. |
+| Sprint 2 — evidencia técnica | 29/11/2026 | Mariano Moises Oblitas Davila (`vr700`, integración registrada en Git) | Actualización de arquitectura, persistencia y despliegue. Evidencias de generación de imágenes y lectura AR, validación del APK conectado y propuesta de automatización con n8n. |
 
 [Sprint 2 y Anexo C — validación en Azure, capturas y descarga del APK](evidencias-sprint-2.md).
 
@@ -332,6 +332,7 @@ La cuenta que GitHub muestra como `Sigilo-dev` corresponde a los commits cuya id
       - [Entrevista 3 — Sara Dávila](#validacion-entrevista-3-sara-davila)
     - [7.3.3. Evaluaciones según heurísticas](#733-evaluaciones-según-heurísticas)
   - [7.4. Video About-the-Product](#74-video-about-the-product)
+  - [7.5. Propuesta de automatización futura con n8n](#75-propuesta-de-automatizacion-con-n8n)
 - [Conclusiones](#conclusiones)
   - [Conclusiones y recomendaciones](#conclusiones-y-recomendaciones)
   - [Video About-the-Team](#video-about-the-team)
@@ -342,6 +343,8 @@ La cuenta que GitHub muestra como `Sigilo-dev` corresponde a los commits cuya id
   - [Anexo C. Desplegables](#anexo-c-desplegables)
     - [Aplicación web](#aplicación-web)
     - [Aplicación móvil descargable](#aplicación-móvil-descargable)
+    - [Video de generación local](#video-de-generación-local)
+    - [Demostración de realidad aumentada](#demostración-de-realidad-aumentada)
   - [Anexo D. Landing Page publicada](#anexo-d-landing-page-publicada)
   - [Anexo E. Trazabilidad de correcciones de Hito 3](#anexo-e-trazabilidad-de-correcciones)
   - [Anexo F. Video About-the-Product](#anexo-f-video-about-the-product)
@@ -378,11 +381,11 @@ Tale Star es una startup tecnológica orientada a mejorar la forma en que padres
 
 La startup desarrolla una plataforma que utiliza inteligencia artificial generativa para ayudar a transformar objetivos de aprendizaje en contenido infantil personalizado. La solución permite crear principalmente cuentos ilustrados, además de imágenes y canciones cortas, manteniendo al padre o docente como responsable de definir, revisar y aprobar el contenido antes de utilizarlo con el niño.
 
-El componente principal de Tale Star es su creador de cuentos. El usuario puede construir una historia página por página, escribir el texto, establecer los personajes que participan, describir sus acciones, añadir objetos relevantes y definir el contexto de la escena. A partir de estos elementos, el sistema genera mediante inteligencia artificial una ilustración correspondiente a cada página y posteriormente organiza las páginas para obtener el cuento completo.
+El componente principal de Tale Star es su creador de cuentos. El adulto construye la historia página por página y redacta el texto de cada una; después solicita su ilustración y define personajes, acciones, objetos y contexto de escena. A partir de estos elementos, el sistema genera mediante inteligencia artificial una ilustración correspondiente a cada página y posteriormente organiza las páginas para obtener el cuento completo.
 
 Tale Star incluye adicionalmente generación independiente de imágenes mediante instrucciones en lenguaje natural y generación de canciones o piezas musicales breves que pueden utilizarse como recursos complementarios para explicar o reforzar conceptos.
 
-Finalmente, Tale Star contempla una aplicación móvil con una experiencia de realidad aumentada: el usuario podrá detectar una superficie plana, colocar virtualmente un cuento y navegar entre sus páginas dentro del entorno físico. La aplicación Flutter y la experiencia AR forman parte del alcance previsto; aún no existe una implementación móvil publicada. La lectura aumentada será un mecanismo complementario y no sustituirá el acompañamiento del padre o docente.
+Finalmente, Tale Star cuenta con una aplicación móvil Flutter para Android, disponible como APK, que integra lectura convencional y experiencia AR con Google ARCore: el usuario detecta una superficie plana, coloca virtualmente un cuento y navega sus páginas en el entorno físico. La lectura AR fue probada en un dispositivo Android y cuenta con evidencia en video. Esta experiencia complementa, pero no sustituye, el acompañamiento del padre o docente.
 
 La propuesta de Tale Star no pretende sustituir el criterio pedagógico del adulto ni afirmar que el uso de tecnología garantiza por sí mismo mejores resultados de aprendizaje. La plataforma busca proporcionar herramientas para que padres y docentes puedan producir contenido con una intención educativa explícita, manteniendo supervisión humana sobre el resultado generado.
 
@@ -396,7 +399,7 @@ Convertirse en una plataforma de referencia en Latinoamérica para la creación 
 
 **Innovación y tecnología**
 
-Tale Star prevé combinar inteligencia artificial generativa y realidad aumentada dentro de una solución multicomponente. La inteligencia artificial genera ilustraciones, imágenes y recursos musicales a partir de las configuraciones del usuario; la futura aplicación móvil Flutter ofrecerá la lectura de cuentos mediante AR. Esta capacidad móvil pertenece al alcance objetivo y todavía no cuenta con código publicado. El adulto escribe y revisa el texto de cada Story Page.
+Tale Star combina inteligencia artificial generativa y realidad aumentada dentro de una solución multicomponente. La inteligencia artificial genera ilustraciones por página, imágenes y recursos musicales a partir de las configuraciones del usuario; el cliente Flutter para Android integra lectura de cuentos con ARCore. El adulto redacta el texto de cada Story Page y solicita su ilustración.
 
 La innovación no reside únicamente en utilizar modelos generativos, sino en estructurar estas capacidades alrededor de un proceso orientado a la educación: el adulto define qué desea enseñar, determina las características del contenido, supervisa los resultados y decide cuándo y cómo utilizarlos.
 
@@ -451,7 +454,7 @@ A diferencia de herramientas generales de inteligencia artificial, Tale Star org
 
 Tale Star propone una solución digital multicomponente para padres y docentes que necesitan crear recursos educativos infantiles adaptados a objetivos específicos de aprendizaje.
 
-La solución comprende una Web Application orientada a la creación y administración de contenido, una RESTful API propia y servicios de inteligencia artificial para generación visual y musical. También prevé una aplicación móvil multiplataforma desarrollada con Flutter y Dart, que ofrecerá lectura de cuentos con realidad aumentada. La Web Application y el backend cuentan con código, pero aún no están desplegados públicamente; la aplicación móvil y la experiencia AR siguen en planificación. El usuario redacta manualmente el texto de los cuentos.
+La solución comprende una Web Application orientada a la creación y administración de contenido, una RESTful API propia y servicios de inteligencia artificial para generación visual y musical. La Web Application está desplegada en Vercel, la API/backend en Azure y la Landing Page en GitHub Pages. El cliente Flutter está disponible como APK para Android e incorpora lectura con ARCore, probada en dispositivo y documentada en video. El adulto redacta manualmente el texto de los cuentos y solicita las ilustraciones página por página.
 
 El producto busca disminuir el esfuerzo necesario para pasar de una necesidad educativa concreta a un recurso que pueda ser utilizado y supervisado por el adulto.
 
@@ -905,15 +908,15 @@ El objetivo del Competitive Analysis Landscape es determinar cómo Tale Star se 
 
 | Perfil / Aspecto | Tale Star<br><img src="./imgs/comp/TaleStar.png" alt="Logo de Tale Star" width="110"/> | Storywizard.ai<br><img src="./imgs/comp/StorywizardAi.png" alt="Logo de Storywizard ai" width="110"/> | Oscar Stories<br><img src="./imgs/comp/OscarStories.png" alt="Logo de Oscar Stories" width="110"/> | StoryJumper<br><img src="./imgs/comp/StoryJumper.png" alt="Logo de StoryJumper" width="110"/> |
 | --- | --- | --- | --- | --- |
-| **Overview** | Plataforma orientada a padres y docentes para crear contenido educativo infantil. Permite generar imágenes, canciones cortas y cuentos ilustrados construidos página por página, además de visualizar los cuentos mediante AR. | Plataforma basada en IA orientada a crear historias y experiencias educativas para familias, estudiantes y docentes. | Aplicación de cuentos infantiles personalizados generados mediante IA, principalmente orientada a familias. | Plataforma online para crear, compartir y publicar libros digitales, con fuerte presencia en contextos escolares. |
-| **Ventaja competitiva / valor ofrecido** | Integra generación de imágenes, canciones, creación controlada de cuentos página por página y lectura mediante AR en una misma propuesta. | Fuerte orientación educativa, herramientas para docentes, actividades de aprendizaje y capacidades de seguimiento. | Personalización del cuento alrededor del niño como protagonista y experiencia especializada en historias infantiles familiares. | Editor de libros maduro, creación por páginas, personalización de personajes, multimedia y herramientas de aula. |
+| **Overview** | Plataforma para crear contenido educativo infantil. La Web Application está desplegada en Vercel, la API/backend en Azure y la Landing Page en GitHub Pages; dispone de APK Android con cliente Flutter y lectura ARCore probada en dispositivo. | Plataforma basada en IA orientada a crear historias y experiencias educativas para familias, estudiantes y docentes. | Aplicación de cuentos infantiles personalizados generados mediante IA, principalmente orientada a familias. | Plataforma online para crear, compartir y publicar libros digitales, con fuerte presencia en contextos escolares. |
+| **Ventaja competitiva / valor ofrecido** | Integra generación de imágenes y canciones, creación adulta de cuentos página por página y lectura ARCore en Android dentro de una misma propuesta. | Fuerte orientación educativa, herramientas para docentes, actividades de aprendizaje y capacidades de seguimiento. | Personalización del cuento alrededor del niño como protagonista y experiencia especializada en historias infantiles familiares. | Editor de libros maduro, creación por páginas, personalización de personajes, multimedia y herramientas de aula. |
 | **Mercado objetivo** | Padres/cuidadores y docentes que trabajan con niños. | Familias, profesores, instituciones educativas y estudiantes K-12 de aproximadamente 5 a 18 años. | Niños de 2 a 12 años y sus familias. | Estudiantes, profesores, familias y personas interesadas en crear libros digitales. |
 | **Estrategias de marketing observables** | Posicionamiento inicial basado en creación de contenido educativo personalizado y supervisado por un adulto. | Segmenta explícitamente familias y docentes; ofrece pruebas gratuitas para profesores y planes específicos según cantidad de estudiantes. | Modelo gratuito con suscripción Premium y presencia en web, iOS y Android. | Creación online gratuita, herramientas y proyectos para profesores, integración con Google Classroom y monetización mediante productos publicados. |
-| **Productos y servicios** | Imágenes generadas mediante prompt; canciones cortas; cuentos construidos por páginas definiendo texto, personajes, acciones y objetos; ilustraciones por página; cuento completo; lectura AR sobre superficie plana. | Historias generadas mediante IA, ilustraciones, narración, ejercicios educativos, herramientas para profesores, PDF y múltiples idiomas. | Cuentos personalizados mediante IA, ilustraciones, narración y personalización de protagonistas, personajes, escenarios y moralejas. | Libros creados por páginas, texto, personajes, escenas, imágenes, IA para imágenes, voz, música, efectos de sonido y herramientas de aula. |
-| **Precios y costos** | El modelo comercial se definirá en una etapa posterior; el análisis considera costos estimados de infraestructura de ejecución, GPU, almacenamiento, procesamiento y runtimes generativos locales. El backend no define un proveedor de hosting. | 3 historias por USD 10; 6 historias por USD 18; 30 historias por USD 21 mensuales. Teacher Basic: USD 10/mes hasta 10 estudiantes. Teacher Ultimate: USD 29/mes hasta 40 estudiantes. | Oscar Premium: USD 49 por año, equivalente a USD 4.08 mensuales con facturación anual. Ofrece prueba gratuita y también paquetes de historias. | Creación online gratuita. PDF desde USD 2.99; Video Book desde USD 7.99; paperback desde USD 14.99; hardcover desde USD 27.99. |
-| **Canales de distribución** | Web Application y Mobile Application para lectura mediante AR. | Principalmente aplicación web. | Web, iOS y Android. | Aplicación web para computadora/iPad y productos digitales o físicos publicados. |
-| **Fortalezas** | Integra formatos diferentes y una experiencia AR sin abandonar la creación estructurada del cuento. | Producto ya especializado en educación y con herramientas dirigidas específicamente a docentes e instituciones. | Alto grado de personalización de historias infantiles y experiencia centrada claramente en familias. | Editor de libros consolidado, creación estructurada, multimedia y ecosistema educativo. |
-| **Debilidades** | Tale Star es una propuesta nueva, todavía sin usuarios reales ni validación de mercado. La calidad de las generaciones dependerá de la operación y mantenimiento de sus runtimes self-hosted. | Su amplitud funcional puede resultar mayor de la necesaria para usuarios que únicamente desean crear un recurso concreto. | Su foco principal es la generación de bedtime stories para familias y no la creación estructurada de recursos por parte de docentes. | El proceso de construcción del libro requiere mayor participación manual del usuario que una generación automática de historias completas. |
+| **Productos y servicios** | Web Application para crear imágenes, canciones y cuentos con texto redactado por el adulto e ilustraciones solicitadas por página; cliente Flutter Android con Imágenes, Cuentos, Música, Biblioteca, Perfil, Modo Niño con PIN y lectura ARCore. | Historias generadas mediante IA, ilustraciones, narración, ejercicios educativos, herramientas para profesores, PDF y múltiples idiomas. | Cuentos personalizados mediante IA, ilustraciones, narración y personalización de protagonistas, personajes, escenarios y moralejas. | Libros creados por páginas, texto, personajes, escenas, imágenes, IA para imágenes, voz, música, efectos de sonido y herramientas de aula. |
+| **Precios y costos** | El modelo comercial se definirá en una etapa posterior; el backend/API está desplegado en Azure. El análisis considera costos de alojamiento, generación, GPU, almacenamiento, procesamiento y operación. | 3 historias por USD 10; 6 historias por USD 18; 30 historias por USD 21 mensuales. Teacher Basic: USD 10/mes hasta 10 estudiantes. Teacher Ultimate: USD 29/mes hasta 40 estudiantes. | Oscar Premium: USD 49 por año, equivalente a USD 4.08 mensuales con facturación anual. Ofrece prueba gratuita y también paquetes de historias. | Creación online gratuita. PDF desde USD 2.99; Video Book desde USD 7.99; paperback desde USD 14.99; hardcover desde USD 27.99. |
+| **Canales de distribución** | Web Application en Vercel, Landing Page pública en GitHub Pages y aplicación móvil Flutter distribuida como APK Android; la API/backend opera en Azure. | Principalmente aplicación web. | Web, iOS y Android. | Aplicación web para computadora/iPad y productos digitales o físicos publicados. |
+| **Fortalezas** | Integra distintos formatos y una experiencia ARCore disponible en Android con la creación estructurada de cuentos; la prueba en dispositivo está documentada en video. | Producto ya especializado en educación y con herramientas dirigidas específicamente a docentes e instituciones. | Alto grado de personalización de historias infantiles y experiencia centrada claramente en familias. | Editor de libros consolidado, creación estructurada, multimedia y ecosistema educativo. |
+| **Debilidades** | La validación de mercado con los segmentos objetivo sigue pendiente; también requieren seguimiento los costos y la continuidad operativa de las capacidades generativas. La aplicación móvil disponible corresponde al canal Android. | Su amplitud funcional puede resultar mayor de la necesaria para usuarios que únicamente desean crear un recurso concreto. | Su foco principal es la generación de bedtime stories para familias y no la creación estructurada de recursos por parte de docentes. | El proceso de construcción del libro requiere mayor participación manual del usuario que una generación automática de historias completas. |
 | **Oportunidades** | Posicionarse mediante la combinación concreta de cuentos controlados por página, imágenes, canciones y lectura AR sin convertirse en un LMS o plataforma educativa integral. | Continuar ampliando adopción educativa e institucional. | Expandir el uso de historias personalizadas hacia más contextos educativos. | Incorporar progresivamente capacidades generativas a su editor existente. |
 | **Amenazas** | Competidores establecidos pueden incorporar funcionalidades similares; las herramientas generales de IA pueden reducir la percepción de diferenciación; los costos de servicios generativos pueden afectar el modelo de negocio. | Crecimiento continuo de herramientas EdTech generativas. | Aparición de nuevas herramientas de generación de historias personalizadas. | Herramientas de IA capaces de producir cuentos completos con menor intervención manual. |
 
@@ -1013,11 +1016,11 @@ El usuario adulto podrá definir los elementos principales del contenido y revis
 
 **Táctica 7 — Utilizar la realidad aumentada como experiencia complementaria de lectura**
 
-Los productos analizados concentran principalmente sus propuestas en la creación, personalización o lectura convencional de historias y libros digitales. Tale Star aprovechará la oportunidad identificada en el Landscape incorporando una experiencia complementaria de realidad aumentada para los cuentos creados.
+Los productos analizados concentran principalmente sus propuestas en la creación, personalización o lectura convencional de historias y libros digitales. Tale Star ofrece una experiencia complementaria de realidad aumentada para los cuentos creados mediante su cliente Flutter para Android con ARCore.
 
-La aplicación móvil permitirá detectar una superficie plana y colocar virtualmente el cuento para que el usuario pueda visualizar sus páginas mediante realidad aumentada.
+La aplicación móvil Flutter para Android permite detectar una superficie plana y colocar virtualmente el cuento para visualizar sus páginas mediante ARCore. La prueba en un dispositivo Android está documentada en video.
 
-La AR no reemplazará al creador de cuentos ni será considerada el único elemento diferenciador de Tale Star. Funcionará como una extensión de la experiencia de lectura y como parte de la combinación de capacidades que conforman la propuesta del producto.
+La AR no reemplaza al creador de cuentos ni será considerada el único elemento diferenciador de Tale Star. Funciona como una extensión de la experiencia de lectura y como parte de la combinación de capacidades que conforman la propuesta del producto.
 
 Para mantener el alcance delimitado, esta experiencia no incorporará animaciones 3D, personajes interactivos ni funcionalidades adicionales que no formen parte de la propuesta establecida.
 
@@ -1546,7 +1549,7 @@ Los Acceptance Criteria se expresan mediante escenarios Gherkin utilizando Dado�
 | **US44**             | Seleccionar el idioma de una canción                  | Como usuario, deseo seleccionar español o inglés como idioma de la canción para determinar el idioma utilizado en el contenido vocal.                                                                                              | **E01 – Español:** Dado que la pieza tiene salida de tipo Canción, cuando el usuario selecciona Español, entonces el idioma de generación vocal queda establecido como español.<br><br>**E02 – Inglés:** Dado que la pieza tiene salida de tipo Canción, cuando el usuario selecciona Inglés, entonces el idioma de generación vocal queda establecido como inglés.                                                                                                                                                                                                                                                                                   | EP05                      |
 | **US45**             | Consultar el caption construido                       | Como usuario, deseo visualizar el caption musical generado automáticamente a partir de mi configuración para comprender la descripción utilizada durante la generación.                                                            | **E01 – Construcción:** Dado que el usuario ha definido la dirección musical, cuando el sistema construye el caption, entonces este representa los parámetros seleccionados.<br><br>**E02 – Actualización:** Dado que se modifica la dirección musical, cuando el caption vuelve a construirse, entonces refleja la configuración vigente.                                                                                                                                                                                                                                                                                                            | EP05                      |
 | **US46**             | Editar el caption construido                          | Como usuario, deseo modificar manualmente el caption musical construido por Tale Star para realizar ajustes adicionales antes de generar la pieza.                                                                                 | **E01 – Edición:** Dado que existe un caption construido, cuando el usuario modifica su contenido, entonces el sistema conserva la versión editada para la generación.<br><br>**E02 – Persistencia:** Dado que el caption fue editado y la configuración se conserva, cuando el usuario continúa preparando la pieza, entonces no se reemplaza automáticamente la edición sin una nueva acción del usuario.                                                                                                                                                                                                                                           | EP05                      |
-| **US47**             | Configurar la duración                                | Como usuario, deseo definir la duración de la pieza musical para ajustarla al contenido que necesito.                                                                                                                              | **E01 – Rango válido:** Dado que el usuario selecciona una duración entre 10 segundos y 4 minutos 30 segundos, cuando guarda la configuración, entonces el sistema acepta el valor.<br><br>**E02 – Fuera de rango:** Dado que la duración solicitada se encuentra fuera del rango permitido, cuando se intenta utilizarla, entonces el sistema no acepta ese valor como duración válida.                                                                                                                                                                                                                                                              | EP05                      |
+| **US47**             | Configurar la duración                                | Como usuario, deseo definir la duración de la pieza musical para ajustarla al contenido que necesito.                                                                                                                              | **E01 – Rango válido:** Dado que el usuario selecciona una duración entre 30 y 210 segundos, incluidos los extremos, cuando guarda la configuración, entonces el sistema acepta el valor.<br><br>**E02 – Fuera de rango:** Dado que la duración solicitada se encuentra fuera del rango permitido, cuando se intenta utilizarla, entonces el sistema no acepta ese valor como duración válida.                                                                                                                                                                                                                                                              | EP05                      |
 | **US48**             | Configurar los BPM                                    | Como usuario, deseo definir los BPM de una pieza para controlar su tempo.                                                                                                                                                          | **E01 – BPM definido:** Dado que el usuario proporciona un valor de BPM válido, cuando conserva la configuración musical, entonces el sistema lo asocia a la pieza.<br><br>**E02 – Modificación:** Dado que ya existe un BPM configurado, cuando el usuario proporciona otro valor válido, entonces se utiliza el nuevo valor.                                                                                                                                                                                                                                                                                                                        | EP05                      |
 | **US49**             | Crear la estructura de una canción                    | Como usuario, deseo dividir una canción en diferentes secciones para controlar cómo evoluciona a lo largo de la pieza.                                                                                                             | **E01 – Estructura:** Dado que la salida corresponde a una composición estructurable, cuando el usuario define una secuencia de secciones, entonces el sistema conserva su orden.<br><br>**E02 – Información independiente:** Dado que existen varias secciones, cuando se modifica una de ellas, entonces sus datos específicos no reemplazan automáticamente la configuración de las demás.                                                                                                                                                                                                                                                         | EP05                      |
 | **US50**             | Agregar una sección musical                           | Como usuario, deseo agregar nuevas secciones a la estructura para construir la secuencia completa de la canción.                                                                                                                   | **E01 – Nueva sección:** Dado que existe una estructura musical, cuando el usuario agrega una sección, entonces esta se incorpora a la secuencia.<br><br>**E02 – Configuración:** Dado que la nueva sección existe, cuando se le asignan tipo, modificador y contenido, entonces esos valores quedan asociados a la sección correspondiente.                                                                                                                                                                                                                                                                                                          | EP05                      |
@@ -1694,7 +1697,7 @@ La realidad aumentada representa un diferenciador tecnológico, pero no constitu
 
 Desde una perspectiva social, Tale Star mantiene al adulto como responsable de configurar, revisar y decidir la utilización del contenido. El producto no plantea que la inteligencia artificial sustituya al padre, cuidador o docente ni garantiza resultados pedagógicos por sí misma.
 
-Desde una perspectiva económica, la propuesta busca reducir esfuerzo de búsqueda, adaptación y producción, aunque su viabilidad también dependerá de los costos de infraestructura de ejecución, GPU, almacenamiento, procesamiento y operación de los runtimes generativos locales. El backend no define si esa infraestructura se contrata a un proveedor cloud o se opera en otro entorno.
+Desde una perspectiva económica, la propuesta busca reducir el esfuerzo de búsqueda, adaptación y producción, aunque su viabilidad también dependerá de los costos de infraestructura, GPU, almacenamiento, procesamiento y operación de las capacidades generativas. La API/backend está desplegada en Azure; sus costos de servicio y operación requieren seguimiento.
 
 Desde una perspectiva global, la problemática de selección y personalización de contenido digital puede presentarse en diferentes contextos culturales y educativos. Sin embargo, la solución debe evitar asumir que un mismo contenido resulta automáticamente apropiado para todos los niños o contextos.
 
@@ -1915,8 +1918,8 @@ Los escenarios de atributos de calidad permiten especificar de manera concreta c
 | ID | Atributo | Fuente | Estímulo | Artefacto | Entorno | Respuesta | Medida |
 |---|---|---|---|---|---|---|---|
 | **QAS01** | Performance | Web Application / Mobile Application | Solicita información de la Biblioteca o de un cuento | REST API | Operación normal | Recupera y devuelve la información solicitada sin ejecutar procesos de generación mediante IA | **p95 ≤ 500 ms** en operaciones sin generación de IA |
-| **QAS02** | Performance | Usuario autenticado | Solicita la generación de una imagen o pieza musical | Generative Media | Operación normal | Crea un `GenerationJob` y devuelve el control al cliente sin esperar la finalización de la generación | **HTTP 202 (`Accepted`) + `generationId` ≤ 1 s**, excluyendo la latencia de red externa |
-| **QAS03** | Availability / Reliability | Z-Image-Turbo / ACE-Step 1.5 Turbo adapters | El runtime local falla, deja de responder o no completa una generación | Generative Media | Operación normal con un `GenerationJob` activo | Una excepción capturada marca el job como `Failed` y mantiene operativa la API. Una terminación abrupta del Worker puede dejarlo en `Processing`, como se precisa en QR01. | Validar el cierre de jobs con fallos capturados y registrar el tratamiento operativo de jobs detenidos en `Processing`. |
+| **QAS02** | Performance | Usuario autenticado | Solicita la generación de una imagen o pieza musical | Generative Media | Operación normal | Crea un `GenerationJob` y devuelve el control al cliente sin esperar la finalización de la generación | **HTTP 202 (`Accepted`) + `id` ≤ 1 s**, excluyendo la latencia de red externa |
+| **QAS03** | Availability / Reliability | Z-Image-Turbo / ACE-Step 1.5 Turbo adapters | El runtime local falla, deja de responder o no completa una generación | Generative Media | Operación normal con un `GenerationJob` activo | Una excepción capturada marca el job como `Failed` y mantiene operativa la API. Si el proceso se interrumpe, el siguiente Worker que adquiere el bloqueo devuelve a `Pending` los trabajos abandonados en `Processing`. | Validar el cierre de jobs con fallos capturados y comprobar la recuperación de trabajos interrumpidos descrita en QR01. |
 | **QAS04** | Security | Cliente | Solicita un recurso protegido sin autorización válida o intenta acceder a un recurso ajeno | REST API / Identity & Access | Operación normal | Rechaza la solicitud sin devolver contenido privado; una credencial inválida recibe `401` y un recurso ausente o ajeno responde `404`. | Validar `401` para autenticación inválida y `404` para ocultar recursos inexistentes o no propios. |
 | **QAS05** | Modifiability | Developer | Modifica el motor de generación o el catálogo de estilos | Generative Media | Mantenimiento | Permite realizar el cambio de forma aislada mediante adapters y/o configuración, sin afectar el dominio de Creative Authoring | **0 cambios** en el dominio de Creative Authoring |
 | **QAS06** | Reliability | Usuario | Guarda una creación o contenido generado | Content Library | Operación normal | Persiste la metadata de Biblioteca y la referencia al Story o asset exitoso para su consulta posterior. La entrada no conserva el payload original del job para editarlo o regenerarlo. | Validar la recuperación de cada referencia guardada y la autorización de su propietario. |
@@ -1936,17 +1939,17 @@ Los constraints expresan restricciones técnicas del diseño objetivo y se docum
 |---|---|---|---|
 | **CT01** | RESTful API interna propia | Como Developer, deseo que la integración entre los productos y componentes de Tale Star se realice mediante una API RESTful propia, para mantener un contrato común de comunicación. | La solución expone una REST API propia mediante contratos HTTP/JSON. Las aplicaciones Web y Mobile utilizan esta API para acceder a las capacidades del sistema. |
 | **CT02** | Web Application | Como Developer, deseo que Tale Star disponga de una Web Application, para proporcionar el acceso web a las capacidades de creación y gestión de contenido. | La solución dispone de una Web Application independiente de la Mobile Application y utiliza la REST API propia para comunicarse con los servicios del sistema. |
-| **CT03** | Mobile Application prevista con Flutter + Dart | Como Developer, deseo implementar la Mobile Application utilizando Flutter y Dart, para disponer de una aplicación móvil que integre las capacidades móviles de Tale Star. | La aplicación se implementará con **Flutter + Dart**, consumirá la REST API propia e incluirá la experiencia de lectura AR ejecutada localmente. Flutter permite orientar el producto a iOS y Android; para la prueba final de esta entrega se prevé validar y distribuir únicamente Android por los costos asociados a la publicación en iOS. |
+| **CT03** | Mobile Application con Flutter + Dart | Como Developer, deseo implementar la Mobile Application utilizando Flutter y Dart, para disponer de una aplicación móvil que integre las capacidades móviles de Tale Star. | La aplicación se implementa con **Flutter y Dart**, consume la REST API propia y ejecuta la lectura AR en el dispositivo. La entrega distribuye un APK Android. |
 | **CT04** | Landing Page | Como Developer, deseo disponer de una Landing Page separada de la Web Application, para presentar la propuesta de Tale Star y dirigir al usuario hacia los puntos de acceso correspondientes. | La solución dispone de una Landing Page conceptualmente separada de la Web Application. La Landing Page proporciona los accesos definidos hacia los productos disponibles. |
-| **CT05** | Generación de imágenes con Z-Image-Turbo | Como Developer, deseo utilizar **Z-Image-Turbo** para generación de imágenes mediante el Worker configurable de Tale Star. | Cuando se selecciona `zimage`, `ZImageAdapter` ejecuta Diffusers/PyTorch dentro del proceso Worker a través del puerto de generación; el runtime no se expone como una API a los clientes. |
+| **CT05** | Generación de imágenes con Z-Image-Turbo | Como Developer, deseo utilizar **Z-Image-Turbo** para generación de imágenes mediante el Worker configurable de Tale Star. | El Worker usa el puerto de generación de imágenes. `ComfyUIAdapter` invoca un servicio privado ComfyUI con Z-Image Turbo y `ZImageAdapter` ofrece la integración directa con Diffusers y PyTorch. Los clientes solicitan el trabajo por la API de Tale Star. |
 | **CT06** | Generación musical con ACE-Step 1.5 Turbo | Como Developer, deseo utilizar **ACE-Step 1.5 Turbo** para generación musical mediante el Worker configurable de Tale Star. | Cuando se selecciona `acestep`, `AceStepAdapter` usa la integración Python local de ACE-Step dentro del Worker; Creative Authoring no invoca directamente el runtime. |
 | **CT07** | StyleProfiles configurables | Como Developer, deseo combinar perfiles visuales propiedad del usuario con configuraciones de estilo mantenidas por el servidor, para enriquecer las solicitudes de generación de imágenes. | Creative Authoring permite crear y mantener StyleProfiles por usuario; Generative Media puede añadir sus detalles al payload. `ZImageAdapter` también resuelve perfiles del registro JSON y sus opciones LoRA. El backend no aplica un límite de tres perfiles. |
-| **CT08** | AR local únicamente en Mobile mediante ArRuntime | Como Developer, deseo que la experiencia de realidad aumentada se ejecute localmente y únicamente en la Mobile Application, para utilizar las capacidades AR del dispositivo. | La experiencia AR se ejecutará mediante **ArRuntime** dentro de la Mobile Application. El procesamiento AR pertenecerá al cliente móvil y no se desplegará en la Web Application ni en el servidor. |
+| **CT08** | AR local únicamente en Mobile mediante ArRuntime | Como Developer, deseo que la experiencia de realidad aumentada se ejecute localmente y únicamente en la Mobile Application, para utilizar las capacidades AR del dispositivo. | El cliente Flutter integra una vista nativa con **ARCore** en Android para detectar planos y anclar el contenido durante la lectura. |
 | **CT09** | JWT para recursos privados | Como Developer, deseo utilizar **JWT** para proteger los recursos privados de Tale Star, para controlar el acceso a la información asociada a los usuarios. | Las solicitudes a recursos privados requieren una credencial JWT válida. Las solicitudes sin autorización válida son rechazadas y no permiten acceder al contenido protegido. |
 | **CT10** | Runtimes de IA no accesibles directamente desde clientes | Como Developer, deseo mantener los runtimes de IA aislados de los clientes Web y Mobile, para evitar que estos accedan directamente a los motores de generación. | Los clientes no realizan llamadas directas a Z-Image-Turbo ni a ACE-Step 1.5 Turbo. Las solicitudes de generación pasan por los componentes internos de Tale Star definidos para este propósito. |
 | **CT11** | Conservación de configuración para editar o regenerar *(no implementado en Biblioteca)* | Como Developer, deseo conservar la configuración original utilizada para una generación y recuperarla desde Biblioteca para editarla o generar otra versión. | **Estado del backend actual:** las entradas de Biblioteca guardan una referencia al Story o al asset exitoso y metadata propia, pero no enlazan el `GenerationJob` ni exponen el payload original para recuperarlo, editarlo o regenerarlo. Esta restricción no está satisfecha. |
 
-La verificación del backend confirma una REST API propia, JWT y la ruta de generación aislada tras el Worker. Docker Compose selecciona Z-Image y ACE-Step por defecto, mientras que `Settings` sin configuración usa generadores fake. El límite original de tres StyleProfiles no existe en el código y se reemplaza arriba por el soporte real de perfiles por usuario y registro JSON. CT11 permanece sin cumplir. CT02, CT03, CT04 y CT08 corresponden a clientes y AR, cuyo código no forma parte del backend revisado.
+El backend propio autentica con JWT y aísla las operaciones de generación tras el Worker. La web y Android consumen el mismo contrato REST. Los perfiles visuales se guardan por usuario y el servidor conserva su registro JSON de opciones y estilos. CT11 queda como brecha de la Biblioteca.
 
 <a id="413-architectural-drivers-backlog"></a>
 ### 4.1.3. Architectural Drivers Backlog
@@ -1974,17 +1977,17 @@ El Architectural Drivers Backlog reúne los principales elementos que condiciona
 | **QD10** | Operational Simplicity | Quality Attribute Driver | Medium | Medium |
 | **CT01** | RESTful API interna propia | Constraint | — | — |
 | **CT02** | Web Application | Constraint | — | — |
-| **CT03** | Mobile Application prevista con Flutter + Dart | Constraint | — | — |
+| **CT03** | Mobile Application con Flutter + Dart | Constraint | — | — |
 | **CT04** | Landing Page | Constraint | — | — |
 | **CT05** | Generación local de imagen con Z-Image-Turbo | Constraint | — | — |
 | **CT06** | Generación local de música con ACE-Step 1.5 Turbo | Constraint | — | — |
 | **CT07** | StyleProfiles configurables por usuario y registro JSON | Constraint | — | — |
-| **CT08** | AR ejecutada localmente y solo en Mobile mediante ArRuntime | Constraint | — | — |
+| **CT08** | AR ejecutada en Android mediante ARCore | Constraint | — | — |
 | **CT09** | JWT para recursos privados | Constraint | — | — |
 | **CT10** | Runtimes de IA no accesibles directamente desde clientes | Constraint | — | — |
 | **CT11** | Recuperar configuración original para edición/regeneración *(no implementado en Biblioteca)* | Constraint | — | — |
 
-Como sustento de los drivers y decisiones consideradas para la construcción del Architectural Drivers Backlog, se priorizan las necesidades que condicionan el funcionamiento y la estructura de Tale Star. La generación multimodal, la creación personalizada de cuentos y la recuperación de configuraciones son objetivos del producto; la última permanece como una brecha porque la Biblioteca actual conserva referencias y metadata, no el payload original para editar o regenerar. La generación no bloqueante, el aislamiento de los runtimes, la modificabilidad y el control de GPU corresponden al Worker y a los adaptadores Python locales definidos por el backend. Docker Compose describe los contenedores y recursos de ejecución, pero no fija un proveedor cloud. Los constraints de cliente Web, Mobile y AR expresan decisiones de producto cuyo código no forma parte del backend revisado.
+Como sustento de los drivers y decisiones consideradas para la construcción del Architectural Drivers Backlog, se priorizan las necesidades que condicionan el funcionamiento y la estructura de Tale Star. La generación multimodal, la creación personalizada de cuentos y la recuperación de configuraciones son objetivos del producto; la última permanece como una brecha porque la Biblioteca actual conserva referencias y metadata, no el payload original para editar o regenerar. La generación no bloqueante, el aislamiento de los runtimes, la modificabilidad y el control de GPU corresponden al Worker y a los adaptadores del backend. Docker Compose describe las unidades ejecutadas en Azure. Los clientes implementados se documentan en la sección 4.3.
 
 <a id="414-architectural-design-decisions"></a>
 ### 4.1.4. Architectural Design Decisions
@@ -2013,10 +2016,10 @@ La matriz compara patrones y tácticas con los drivers que motivan cada decisió
 | Iteración / decisión | Drivers y escenarios | Patrones o tácticas evaluados | Criterios de evaluación | Selección y trade-off |
 | --- | --- | --- | --- | --- |
 | Límite y estilo de arquitectura | QD03, QD05, QD07; QAS05, QAS10 | Layered Monolith, Modular Monolith, Microservices | Separación de cambios, claridad de contextos y carga de despliegue/operación. | Modular Monolith: mantiene límites internos con despliegue sencillo; comparte proceso y despliegue. |
-| Generación de larga duración | QD01, QD03, QD07; QAS02, QAS03, QAS08 | Ejecución síncrona, GenerationJob + Worker, broker distribuido | Tiempo de respuesta, estado durable, aislamiento de fallos y complejidad operacional. | GenerationJob en SQLite + Worker: desacopla la respuesta HTTP y persiste estado; no recupera automáticamente jobs tras una caída abrupta. |
-| Persistencia multiusuario | QD06, CT11; QAS01, QAS04, QAS08 | SQLite WAL, PostgreSQL, MongoDB | Modelo relacional, ejecución en un solo host, escrituras concurrentes y esfuerzo de operación. | SQLite WAL: simplifica el despliegue actual de un solo host y admite lecturas concurrentes con escritura; solo permite un writer a la vez. No se afirma capacidad validada para alta concurrencia multiusuario; PostgreSQL es la alternativa si crece la carga de escritura o se requiere acceso desde varios hosts. |
+| Generación de larga duración | QD01, QD03, QD07; QAS02, QAS03, QAS08 | Ejecución síncrona, GenerationJob + Worker, broker distribuido | Tiempo de respuesta, estado durable, aislamiento de fallos y complejidad operacional. | GenerationJob persistente y Worker separado. La API responde antes de la ejecución y el Worker recupera estados abandonados bajo el bloqueo compartido. |
+| Persistencia multiusuario | QD06, CT11; QAS01, QAS04, QAS08 | SQLite WAL, PostgreSQL, MongoDB | Modelo relacional, ejecución en un solo host, escrituras concurrentes y esfuerzo de operación. | PostgreSQL administrado en Supabase para compartir registros entre API y Worker mediante una conexión TLS. SQLite WAL sigue disponible para desarrollo local. Los objetivos de capacidad requieren pruebas de carga. |
 | Integración de modelos | QD03, QD05; CT05, CT06; QAS03, QAS05 | SDK directo, Ports & Adapters con ejecución local, servicio administrado externo | Sustituir motores sin propagar sus contratos al dominio y respetar la configuración local implementada. | Ports & Adapters con ZImageAdapter y AceStepAdapter: aísla bibliotecas Python; exige mantener dependencias/modelos en el Worker. |
-| Persistencia de medios | QD06, CT11; QAS06 | BLOB en base de datos, filesystem + metadata, object storage | Tamaño de archivos, simplicidad local, consistencia entre bytes y metadata. | Filesystem local + metadata SQLite: mantiene los bytes fuera de la BD; requiere respaldos y tratamiento de archivos huérfanos. |
+| Persistencia de medios | QD06, CT11; QAS06 | BLOB en base de datos, filesystem + metadata, object storage | Tamaño de archivos, simplicidad local, consistencia entre bytes y metadata. | Volumen Docker de Azure para los archivos y PostgreSQL para los metadatos. La operación requiere respaldar y mantener consistentes ambos recursos. |
 | Acceso de clientes | QD04, CT01; QAS04, QAS09 | Sesiones de servidor, JWT | Consumo REST por clientes Web/Mobile, autorización por propietario y gestión segura de credenciales. | JWT: se ajusta a los clientes REST y a la autorización por usuario; requiere custodia, expiración y renovación seguras. |
 
 Las decisiones individuales y sus consecuencias se detallan a continuación.
@@ -2026,15 +2029,15 @@ Las decisiones individuales y sus consecuencias se detallan a continuación.
 | **DEC01** | Architecture Style | FD01, FD02, FD03, QD03, QD05, QD07 | **Layered Monolith:** despliegue simple y menor complejidad inicial. **Modular Monolith:** mantiene límites claros y un despliegue sencillo. **Microservices:** permite independencia de despliegue y escalamiento individual. | **Layered:** simplicidad inicial. **Modular:** equilibrio entre modularidad y operación. **Microservices:** mayor independencia de despliegue. | **Layered:** puede aumentar el acoplamiento. **Modular:** los módulos comparten proceso y despliegue. **Microservices:** introduce complejidad distribuida, comunicación entre servicios y mayor carga operativa. | **Modular Monolith** | Se priorizan límites claros entre módulos y Bounded Contexts sin asumir la complejidad distribuida de microservices. El trade-off es una menor independencia de despliegue frente a microservices. |
 | **DEC02** | Internal Module Architecture | QD05, QD03, FD03, CT10 | **Transaction Script:** implementación simple orientada a operaciones. **Layered:** separación tradicional de responsabilidades. **Ports & Adapters:** aislamiento del dominio frente a infraestructura y proveedores externos. | **Transaction Script:** simplicidad. **Layered:** estructura clara. **Ports & Adapters:** mayor aislamiento y modificabilidad. | **Transaction Script:** puede concentrar lógica y dificultar su evolución. **Layered:** puede generar dependencias rígidas. **Ports & Adapters:** requiere más abstracciones y disciplina. | **Ports & Adapters + Domain/Application/Interfaces/Infrastructure** | Se obtiene mayor aislamiento entre dominio e infraestructura, especialmente frente a los runtimes de IA. El trade-off es una mayor cantidad de interfaces, adapters y reglas de dependencia. |
 | **DEC03** | Application Pattern | QD01, FD03, QD06 | **CRUD con servicios:** operaciones directas de aplicación. **Lightweight CQRS:** separa Commands y Queries. **CQRS + Event Sourcing:** permite historial de eventos y replay. | **CRUD con servicios:** baja complejidad y coincide con las operaciones implementadas. **Lightweight CQRS:** separa intenciones. **Event Sourcing:** conserva trazabilidad e historial completo. | **CRUD con servicios:** no ofrece modelos explícitos de Commands/Queries ni historial de eventos. **Lightweight CQRS:** añade estructura. **Event Sourcing:** introduce complejidad e infraestructura innecesaria para el alcance actual. | **Servicios de aplicación y repositorios con operaciones CRUD** | `CreativeAuthoringService`, `GenerationJobService` y `ContentLibraryService` coordinan métodos de aplicación y repositorios. El backend no implementa Commands, Queries, Handlers ni Event Sourcing como patrones explícitos. |
-| **DEC04** | Backend | FD01, QD03, QD05, CT05, CT06 | **NestJS:** estructura backend con TypeScript. **ASP.NET Core:** alto rendimiento y estructura robusta. **Python + FastAPI:** integración directa con el ecosistema Python de los runtimes de IA. | **NestJS:** organización y ecosistema TypeScript. **ASP.NET Core:** rendimiento y robustez. **Python/FastAPI:** integración con runtimes Python/PyTorch. | **NestJS:** requiere integrar un stack diferente con los runtimes de IA. **ASP.NET Core:** aumenta la separación tecnológica. **Python/FastAPI:** requiere mantener consistencia entre tipos y contratos Python. | **Python 3.12 + FastAPI** | FastAPI compone los routers de los cuatro contextos en un monolito modular; los modelos se invocan mediante adaptadores Python locales desde el Worker. El backend aporta imágenes Docker para API y Worker. Google Cloud Run es el destino previsto para el backend; el repositorio aún no contiene su configuración de despliegue y la persistencia local debe adaptarse antes de publicarlo. |
-| **DEC05** | Persistence | FD03, QD06, CT11 | **SQLite WAL:** persistencia local en archivo. **PostgreSQL:** servicio relacional con mayor capacidad de concurrencia y crecimiento. **MongoDB:** esquema documental flexible. | **SQLite:** operación sencilla en un solo host. **PostgreSQL:** mayor concurrencia y despliegue dedicado. **MongoDB:** flexibilidad documental. | **SQLite:** serializa las escrituras y el modo WAL requiere que los procesos estén en el mismo host. **PostgreSQL:** mayor complejidad operativa. **MongoDB:** no se ajusta directamente al modelo relacional definido. | **SQLite WAL + ORM/migrations** | Se elige SQLite para el MVP porque Compose ejecuta API y Worker en un único host y la metadata se organiza en relaciones estructuradas. WAL permite que lectores y escritor convivan, pero mantiene un solo escritor; la app valida ownership de varios usuarios, aunque esta decisión no implica capacidad demostrada para una carga multiusuario intensa. Si aumentan las escrituras concurrentes o se distribuye el backend entre hosts, se debe migrar a PostgreSQL. [SQLite WAL](https://www.sqlite.org/wal.html) |
-| **DEC06** | Long-running generation | QD01, QD03, QD07 | **Synchronous:** espera el resultado durante la solicitud. **GenerationJob + Worker:** procesa la generación como un trabajo persistente. **Distributed broker:** distribuye trabajos entre workers. | **Synchronous:** simplicidad. **GenerationJob:** evita bloquear y permite controlar jobs. **Broker:** facilita escalamiento distribuido. | **Synchronous:** bloquea solicitudes y dificulta controlar concurrencia. **GenerationJob:** requiere gestionar estados y errores. **Broker:** añade infraestructura y complejidad operativa. | **GenerationJob en SQLite + Python Worker** | El API confirma `Pending` con `202`; el Worker reclama filas pendientes mediante una actualización condicional y el lock de archivo serializa el uso local de GPU. SQLite actúa como cola durable; no se configura un broker ni recuperación automática de jobs que quedaron en `Processing`. |
-| **DEC07** | AI boundary | QD03, QD05, CT05–CT10 | **Direct SDK:** integración directa. **Ports & Adapters:** aislamiento mediante interfaces. **Servicio generativo administrado:** delegación del procesamiento fuera de la infraestructura del proyecto. | **Direct SDK:** menor cantidad de capas. **Ports & Adapters:** desacoplamiento y modificabilidad. **Servicio administrado:** reduce la carga de infraestructura propia. | **Direct SDK:** propaga contratos de las bibliotecas al resto del backend. **Ports & Adapters:** requiere mappings adicionales. **Servicio administrado:** no corresponde a los adaptadores de inferencia incluidos en el backend. | **Ports & Adapters + adaptadores Python locales** | `ZImageAdapter` invoca Diffusers/PyTorch y `AceStepAdapter` usa la API Python de ACE-Step dentro del Worker. No hay una llamada HTTP interna a un servicio de inferencia; el trade-off es mantener dependencias y modelos en el contenedor/proceso del Worker. |
-| **DEC08** | Mobile | FD05, FD06, QD08, CT03 | **Kotlin/Swift:** desarrollo nativo. **React Native:** aplicación multiplataforma. **Flutter:** aplicación multiplataforma con una base de código. | **Kotlin/Swift:** acceso directo a capacidades nativas. **React Native:** reutilización de código. **Flutter:** base de código compartida y cumplimiento del constraint definido. | **Kotlin/Swift:** requiere mantener plataformas separadas. **React Native:** puede requerir integración nativa para AR. **Flutter:** puede requerir bridge nativo para determinadas capacidades de ARCore/ARKit. | **Flutter + Dart** | Se prevé una base de código móvil para Android e iOS; para la prueba final de esta entrega se priorizará Android por los costos de publicación y pruebas en iOS. El alcance móvil incluye lectura de Stories con AR local, sujeto a implementación futura. |
-| **DEC09** | AR | FD06, QD08, CT08 | **Server-side:** procesamiento en servidor. **WebAR:** experiencia AR mediante navegador. **On-device:** procesamiento local en el dispositivo. | **Server-side:** centraliza procesamiento. **WebAR:** evita depender exclusivamente de una aplicación nativa. **On-device:** aprovecha cámara, sensores y capacidades AR del dispositivo. | **Server-side:** no aprovecha adecuadamente capacidades locales. **WebAR:** presenta restricciones de compatibilidad y capacidades. **On-device:** depende de capacidades, permisos y sensores del dispositivo. | **On-device AR mediante ArRuntime; bridge nativo hacia ARCore/ARKit cuando sea necesario** | Se cumple el procesamiento local establecido para la experiencia AR. El trade-off es la dependencia respecto de las capacidades y permisos del dispositivo móvil. |
+| **DEC04** | Backend | FD01, QD03, QD05, CT05, CT06 | **NestJS:** estructura backend con TypeScript. **ASP.NET Core:** alto rendimiento y estructura robusta. **Python + FastAPI:** integración directa con el ecosistema Python de los runtimes de IA. | **NestJS:** organización y ecosistema TypeScript. **ASP.NET Core:** rendimiento y robustez. **Python/FastAPI:** integración con runtimes Python/PyTorch. | **NestJS:** requiere integrar un stack diferente con los runtimes de IA. **ASP.NET Core:** aumenta la separación tecnológica. **Python/FastAPI:** requiere mantener consistencia entre tipos y contratos Python. | **Python 3.12 + FastAPI** | FastAPI compone los cuatro contextos en un monolito modular. Azure ejecuta la API y el Worker con Docker Compose y Caddy recibe las solicitudes HTTPS. |
+| **DEC05** | Persistence | FD03, QD06, CT11 | **SQLite WAL:** persistencia local en archivo. **PostgreSQL:** servicio relacional con mayor capacidad de concurrencia y crecimiento. **MongoDB:** esquema documental flexible. | **SQLite:** operación sencilla en un solo host. **PostgreSQL:** mayor concurrencia y despliegue dedicado. **MongoDB:** flexibilidad documental. | **SQLite:** serializa las escrituras y el modo WAL requiere que los procesos estén en el mismo host. **PostgreSQL:** mayor complejidad operativa. **MongoDB:** no se ajusta directamente al modelo relacional definido. | **PostgreSQL en Supabase + SQLAlchemy y Alembic** | La base administrada conserva las relaciones del dominio y el estado de los trabajos. API y Worker usan psycopg y Session Pooler con verificación TLS. SQLite WAL facilita la ejecución local de desarrollo. |
+| **DEC06** | Long-running generation | QD01, QD03, QD07 | **Synchronous:** espera el resultado durante la solicitud. **GenerationJob + Worker:** procesa la generación como un trabajo persistente. **Distributed broker:** distribuye trabajos entre workers. | **Synchronous:** simplicidad. **GenerationJob:** evita bloquear y permite controlar jobs. **Broker:** facilita escalamiento distribuido. | **Synchronous:** bloquea solicitudes y dificulta controlar concurrencia. **GenerationJob:** requiere gestionar estados y errores. **Broker:** añade infraestructura y complejidad operativa. | **GenerationJob persistente + Worker Python** | La API confirma `Pending` con `202` y un `id`. El Worker devuelve a `Pending` trabajos abandonados bajo el bloqueo compartido y reclama el más antiguo mediante actualización condicional. El índice `(status, created_at)` apoya el reclamo. |
+| **DEC07** | AI boundary | QD03, QD05, CT05–CT10 | **Direct SDK:** integración directa. **Ports & Adapters:** aislamiento mediante interfaces. **Servicio generativo administrado:** delegación del procesamiento fuera de la infraestructura del proyecto. | **Direct SDK:** menor cantidad de capas. **Ports & Adapters:** desacoplamiento y modificabilidad. **Servicio administrado:** reduce la carga de infraestructura propia. | **Direct SDK:** propaga contratos de las bibliotecas al resto del backend. **Ports & Adapters:** requiere mappings adicionales. **Servicio administrado:** no corresponde a los adaptadores de inferencia incluidos en el backend. | **Ports & Adapters para inferencia** | El puerto permite integrar ComfyUI con Z-Image Turbo por HTTP privado, Diffusers de forma directa y ACE-Step mediante su interfaz Python. El Worker traduce la solicitud de Tale Star al contrato del motor. |
+| **DEC08** | Mobile | FD05, FD06, QD08, CT03 | **Kotlin/Swift:** desarrollo nativo. **React Native:** aplicación multiplataforma. **Flutter:** aplicación multiplataforma con una base de código. | **Kotlin/Swift:** acceso directo a capacidades nativas. **React Native:** reutilización de código. **Flutter:** base de código compartida y cumplimiento del constraint definido. | **Kotlin/Swift:** requiere mantener plataformas separadas. **React Native:** puede requerir integración nativa para AR. **Flutter:** puede requerir bridge nativo para determinadas capacidades de ARCore/ARKit. | **Flutter + Dart** | La aplicación Android comparte el contrato REST con la web. Flutter organiza las vistas y utiliza una integración nativa de Android para la lectura con ARCore. |
+| **DEC09** | AR | FD06, QD08, CT08 | **Server-side:** procesamiento en servidor. **WebAR:** experiencia AR mediante navegador. **On-device:** procesamiento local en el dispositivo. | **Server-side:** centraliza procesamiento. **WebAR:** evita depender exclusivamente de una aplicación nativa. **On-device:** aprovecha cámara, sensores y capacidades AR del dispositivo. | **Server-side:** no aprovecha adecuadamente capacidades locales. **WebAR:** presenta restricciones de compatibilidad y capacidades. **On-device:** depende de capacidades, permisos y sensores del dispositivo. | **ARCore en Android** | El dispositivo usa su cámara y sensores para detectar superficies y anclar el cuento. Se requiere un equipo con soporte ARCore y permiso de cámara. |
 | **DEC10** | Authentication | FD07, QD04, CT09 | **Server sessions:** sesiones gestionadas por servidor. **JWT:** autenticación mediante tokens. | **Server sessions:** mecanismo conocido de sesión. **JWT:** adecuado para clientes Web y Mobile. | **Server sessions:** menos conveniente para una REST API consumida por múltiples clientes. **JWT:** requiere gestionar expiración, refresh y custodia segura. | **JWT** | JWT protege la API con autenticación mediante correo y contraseña. El trade-off es gestionar correctamente expiración, refresh y almacenamiento seguro de tokens. |
-| **DEC11** | Generated assets | FD03, QD06, CT11 | **DB BLOB:** archivos dentro de la base de datos. **Filesystem + metadata:** assets como archivos y metadata en SQLite. **Object storage:** almacenamiento especializado y escalable. | **DB BLOB:** centraliza datos. **Filesystem:** separa assets de metadata. **Object storage:** facilita escalamiento. | **DB BLOB:** aumenta el tamaño y dificulta la gestión de multimedia. **Filesystem:** requiere gestionar referencias, backups y consistencia. **Object storage:** introduce infraestructura y dependencia adicional. | **Filesystem local + metadata en SQLite** | `LocalAssetStorage` escribe los bytes directamente en el directorio configurado; `generation_jobs.result` conserva la referencia y metadata del asset. No se implementan staging con rename atómico ni reconciliación automática de archivos huérfanos; un fallo entre escritura del archivo y persistencia del job puede requerir limpieza operativa. |
-| **DEC12** | External model coupling | QD05, QD03, CT05, CT06, CT10 | **Direct SDK:** uso directo del SDK. **ACL-Adapter:** traducción entre contratos externos e internos. **Shared model:** estructuras compartidas entre componentes. | **Direct SDK:** menor cantidad de código de integración. **ACL-Adapter:** aislamiento de contratos de bibliotecas. **Shared model:** reduce mappings. | **Direct SDK:** propaga contratos de bibliotecas. **ACL-Adapter:** añade código de traducción. **Shared model:** aumenta el acoplamiento y permite propagar cambios de dependencias. | **Adapters / Anti-Corruption Layer para bibliotecas Python locales** | Los adapters traducen los puertos de aplicación al contrato de Diffusers/PyTorch y ACE-Step; esos runtimes se cargan dentro del Worker. No existe un proveedor generativo externo invocado por HTTP. |
+| **DEC11** | Generated assets | FD03, QD06, CT11 | **DB BLOB:** archivos dentro de la base de datos. **Filesystem + metadata:** assets como archivos y metadatos en una base relacional. **Object storage:** almacenamiento especializado y escalable. | **DB BLOB:** centraliza datos. **Filesystem:** separa assets de metadata. **Object storage:** facilita escalamiento. | **DB BLOB:** aumenta el tamaño y dificulta la gestión de multimedia. **Filesystem:** requiere gestionar referencias, backups y consistencia. **Object storage:** introduce infraestructura y dependencia adicional. | **Volumen Docker y metadatos en PostgreSQL** | `LocalAssetStorage` guarda los bytes en el directorio compartido. `generation_jobs.result` conserva el identificador y los metadatos del recurso. FastAPI verifica el propietario antes de transmitir el archivo. |
+| **DEC12** | External model coupling | QD05, QD03, CT05, CT06, CT10 | **Direct SDK:** uso directo del SDK. **ACL-Adapter:** traducción entre contratos externos e internos. **Shared model:** estructuras compartidas entre componentes. | **Direct SDK:** menor cantidad de código de integración. **ACL-Adapter:** aislamiento de contratos de bibliotecas. **Shared model:** reduce mappings. | **Direct SDK:** propaga contratos de bibliotecas. **ACL-Adapter:** añade código de traducción. **Shared model:** aumenta el acoplamiento y permite propagar cambios de dependencias. | **Adaptadores y Anti-Corruption Layer** | Los adaptadores traducen los puertos del backend a los contratos de ComfyUI, Diffusers y ACE-Step. Los cambios de un motor quedan acotados al adaptador y a su configuración. |
 
 
 
@@ -2065,8 +2068,8 @@ Los refinamientos priorizan los escenarios que introducen mayor riesgo arquitect
 | **Artifact** | Generative Media y Generation Worker. |
 | **Response** | Se persiste un `GenerationJob` en estado `Pending`, se responde `202 Accepted` y el worker reclama el trabajo, lo cambia a `Processing` y lo ejecuta sin bloquear la solicitud inicial. |
 | **Response Measure** | Respuesta inicial en **≤ 1 segundo**. |
-| **Questions** | ¿Qué procedimiento operativo se aplicará a un job que quede en `Processing` tras la terminación abrupta del Worker? |
-| **Issues** | El Worker reclama únicamente jobs `Pending`. Un `KeyboardInterrupt` capturado marca el job como `Failed`; una terminación abrupta puede dejarlo en `Processing`, y el backend no lo recupera ni reintenta automáticamente. |
+| **Questions** | ¿Qué límite de reintentos operativos se aplicará si el proceso se interrumpe repetidamente? |
+| **Issues** | El Worker toma el bloqueo compartido y devuelve los trabajos abandonados de `Processing` a `Pending` antes de reclamar. Los trabajos que terminan con error pasan a `Failed`. |
 
 ### QR02 — AI Runtime Failure Isolation
 
@@ -2130,7 +2133,7 @@ Los refinamientos priorizan los escenarios que introducen mayor riesgo arquitect
 | **Response** | La aplicación móvil iniciará la cámara, detectará una superficie y presentará el Story localmente. |
 | **Response Measure** | Inicio en **≤ 3 segundos** sin endpoint AR. |
 | **Questions** | ¿Qué dispositivos y versiones mínimas se soportarán? |
-| **Issues** | Permisos, soporte de ARCore/ARKit mediante bridge nativo cuando corresponda y carga de assets. |
+| **Issues** | Permisos, disponibilidad de ARCore en el dispositivo Android y carga de assets. |
 
 ### QR06 — GPU Resource Contention
 
@@ -2173,7 +2176,7 @@ El ejercicio se realizó de manera simultánea y colaborativa por los seis integ
 
 El resultado muestra eventos de Identity & Access —`UserRegistered`, `UserAuthenticated`, `PasswordRecoveryRequested`, `PasswordChanged`, `ChildModeEnabled` y `ChildModeUnlocked`—; de configuración —`CharacterCreated`, `CharacterUpdated`, `ScenarioCreated`, `ScenarioUpdated`, `StoryCreated`, `StoryPageAdded` y `StoryPageTextEdited`—; y de generación —`ImageGenerationRequested`, `ImageGenerationQueued`, `ImageGenerated`, `ImageGenerationFailed`, `MusicGenerationRequested`, `MusicGenerated` y `MusicGenerationFailed`. La redacción y edición del texto de las Story Pages corresponde al usuario adulto.
 
-El diagrama también incluye `ContentSaved`, `GenerationConfigurationSaved`, `LibraryItemOpened`, `OriginalConfigurationLoaded`, `SavedContentUpdated`, `ContentRegenerationRequested`, `StoryRequestedFromMobile`, `StoryLoadedOnMobile`, `TraditionalReadingStarted` y `ARReadingStarted`. La recuperación de la configuración y la regeneración desde Biblioteca no están implementadas. `ARReadingStarted` representa un flujo móvil objetivo y no implica procesamiento AR en el backend.
+El diagrama también incluye `ContentSaved`, `GenerationConfigurationSaved`, `LibraryItemOpened`, `OriginalConfigurationLoaded`, `SavedContentUpdated`, `ContentRegenerationRequested`, `StoryRequestedFromMobile`, `StoryLoadedOnMobile`, `TraditionalReadingStarted` y `ARReadingStarted`. La recuperación de la configuración y la regeneración desde Biblioteca no están implementadas. `ARReadingStarted` identifica el inicio de la lectura con realidad aumentada en el cliente Android.
 
 <a id="422-candidate-context-discovery"></a>
 ### 4.2.2. Candidate Context Discovery
@@ -2250,17 +2253,17 @@ La historia separa la metadata de Biblioteca de los recursos originales. Content
 4. `ContentLibraryService` crea el `LibraryItem`; la restricción única impide duplicar owner, tipo y recurso.
 5. Al abrir un asset, el cliente solicita sus bytes a Media API; al editar o quitar una entrada, solo cambia la metadata o la referencia de Biblioteca.
 
-El diagrama presenta el flujo móvil previsto de consulta de una Story, recuperación de sus assets y presentación AR local en el dispositivo.
+El diagrama presenta el flujo móvil de consulta de una Story, recuperación de sus assets y presentación AR local en el dispositivo.
 
-![Domain Storytelling - AR Reading (target flow)](imgs/diagrams/taleStarDomainStoryArReading.png)
+![Historia de dominio de lectura AR](imgs/diagrams/taleStarDomainStoryArReading.png)
 
-El flujo representa el alcance previsto para lectura móvil con AR. El backend expone la consulta de Stories y assets, pero la aplicación móvil y la presentación AR local no tienen código publicado.
+El diagrama recoge el diseño del Hito 3. La implementación usa la API para recuperar la historia y sus páginas y el cliente Android para ejecutar la lectura con ARCore.
 
-1. En la aplicación móvil prevista, el adulto selecciona una Story y comienza la lectura.
-2. El cliente móvil consultará la Story y luego sus páginas mediante rutas REST autenticadas separadas.
-3. El cliente recuperará los assets autorizados utilizando las rutas multimedia existentes.
-4. La aplicación móvil presentará las páginas en el entorno mediante AR local; el backend no procesa la cámara ni renderiza la escena.
-5. El niño avanzará por el cuento bajo la supervisión del adulto.
+1. En la aplicación móvil, el adulto selecciona un cuento de la Biblioteca y abre el lector.
+2. El cliente móvil consulta la Story y luego sus páginas mediante rutas REST autenticadas separadas.
+3. El cliente recupera los assets autorizados utilizando las rutas multimedia existentes.
+4. El cliente Android detecta una superficie y ancla allí el cuento mediante ARCore.
+5. El niño avanza por el cuento bajo la supervisión del adulto.
 
 <a id="424-bounded-context-canvases"></a>
 ### 4.2.4. Bounded Context Canvases
@@ -2328,7 +2331,7 @@ El modelo C4 presenta la solución de forma progresiva. System Landscape delimit
 
 ![Tale Star System Landscape](imgs/diagrams/taleStarSystemLandscape.png)
 
-El System Landscape sitúa a Tale Star en los entornos familiar y educativo. La Landing Page está publicada en GitHub Pages. La aplicación web y el cliente móvil Flutter consumen la API REST. La topología elegida para publicar la demo del Sprint 2 se detalla en [4.3.4](#434-software-architecture-deployment-diagram).
+El System Landscape sitúa a Tale Star en los entornos familiar y educativo. La Landing Page está publicada en GitHub Pages. La aplicación web y el cliente móvil Flutter consumen la API REST. La topología desplegada se detalla en [4.3.4](#434-software-architecture-deployment-diagram).
 
 <a id="432-software-architecture-context-level-diagram"></a>
 ### 4.3.2. Software Architecture Context Level Diagram
@@ -2340,47 +2343,47 @@ En esta vista el sistema de interés es Tale Star Backend. La Web Application y 
 <a id="433-software-architecture-container-level-diagram"></a>
 ### 4.3.3. Software Architecture Container Level Diagram
 
-El diagrama separa los procesos API y Worker, y muestra sus recursos compartidos reales: SQLite, filesystem de medios y lock de GPU.
+El diagrama distingue la API del Worker y muestra cómo ambos comparten la persistencia relacional y el volumen de archivos.
 
 ![Tale Star Container Diagram](imgs/diagrams/taleStarContainerDiagram.png)
 
-Landing Page y Web Application usan Vue 3, TypeScript y Vite. Para la demo del Sprint 2, Caddy sirve el frontend compilado y enruta `/api/v1` a FastAPI desde el mismo dominio. El cliente Flutter usa el origen público configurado al compilar el APK. La lectura con AR se implementó con ARCore en Android. La comprobación de anclaje en un dispositivo físico compatible sigue pendiente.
+La Web Application se compila con Vite y se publica en Vercel, que reenvía `/api/v1` al backend en Azure. El APK Flutter utiliza el origen HTTPS de Azure. La lectura con ARCore se ejecuta en el cliente Android.
 
-El backend es un monolito modular Python 3.12/FastAPI que compone los cuatro Bounded Contexts en un proceso API; Docker Compose define además un contenedor Worker separado. SQLite WAL, SQLAlchemy y Alembic persisten los contextos y la cola `generation_jobs`; API y Worker comparten el volumen `talestar-data` para la base de datos, medios y lock de GPU. El Worker reclama un `Pending` con un `UPDATE` condicional y usa un lock de archivo; no hay broker distribuido ni llamada directa API-a-Worker. Cuando está configurado, Z-Image usa `ZImageAdapter` con Diffusers/PyTorch y ACE-Step 1.5 Turbo usa `AceStepAdapter` con su API Python local. `Settings` selecciona generadores fake por defecto; la configuración de Docker Compose los selecciona como `zimage` y `acestep`. Character y StyleProfile de Creative Authoring pueden enriquecer el payload; existen perfiles propios por usuario además del registro JSON de presets/LoRA. Identidad se implementa dentro del backend mediante contraseñas Argon2id y JWT HS256; no se integra Google Identity.
+El backend es un monolito modular Python 3.12/FastAPI con cuatro Bounded Contexts y un Worker separado. SQLAlchemy accede a PostgreSQL de Supabase para los contextos y la cola `generation_jobs`. Alembic versiona el esquema. El Worker sincroniza el reclamo con un bloqueo de archivo y actualiza los estados de los trabajos. El volumen compartido guarda los archivos. FastAPI administra la identidad de la aplicación, las contraseñas con Argon2id y los tokens JWT HS256.
 
 <a id="434-software-architecture-deployment-diagram"></a>
 ### 4.3.4. Software Architecture Deployment Diagram
 
-El diagrama corresponde al entorno local con modelos, GPU y volumen compartido descrito en el hito anterior. La configuración específica de la demo pública se documenta en la tabla.
+La vista sitúa cada unidad en la infraestructura desplegada y muestra por dónde pasan las solicitudes y los datos.
 
-![Tale Star Deployment Diagram](imgs/diagrams/taleStarDeploymentDiagram.png)
+![Despliegue de Tale Star en Vercel, Azure y Supabase](imgs/diagrams/taleStarPublicDeployment.png)
 
-El despliegue local de backend definido por `compose.yaml` contiene dos servicios: `api` y `worker`. API usa `python:3.12-slim-bookworm`; Worker usa `nvidia/cuda:12.8.1-cudnn-runtime-ubuntu24.04`, clona ACE-Step 1.5 y reserva los dispositivos NVIDIA configurados por Compose. El volumen Docker `talestar-data` monta `/var/lib/talestar` en ambos servicios y conserva SQLite, medios y el lock; el Worker también monta cache de Hugging Face, LoRAs y checkpoints de ACE-Step desde rutas configurables del host. Compose selecciona `IMAGE_GENERATOR=zimage`, `MUSIC_GENERATOR=acestep` y CUDA por defecto, con variables de entorno para ajustar esos valores. Esta descripción corresponde a la ejecución local del repositorio.
+La compilación de la web se distribuye por Vercel. El navegador usa el mismo origen para la interfaz y las llamadas a la API. Vercel reenvía estas llamadas por HTTPS a Caddy, que las entrega al proceso FastAPI en Azure. Android se conecta directamente al dominio del backend.
 
 | Componente | Infraestructura | Estado en esta entrega |
 | --- | --- | --- |
-| Backend: FastAPI y worker de muestras | Docker Compose en una VM Ubuntu ARM64 en Azure | API y worker activos en South Central US. |
-| Web Application | Compilación Vite servida por Caddy en la misma VM | HTTPS y flujos de la demo verificados en navegador. |
-| Persistencia | PostgreSQL de Supabase mediante Session Pooler y volumen Docker en Azure | Base y catálogo activos. Se recuperaron los registros y medios tras reiniciar API y worker. |
+| Backend: FastAPI y Worker Python | Docker Compose en una VM Ubuntu ARM64 en Azure | API y worker activos en South Central US. |
+| Web Application | Vercel, con proxy de `/api/v1` hacia Azure | URL pública HTTPS para navegador. |
+| Persistencia | PostgreSQL de Supabase mediante Session Pooler y volumen Docker en Azure | Registros y archivos recuperados después de reiniciar API y Worker. |
 | Landing Page | GitHub Pages | Publicada en la URL indicada en el Anexo D. |
 | Mobile Application | Flutter, APK Android conectado por HTTPS | Distribución directa e inicio de sesión y biblioteca verificados en un Pixel 8 emulado. |
 
-La rama `main` ejecuta la inferencia real local con ComfyUI y Z-Image Turbo para imágenes y ACE-Step para música. La rama `deploy` configura el worker para resolver trabajos de imagen y audio con el catálogo de muestras. Los registros de cuentas, cuentos, biblioteca y trabajos se guardan en la base de datos. El volumen compartido conserva los archivos multimedia y el cliente móvil ejecuta el procesamiento AR.
+PostgreSQL conserva cuentas, metadatos, cuentos, registros de Biblioteca y trabajos. API y Worker se conectan mediante psycopg con verificación TLS del certificado y del servidor. El volumen compartido conserva los archivos multimedia.
 
-Compose declara `restart: unless-stopped` y una ventana de apagado de 15 minutos para Worker, pero ese reinicio de proceso no recupera jobs que quedaron en `Processing`; una terminación abrupta puede dejar esos registros detenidos. El directorio persistente mantiene los bytes, mientras que no existe una reconciliación automática entre archivos y metadata. Esta configuración documenta los servicios y volúmenes del repositorio, no una garantía de alta disponibilidad ni la infraestructura donde se ejecutan.
+Docker Compose configura el reinicio de los contenedores y el Worker espera la comprobación de salud de la API antes de arrancar. Tras una interrupción, los trabajos en `Processing` se recuperan al tomar el bloqueo. Devolver los archivos tras un reinicio depende de conservar el volumen.
 
 La trazabilidad obtenida conecta Requirements con ADD Inputs, Architectural Drivers, decisiones, Bounded Contexts y arquitectura C4. El Capítulo V presenta el diseño táctico interno de cada Bounded Context sin modificar estos límites estratégicos.
 
 <a id="capitulo-v-tactical-level-software-design"></a>
 # Capítulo V: Tactical-Level Software Design
 
-**Criterio de lectura del diseño táctico.** Cada sección distingue el **diseño objetivo de Hito 3** y el **estado del código revisado**. El primero completa los elementos DDD solicitados y define contratos, invariantes y colaboración; el segundo conserva la trazabilidad del backend existente. Los diagramas del código y su esquema físico siguen describiendo la implementación observada. Incorporar una especificación no implica haber refactorizado el backend ni ejecutado los nuevos handlers.
+**Criterio de lectura del diseño táctico.** Cada sección distingue el **diseño objetivo de Hito 3** y el **estado del código revisado**. El primero completa los elementos DDD solicitados y define contratos, invariantes y colaboración; el segundo conserva la trazabilidad del backend existente. Las vistas de componentes y tablas conservan la estructura relacional del primer corte, levantada con SQLite. El despliegue actual usa PostgreSQL administrado en Supabase. La migración `20261129_0004` actualiza a `BIGINT` los campos `seed` de escenarios, cuentos, páginas y trabajos de generación. Incorporar una especificación no implica haber refactorizado el backend ni ejecutado los nuevos handlers.
 
 Los repositorios de agregados se sitúan en Domain en el diseño objetivo. Los puertos para hashing, tokens, inferencia, almacenamiento y Unit of Work quedan en Application; Infrastructure implementa los adaptadores. Las rutas HTTP crean Commands y delegan en Command Handlers. Los Event Handlers reaccionan a hechos ya confirmados; no reemplazan validaciones síncronas ni autorizan operaciones por sí solos.
 
 
 
-**Persistencia transversal propuesta para comandos y eventos.** La consistencia entre cambios de agregados y entrega de eventos requiere una migración compartida. Se propone guardar el estado del agregado y su evento en una misma transacción SQLite; un despachador consulta eventos pendientes después del commit. La tabla de recibos usa una clave única por consumidor y evento. Un fallo del despachador deja el evento pendiente para reintento; cada handler evita duplicar efectos. Las llamadas costosas a modelos ocurren fuera de una transacción de escritura prolongada.
+**Persistencia transversal propuesta para comandos y eventos.** La consistencia entre cambios de agregados y entrega de eventos requiere una migración compartida. Se propone guardar el estado del agregado y su evento en una misma transacción relacional; un despachador consulta eventos pendientes después del commit. La tabla de recibos usa una clave única por consumidor y evento. Un fallo del despachador deja el evento pendiente para reintento; cada handler evita duplicar efectos. Las llamadas costosas a modelos ocurren fuera de una transacción de escritura prolongada.
 
 ![Diseño táctico objetivo 1](imgs/tactical-target/target-01.png)
 
@@ -2522,7 +2525,7 @@ El puerto define lectura/escritura y `owns_characters`. La validación evita enl
 
 `SqlAlchemyCreativeAuthoringRepository` implementa el puerto y mapea explícitamente entidades de `domain.models` a registros de `infrastructure.models`. Los modelos ORM no se exponen en las rutas. El adaptador confirma transacciones, hace rollback ante errores y convierte la colisión de unicidad de página a `DuplicatePageNumber`.
 
-`get_creative_authoring_service` obtiene una sesión a través de `get_db_session` y esta se cierra al terminar la solicitud. `create_app` crea engine y fábrica de sesiones compartidos. SQLite local habilita claves foráneas, `busy_timeout`, WAL y `synchronous=NORMAL`; Alembic define el esquema en la revisión `20260930_0003_mvp_contexts`.
+`get_creative_authoring_service` obtiene una sesión mediante `get_db_session` y esta se cierra al terminar la solicitud. La API configura un engine y una fábrica de sesiones compartidos. PostgreSQL en Supabase usa la revisión Alembic `20261129_0004`. El entorno de desarrollo admite SQLite con claves foráneas, WAL y `busy_timeout`.
 
 | Tabla / modelo ORM | PK y columnas (tipo SQLAlchemy; `?` significa nullable) | FK y cascadas | Restricciones e índices |
 | --- | --- | --- | --- |
@@ -2533,7 +2536,7 @@ El puerto define lectura/escritura y `owns_characters`. La validación evita enl
 | `creative_story_pages` / `StoryPageRecord` | `id Uuid`; `story_id Uuid`; `page_number Integer`; `action Text`; `text Text`; `visual_config JSON`; `seed Integer?`; `created_at DateTime(timezone=True)`; `updated_at DateTime(timezone=True)`. | `story_id → creative_stories.id ON DELETE CASCADE`. | Índice único `(story_id, page_number)`. |
 | `creative_story_page_characters` / `StoryPageCharacterRecord` | `page_id Uuid`; `character_id Uuid`; `position Integer`; todo NOT NULL; no tiene ID propio. | page a pages y character a characters, ambos con `ON DELETE CASCADE`. | PK compuesta `(page_id, character_id)`; position no es único. |
 
-`Uuid(as_uuid=True)`, `JSON` y `DateTime(timezone=True)` son los tipos declarados por SQLAlchemy/Alembic y SQLite los adapta físicamente. No hay nombres únicos por propietario. La relación Story-Scenario/StyleProfile es opcional; borrar esos recursos limpia las FK. Borrar Story elimina páginas y asociaciones; borrar Character elimina asociaciones, no páginas.
+`Uuid(as_uuid=True)`, `JSON` y `DateTime(timezone=True)` son los tipos declarados por SQLAlchemy/Alembic y los materializa el motor configurado. En PostgreSQL, los campos `seed` de escenarios, cuentos y páginas usan `BIGINT`. No hay nombres únicos por propietario. La relación Story-Scenario/StyleProfile es opcional; borrar esos recursos limpia las FK. Borrar Story elimina páginas y asociaciones; borrar Character elimina asociaciones, no páginas.
 
 <a id="515-bounded-context-software-architecture-component-level-diagrams"></a>
 ### 5.1.5. Bounded Context Software Architecture Component Level Diagrams
@@ -2544,16 +2547,16 @@ El puerto define lectura/escritura y `owns_characters`. La validación evita enl
 
 [Fuente editable del diagrama](imgs/tactical-target/target-02.mmd)
 
-El outbox, las proyecciones y los nuevos handlers son componentes del diseño objetivo. Su incorporación requiere migraciones y pruebas de entrega/reintento; la topología local actual continúa descrita en 4.3.4 y 7.1.4.
+El outbox, las proyecciones y los nuevos handlers son componentes del diseño objetivo. Su incorporación requiere migraciones y pruebas de entrega/reintento; la topología desplegada se describe en 4.3.4 y 7.1.4.
 
 **Componentes de la implementación revisada**
 
 
-El C4 muestra la ruta desde Web Application hasta el servicio y repositorio de Creative Authoring, junto con SQLite. La fuente Structurizr DSL conserva el modelo y la vista de componentes de este contexto.
+La vista de componentes original muestra la relación entre Web Application, Creative Authoring y el repositorio. PostgreSQL de Supabase es el destino de persistencia del repositorio en el despliegue actual.
 
 ![Creative Authoring Component Diagram](assets/diagrams/creative-authoring-component.png)
 
-La interfaz FastAPI adapta esquemas HTTP a entidades. `CreativeAuthoringService` valida la propiedad y las referencias. `SqlAlchemyCreativeAuthoringRepository` implementa el puerto y persiste las seis tablas del contexto. La topología de la demo publicada en el código prevé HTTPS y JSON mediante Caddy en Azure. El módulo de autoría mantiene sus responsabilidades separadas de los adaptadores de generación.
+La interfaz FastAPI adapta esquemas HTTP a entidades. `CreativeAuthoringService` valida la propiedad y las referencias. `SqlAlchemyCreativeAuthoringRepository` implementa el puerto y persiste las seis tablas del contexto. Las solicitudes HTTPS de la web llegan al backend mediante Vercel y Caddy en Azure. El módulo de autoría mantiene sus responsabilidades separadas de los adaptadores de generación.
 
 <a id="516-bounded-context-software-architecture-code-level-diagrams"></a>
 ### 5.1.6. Bounded Context Software Architecture Code Level Diagrams
@@ -2637,7 +2640,7 @@ El router `app.generative_media.interfaces.routes.router` se monta bajo `/api/v1
 | Método | Path | Request | Response | Códigos relevantes |
 | --- | --- | --- | --- | --- |
 | `POST` | `/api/v1/generations/images` | `ImageGenerationRequest`: `Action`/`Emotion` (máx. 200), `Scene`/`Moment` (500), `Extra` (2000), `FreePrompt` (4000), `Style` (200), `Characters[]` y `Objects[]` (hasta 50 cada una), `Seed` (`0..4 294 967 295`). | `GenerationJobResponse`, `202 Accepted`, estado inicial Pending. | `202`, `401`, `422` |
-| `POST` | `/api/v1/generations/music` | `MusicGenerationRequest`: `Caption` (máx. 4000), `Duration` (10–600 s), `Bpm` (30–300), `Voice` (100), `Language` (Español/English), `Output` (song/instrumental), `Genre[]`, `Mood[]`, `Instruments[]`, `Production[]` (hasta 50 cada una), `Sections[]` (hasta 50; `Type` máx. 100, `Modifier` 300 y `Text` 2000), `Seed` (`0..4 294 967 295`). | `GenerationJobResponse`, `202 Accepted`, estado inicial Pending. | `202`, `401`, `422` |
+| `POST` | `/api/v1/generations/music` | `MusicGenerationRequest`: `Caption` (máx. 4000), `Duration` (30–210 s), `Bpm` (30–300), `Voice` (100), `Language` (Español/English), `Output` (song/instrumental), `Genre[]`, `Mood[]`, `Instruments[]`, `Production[]` (hasta 50 cada una), `Sections[]` (hasta 50; `Type` máx. 100, `Modifier` 300 y `Text` 2000), `Seed` (`0..4 294 967 295`). | `GenerationJobResponse`, `202 Accepted`, estado inicial Pending. | `202`, `401`, `422` |
 | `GET` | `/api/v1/generations/{job_id}` | UUID del job. | `GenerationJobResponse` con estado y resultado/error. | `200`, `401`, `404` |
 | `GET` | `/api/v1/media/assets/{asset_id}` | UUID del asset. | Flujo binario con MIME type persistido y `X-Content-Type-Options: nosniff`. | `200`, `401`, `404` |
 | `GET` | `/api/v1/media/{asset_key:path}` | Clave relativa de almacenamiento. | Flujo binario autenticado. | `200`, `401`, `404` |
@@ -2706,17 +2709,17 @@ Si generador, runtime o guardado producen una excepción, el worker marca `Faile
 | `SequentialGenerationRuntime` | Mantiene un modelo activo y libera el anterior. | Adaptador de ciclo de vida Image/Music. |
 | `FileGenerationQueueLock` | Serializa workers que comparten GPU local. | `filelock` y ruta configurada. |
 | `LocalAssetStorage` | Guarda bytes y valida ownership/rutas. | Directorio indicado por `MEDIA_DIRECTORY`. |
-| `FakeImageGeneratorAdapter` / `FakeMusicGeneratorAdapter` | Generadores livianos para desarrollo y pruebas. | SVG y WAV sintetizados; `Settings` los selecciona por defecto, mientras que `compose.yaml` selecciona Z-Image y ACE-Step si no se sobreescriben las variables. |
+| `ComfyUIAdapter` | Construye el workflow BUMBI y entrega la ilustración PNG resultante. | ComfyUI con Z-Image Turbo mediante HTTP privado. |
 
-`worker.__main__` compone repositorio, generadores, runtime, lock y storage en un proceso separado de FastAPI. `Settings` selecciona `fake` por defecto para imagen y música cuando se ejecuta sin configuración; `compose.yaml` sobreescribe ambos valores con `zimage` y `acestep` por defecto. Z-Image requiere sus dependencias y ACE-Step la instalación indicada por `ACESTEP_PROJECT_ROOT`. API y Worker comparten URL de base de datos y directorio de medios. No existe broker externo: la tabla es la cola durable.
+`worker.__main__` configura repositorio, adaptadores, ciclo de vida, bloqueo y almacenamiento en un proceso separado de FastAPI. API y Worker comparten la base y el directorio de medios. La tabla `generation_jobs` conserva el estado de la cola.
 
-**Z-Image-Turbo.** `ZImageAdapter` carga `ZImagePipeline` de Diffusers desde `ZIMAGE_MODEL_PATH` (por defecto `Tongyi-MAI/Z-Image-Turbo`) con PyTorch. `auto` usa CUDA disponible y CPU en caso contrario; `cuda` falla si PyTorch no detecta CUDA. El dtype automático usa `float32` en CPU, `bfloat16` cuando CUDA lo soporta y `float16` en otro caso. El offload configurable mueve módulos a CPU de forma secuencial o por modelo. Ancho y alto admiten 256–1536, múltiplos de 16 (por defecto 512 × 512). Los pasos predeterminados son 8 y guidance scale es `0.0`. Se preserva el seed explícito o se genera uno aleatorio; la salida es PNG.
+**Z-Image Turbo.** `ComfyUIAdapter` envía el workflow BUMBI a un proceso residente de ComfyUI. Reutilizar el proceso permite mantener el modelo cargado entre solicitudes. La configuración define resolución, pasos, sampler, seed y reescalado opcional. `ZImageAdapter` ofrece una segunda integración con Diffusers y PyTorch, con selección de dispositivo y descarga de pesos a CPU configurable.
 
 El prompt combina personajes, acción, emoción, escena, momento, objetos, detalles, texto libre y modificador visual. Para español, MarianMT (`Helsinki-NLP/opus-mt-es-en`) se carga bajo demanda y corre en CPU. Los perfiles aportan instrucciones y opciones LoRA: `visual_settings` reconoce `zimage_lora_asset` y `zimage_lora_scale` (0–2); los assets LoRA se validan por SHA-256. El JSON del servidor registra perfiles predeterminados, instrucciones, rutas/IDs LoRA y escala. El StyleProfile propio puede aportar modificador y opciones para el job. Al cambiar o liberar perfil se descargan los pesos anteriores cuando aplica.
 
 **ACE-Step 1.5 Turbo.** `AceStepAdapter` inicializa `AceStepHandler` en el Worker con config `acestep-v15-turbo`, sin language model, thinking, flash attention ni compilación. Permite offload a CPU para handler/DiT y cuantización configurable. Envía tarea `text2music`, 8 pasos, shift `3.0`, método `ode`, batch size 1 y salida FLAC. Conserva el seed proporcionado o genera uno.
 
-`Output` selecciona canción o instrumental; el instrumental usa `[Instrumental]` como lyrics. Para canción, `Sections` aporta tipo, modificador y texto de cada sección. `Language` traduce Español/English a `es`/`en`. Caption combina texto base, género, mood, instrumentos, producción y dirección de voz; se envían duración y BPM. La API limita duración a 10–600 s y BPM a 30–300. El adapter limita la lectura al directorio temporal y admite WAV, FLAC, MP3, Opus y AAC; devuelve MIME y metadata aplicable de duración, BPM, idioma y seed.
+`Output` selecciona canción o instrumental; el instrumental usa `[Instrumental]` como lyrics. Para canción, `Sections` aporta tipo, modificador y texto de cada sección. `Language` traduce Español/English a `es`/`en`. Caption combina texto base, género, mood, instrumentos, producción y dirección de voz; se envían duración y BPM. La API limita duración a 30–210 s y BPM a 30–300. El adapter limita la lectura al directorio temporal y admite WAV, FLAC, MP3, Opus y AAC; devuelve MIME y metadata aplicable de duración, BPM, idioma y seed.
 
 **Integración de prompts y assets.** Antes de encolar, `enrich_image_payload` inspecciona personajes propios. Considera los nombres elegidos en `Characters` y menciones `@nombre` en `Action`, `Emotion`, `Scene`, `Moment`, `Extra` y `FreePrompt`. Sustituye menciones conocidas con etiquetas de `visual_description`, `description` y atributos de texto/lista; agrega nombres/descripciones en `CharacterDescriptions`. No busca personajes de otros usuarios ni crea una FK desde el job. `Style` se compara con perfiles propios; si coincide, el payload guarda `StyleProfileDetails`.
 
@@ -2737,7 +2740,7 @@ El prompt combina personajes, acción, emoción, escena, momento, objetos, detal
 
 [Fuente editable del diagrama](imgs/tactical-target/target-04.mmd)
 
-El outbox, las proyecciones y los nuevos handlers son componentes del diseño objetivo. Su incorporación requiere migraciones y pruebas de entrega/reintento; la topología local actual continúa descrita en 4.3.4 y 7.1.4.
+El outbox, las proyecciones y los nuevos handlers son componentes del diseño objetivo. Su incorporación requiere migraciones y pruebas de entrega/reintento; la topología desplegada se describe en 4.3.4 y 7.1.4.
 
 **Componentes de la implementación revisada**
 
@@ -2746,7 +2749,7 @@ El C4 separa la API del Worker como contenedores/procesos distintos. La API reci
 
 ![Generative Media Component Diagram](assets/diagrams/generative-media-component.png)
 
-La Web Application invoca las rutas para crear jobs y consultar estado/assets. La interfaz usa `GenerationJobService` y su repositorio; en paralelo `GenerationWorker` usa su instancia de repositorio, lock y runtime, selecciona Z-Image o ACE-Step y persiste metadata/bytes con SQLAlchemy y `LocalAssetStorage`. La ruta multimedia sirve archivos del mismo almacenamiento.
+La Web Application y Android invocan las rutas para crear jobs y consultar estado/assets. La interfaz usa `GenerationJobService` y su repositorio; en paralelo `GenerationWorker` usa su instancia de repositorio, lock y runtime, selecciona el adaptador configurado y persiste metadata/bytes con SQLAlchemy y `LocalAssetStorage`. La ruta multimedia sirve archivos del mismo almacenamiento.
 
 <a id="526-bounded-context-software-architecture-code-level-diagrams"></a>
 ### 5.2.6. Bounded Context Software Architecture Code Level Diagrams
@@ -2963,12 +2966,12 @@ La tabla `identity_users` no contiene claves foráneas hacia otras tablas del co
 
 [Fuente editable del diagrama](imgs/tactical-target/target-06.mmd)
 
-El outbox, las proyecciones y los nuevos handlers son componentes del diseño objetivo. Su incorporación requiere migraciones y pruebas de entrega/reintento; la topología local actual continúa descrita en 4.3.4 y 7.1.4.
+El outbox, las proyecciones y los nuevos handlers son componentes del diseño objetivo. Su incorporación requiere migraciones y pruebas de entrega/reintento; la topología desplegada se describe en 4.3.4 y 7.1.4.
 
 **Componentes de la implementación revisada**
 
 
-El diagrama representa el flujo local HTTP/JSON entre la Web Application y el backend. La configuración de la demo pública añade Caddy como punto de terminación TLS en Azure. Las operaciones protegidas envían el access token como Bearer token.
+La vista muestra el flujo HTTP/JSON entre la aplicación web y FastAPI. En producción, Vercel reenvía las solicitudes a Caddy en Azure. Las operaciones protegidas llevan el token JWT en el encabezado `Authorization`.
 
 ![Identity & Access Component Level Diagram](assets/diagrams/content-identity&access-component.png)
 
@@ -3128,7 +3131,7 @@ La titularidad se obtiene de `get_current_user` y se propaga en las consultas. L
 <a id="544-infrastructure-layer"></a>
 ### 5.4.4. Infrastructure Layer
 
-La infraestructura implementa los Protocols con adaptadores SQLAlchemy. FastAPI resuelve `get_db_session` para cada request; `get_content_library_service` construye `ContentLibraryService` con `SqlAlchemyLibraryRepository` y `SqlAlchemyLibraryResourceResolver`, ambos usando la misma `Session`. La configuración predeterminada usa SQLite y activa WAL para bases SQLite en archivo.
+La infraestructura implementa los Protocols con adaptadores SQLAlchemy. FastAPI resuelve `get_db_session` para cada request; `get_content_library_service` construye `ContentLibraryService` con `SqlAlchemyLibraryRepository` y `SqlAlchemyLibraryResourceResolver`, ambos usando la misma `Session`. La biblioteca usa PostgreSQL en Supabase en el despliegue. SQLite con WAL está disponible para pruebas locales.
 
 | Componente | Responsabilidad | Implementación |
 | --- | --- | --- |
@@ -3165,12 +3168,12 @@ La única FK de la tabla pertenece a Identity & Access (`owner_id`). `resource_i
 
 [Fuente editable del diagrama](imgs/tactical-target/target-08.mmd)
 
-El outbox, las proyecciones y los nuevos handlers son componentes del diseño objetivo. Su incorporación requiere migraciones y pruebas de entrega/reintento; la topología local actual continúa descrita en 4.3.4 y 7.1.4.
+El outbox, las proyecciones y los nuevos handlers son componentes del diseño objetivo. Su incorporación requiere migraciones y pruebas de entrega/reintento; la topología desplegada se describe en 4.3.4 y 7.1.4.
 
 **Componentes de la implementación revisada**
 
 
-El diagrama muestra el camino implementado desde la Web Application autenticada hasta el router, el servicio, los puertos de aplicación y sus adaptadores SQLAlchemy. La consulta de recursos de origen reutiliza la base compartida; no representa una aplicación móvil publicada.
+El diagrama muestra el camino implementado desde la Web Application autenticada hasta el router, el servicio, los puertos de aplicación y sus adaptadores SQLAlchemy. La consulta de recursos de origen reutiliza la base compartida. El cliente Android consume las mismas rutas autenticadas de Biblioteca.
 
 ![Content Library Component Level Diagram](assets/diagrams/content-library-component.png)
 
@@ -3232,14 +3235,14 @@ El diagrama muestra exclusivamente la tabla `content_library_items`, de acuerdo 
 
 Esta sección documenta el sistema visual **tal como está implementado** en los repositorios de Tale Star: [`landing-page`](https://github.com/Tale-Star/landing-page) y [`frontend-web`](https://github.com/Tale-Star/frontend-web). Cada repositorio mantiene su propia copia de `src/styles/tokens.css`; en la versión revisada sus contenidos coinciden, por lo que los valores de color, tipografía y radios son iguales. Las capturas provienen de esos frontends en ejecución. El diseño de referencia de la landing está en [Figma — Tale Star Landing Page](https://www.figma.com/design/9N8xyYoj4Enr7pB6jDBMAW/Tale-Star-%E2%80%94-Landing-Page).
 
-> **Alcance de la verificación.** El repositorio [`frontend-mobile`](https://github.com/Tale-Star/frontend-mobile) estaba vacío al momento de redactar esta sección, por lo que las reglas de Mobile (6.1.2) se derivan del comportamiento responsive de la Web App y la Landing, y deben revalidarse cuando exista la app móvil.
+> **Alcance de la verificación.** El cliente Flutter para Android está implementado y cuenta con APK. Incluye Imágenes, Cuentos, Música, Biblioteca, Perfil, Modo Niño protegido con PIN y lectura AR con ARCore. La prueba en dispositivo Android se documenta en video en [7.2.2](#722-sprint-2).
 
 #### Branding
 
 | Elemento | Descripción |
 | :-- | :-- |
 | **Nombre** | **Tale Star**, acompañado del descriptor **Creative Studio** (logo, sidebar y pantallas de acceso). |
-| **Finalidad del producto** | Ayudar a padres, cuidadores y docentes a convertir un tema concreto en un **cuento ilustrado, una imagen o una canción** para niños, con el adulto siempre en control del contenido. La futura aplicación móvil Flutter complementará el producto con lectura de cuentos en realidad aumentada. |
+| **Finalidad del producto** | Ayudar a padres, cuidadores y docentes a convertir un tema concreto en un **cuento ilustrado, una imagen o una canción** para niños, con el adulto siempre en control del contenido. La aplicación Flutter para Android complementa el producto con Imágenes, Cuentos, Música, Biblioteca, Perfil, Modo Niño con PIN y lectura mediante ARCore. |
 | **Logo** | Marca cuadrada de esquinas redondeadas con un personaje en tonos lilas sobre fondo violeta (`tale-star-mark.png`, 180 × 180 px). Se usa junto al texto «Tale Star» (Nunito 800) y «Creative Studio» (Inter, `--text-3`). |
 | **Identidad visual** | Violeta como color de marca, fondos lavanda muy claros, superficies blancas y degradados suaves. Las pantallas de acceso y el área de contenido usan paneles translúcidos con desenfoque (*glass panel*). |
 | **Ilustraciones** | La landing no usa imágenes de stock: la vista previa del cuento se dibuja con CSS (cielo lila-rosado, sol amarillo pálido `#fff4bd`, colina verde `#5b7563`, suelo `#e3a7a6`). Los iconos son de línea (*outline*), con trazo de 1.8–2 px y extremos redondeados. Las portadas sin imagen usan un degradado violeta con el icono del tipo de recurso. |
@@ -3396,7 +3399,7 @@ Las reglas siguientes aplican los tokens de 6.1.1 a cada plataforma. Breakpoints
 
 - **Web App en móvil (≤ 700 px).** La sidebar se convierte en **barra de navegación inferior fija de 66 px** con cinco destinos (Imágenes, Cuentos, Música, Biblioteca, Perfil), icono de 18 px y rótulo de 9 px; respeta `safe-area-inset`. El contenido pasa a una columna con padding `22px 14px 88px` (el margen inferior evita que la barra tape contenido), los paneles bajan a padding 15 px y radio 16 px, y los grids de recursos y biblioteca pasan a 1–2 columnas.
 - **Landing en móvil (≤ 820 px).** Menú de hamburguesa con cajón desplegable, secciones de 60 px, `h2` de 28 px y `h1` de 36 px; el gutter lateral baja a 20 px.
-- **App móvil (lectura AR de cuentos).** Aún no hay código publicado. Cuando se implemente deberá reutilizar los mismos tokens (colores, Inter/Nunito, radios) y la banda oscura violeta de la landing (`#2d1b8f → #9974fe`) como referencia de su identidad.
+- **App móvil Flutter para Android.** Incluye Imágenes, Cuentos, Música, Biblioteca, Perfil y Modo Niño con PIN, además de lectura convencional y lectura AR con ARCore. La prueba en dispositivo Android está documentada en video en [7.2.2](#722-sprint-2).
 
 <table>
   <tr>
@@ -3423,7 +3426,7 @@ La solución articula tres puntos de contacto complementarios:
 
 1. **Landing Page pública:** comunica la propuesta de valor y orienta a padres o cuidadores y docentes hacia las acciones principales.
 2. **Web Application autenticada:** concentra la autoría de cuentos, la generación de imágenes y música, los recursos reutilizables, la biblioteca y la configuración de la cuenta.
-3. **Mobile Application:** el cliente implementado en Flutter y Dart ofrece lectura compartida, modo protegido y lectura AR en Android mediante ARCore. El corte técnico incluye compilación e inicio en emulador. La prueba física de Android y la validación en iOS quedan pendientes.
+3. **Mobile Application:** el cliente Flutter para Android incluye Imágenes, Cuentos, Música, Biblioteca, Perfil, Modo Niño protegido por PIN, lectura compartida y lectura AR mediante ARCore. La prueba de ARCore en un dispositivo Android está documentada en video en [7.2.2](#722-sprint-2).
 
 <a id="621-organization-systems"></a>
 ### 6.2.1. Organization Systems
@@ -3436,7 +3439,7 @@ La información se descompone desde el ecosistema hasta los elementos editables:
 
 | Nivel | Organización actual |
 | --- | --- |
-| Ecosistema | La **Landing Page** presenta la propuesta y sus segmentos; la **Web Application** ofrece el espacio autenticado de creación y gestión; la aplicación móvil queda como canal de consumo planificado. |
+| Ecosistema | La **Landing Page** presenta la propuesta y sus segmentos; la **Web Application** ofrece el espacio autenticado de creación y gestión; la aplicación Flutter para Android ofrece el canal móvil de consumo, modo protegido y lectura AR. |
 | Web Application | El espacio autenticado se organiza alrededor de creación de cuentos, generadores de imágenes y música, recursos reutilizables, Biblioteca y Perfil. |
 | Cuento | Una `Story` contiene metadatos y una secuencia ordenada de `StoryPage`. |
 | Página | Cada página contiene texto escrito por el adulto y la configuración de la escena: personajes, acción, emoción, objetos, momento y directivas visuales. |
@@ -3452,7 +3455,7 @@ Los flujos complejos se presentan como pasos con un resultado verificable:
 1. **Autoría de cuentos:** definir título y configuración visual, agregar páginas, escribir el texto, configurar cada escena, solicitar las ilustraciones, revisar el resultado y guardar el contenido.
 2. **Composición musical:** configurar género, ánimo, tempo, instrumentación e idioma; definir secciones y letra opcional; revisar el resumen; encolar la inferencia; reproducir y guardar el resultado.
 3. **Gestión de biblioteca:** seleccionar un recurso propio, validar la referencia, guardar una entrada, editar título o descripción, marcar favoritos y volver a abrir o eliminar la referencia.
-4. **Control parental:** el PIN y el modo protegido forman parte del alcance funcional definido para la experiencia de consumo. La aplicación móvil y su flujo completo de lectura/AR permanecen planificados, no publicados.
+4. **Control parental:** el cliente Flutter para Android implementa el PIN y el Modo Niño para proteger la experiencia de consumo; también incluye lectura convencional y lectura AR con ARCore.
 
 Las generaciones de imagen y música son asíncronas: la interfaz recibe la aceptación del trabajo y consulta posteriormente su estado y el asset producido.
 
@@ -3469,8 +3472,8 @@ Las generaciones de imagen y música son asíncronas: la interfaz recibe la acep
 
 #### Organización adaptativa y contextual
 
-- **Por audiencia:** el espacio adulto expone creación, edición, generación y configuración. El modo protegido para niños debe limitarse al consumo aprobado y ocultar las herramientas de configuración; no se documenta como una vista móvil ya publicada.
-- **Por dispositivo:** la Web Application prioriza el trabajo de edición en escritorio y se adapta a tablet y navegador móvil. La aplicación móvil se ha definido como canal futuro para lectura táctil y AR, pero no forma parte de la implementación web actual.
+- **Por audiencia:** el espacio adulto expone creación, edición, generación y configuración. El Modo Niño de la aplicación Android limita la navegación al consumo de contenido y protege la salida con el PIN parental.
+- **Por dispositivo:** la Web Application prioriza el trabajo de edición en escritorio y se adapta a tablet y navegador móvil. La aplicación Flutter para Android ofrece lectura táctil, Modo Niño protegido y lectura AR con ARCore, separada de la navegación web.
 - **Por estado del contenido:** la interfaz diferencia recursos en edición, trabajos de generación, resultados disponibles y elementos guardados. Esto evita confundir una solicitud encolada con un asset listo para consumir.
 
 <a id="622-labeling-systems"></a>
@@ -3482,7 +3485,7 @@ El sistema de rotulado usa términos comprensibles para adultos sin conocimiento
 
 1. **Lenguaje pedagógico:** preferir *Estilo visual*, *Ilustración*, *Cuento* y *Prompt guiado* frente a jerga del modelo.
 2. **Acciones explícitas:** usar verbos que describan el resultado esperado: *Crear*, *Generar*, *Guardar*, *Editar*, *Regenerar*, *Reproducir* y *Eliminar*.
-3. **Coherencia:** conservar los mismos nombres para conceptos equivalentes entre Web Application, Landing Page y futura aplicación móvil.
+3. **Coherencia:** conservar los mismos nombres para conceptos equivalentes entre Web Application, Landing Page y aplicación Flutter para Android.
 4. **Control adulto:** los textos deben dejar claro cuándo una acción guarda, publica, genera o permite que un niño consuma contenido.
 5. **Estados comprensibles:** comunicar qué ocurrió y qué puede hacer el usuario, sin mostrar rutas HTTP, nombres de clases o mensajes internos del backend.
 
@@ -3542,7 +3545,7 @@ La navegación combina anclas públicas, rutas principales autenticadas y accion
 2. **Web Application:** el router define `/images`, `/stories`, `/music`, `/library` y `/profile`; `/` redirige a `/images`. Los recursos reutilizables aparecen como pestañas de Biblioteca y como selectores dentro de creación. La navegación global se reduce a iconos en anchos intermedios y se convierte en barra inferior en móvil.
 3. **Acciones contextuales:** una Story se selecciona y edita dentro de la vista de cuentos; sus páginas se administran en el editor. La Biblioteca abre recursos en un visor y edita metadatos mediante modales. Las generaciones y resultados se consultan desde sus vistas y componentes; no son rutas de detalle independientes.
 4. **Navegación de retorno:** las vistas y estados vacíos ofrecen accesos a creación o Biblioteca cuando corresponden, en lugar de depender de rutas de detalle inexistentes.
-5. **Separación adulto/niño:** el modo protegido, cuando esté disponible en el canal de consumo, debe eliminar enlaces hacia edición, generación, perfil y configuración. La AR móvil no forma parte de la navegación web actualmente publicada.
+5. **Separación adulto/niño:** el Modo Niño de la aplicación Flutter para Android limita el acceso a edición, generación, perfil y configuración. La AR móvil no forma parte de la navegación web actualmente publicada.
 
 En responsive, el orden de lectura se conserva: propuesta, identificación del segmento, funcionalidades, proceso y CTA. La landing cambia la navbar por un menú hamburguesa y las grillas por una columna; la Web Application adapta el shell y mantiene la navegación principal accesible.
 <a id="63-landing-page-ui-design"></a>
@@ -3630,7 +3633,7 @@ Las capturas siguientes se tomaron el **30 de octubre de 2026** desde la landing
 
 <p align="center"><img src="imgs/evidence/landing-mobile-2026-10-30.png" alt="Landing Page publicada, viewport móvil 390 por 844, captura del 30 de octubre de 2026" title="Landing Page — mobile, 30/10/2026" width="320" /></p>
 
-Las capturas documentan el estado público en esa fecha. No demuestran que la Web Application ni la API estén desplegadas; esos componentes se ejecutaron localmente para la evidencia de Sprint 1.
+Estas capturas documentan el estado visual de la Landing Page al 30 de octubre de 2026. El estado posterior de la Web Application y de la API/backend se describe en [7.2.2](#722-sprint-2).
 
 <a id="64-applications-uxui-design"></a>
 ## 6.4. Applications UX/UI Design
@@ -3640,7 +3643,7 @@ Las capturas documentan el estado público en esa fecha. No demuestran que la We
 
 <a id="641-applications-wireframes"></a>
 ### 6.4.1. Applications Wireframes
-Los wireframes separan la experiencia de autoría web de la experiencia móvil de lectura. Los seis primeros son pantallas web de escritorio en baja fidelidad; los tres últimos son propuestas verticales para la aplicación móvil futura. Estos últimos documentan una experiencia objetivo, no una aplicación publicada.
+Los wireframes separan la experiencia de autoría web de la experiencia móvil de lectura. Los seis primeros son pantallas web de escritorio en baja fidelidad; los tres últimos son diseños verticales de lectura AR elaborados para el Hito 3. Documentan la propuesta UX que precede al cliente Flutter para Android.
 
 #### Web Application — escritorio
 
@@ -3668,19 +3671,19 @@ El conjunto sigue la tarea de un adulto: iniciar sesión, llegar al espacio de t
 
 ![Wireframe de música](imgs/UX-UI/MusicCreator.svg)
 
-#### Aplicación móvil prevista — lectura y AR
+#### Diseños de Hito 3 para la aplicación Flutter Android — lectura y AR
 
-Estas pantallas verticales proponen el consumo de una historia guardada: lectura convencional, activación de cámara y visualización de la página en realidad aumentada. El repositorio `frontend-mobile` no contiene una implementación publicada de este flujo.
+Estas pantallas verticales proponen el consumo de una historia guardada: lectura convencional, activación de cámara y visualización de la página en realidad aumentada. Son artefactos de diseño del Hito 3 previos al cliente Flutter para Android; la prueba de ARCore en dispositivo se presenta en [7.2.2](#722-sprint-2).
 
-<p align="center"><img src="imgs/UX-UI/MobileStoryReader.png" alt="Wireframe móvil propuesto: lector de historias" title="Mobile wireframe — Story Reader (planned)" width="220" /></p>
-<p align="center"><img src="imgs/UX-UI/MobileARCamera.png" alt="Wireframe móvil propuesto: cámara para detectar una superficie" title="Mobile wireframe — AR Camera (planned)" width="220" /></p>
-<p align="center"><img src="imgs/UX-UI/MobileARStoryReader.png" alt="Wireframe móvil propuesto: página de cuento en realidad aumentada" title="Mobile wireframe — AR Story Reader (planned)" width="220" /></p>
+<p align="center"><img src="imgs/UX-UI/MobileStoryReader.png" alt="Wireframe móvil diseño de Hito 3: lector de historias" title="Mobile wireframe — Story Reader (Hito 3)" width="220" /></p>
+<p align="center"><img src="imgs/UX-UI/MobileARCamera.png" alt="Wireframe móvil diseño de Hito 3: cámara para detectar una superficie" title="Mobile wireframe — AR Camera (Hito 3)" width="220" /></p>
+<p align="center"><img src="imgs/UX-UI/MobileARStoryReader.png" alt="Wireframe móvil diseño de Hito 3: página de cuento en realidad aumentada" title="Mobile wireframe — AR Story Reader (Hito 3)" width="220" /></p>
 
 <a id="642-applications-wireflow-diagrams"></a>
 
 ### 6.4.2. Applications Wireflow Diagrams
 
-Los recorridos se derivan de las tareas de las personas de 2.3.1 y del backlog de 3.2–3.4. Cada persona tiene un objetivo explícito por capacidad; comparte componentes, pero contextualiza el resultado esperado. Las rutas alternativas contemplan errores y recuperación. La AR conserva su condición de diseño futuro.
+Los recorridos se derivan de las tareas de las personas de 2.3.1 y del backlog de 3.2–3.4. Cada persona tiene un objetivo explícito por capacidad; comparte componentes, pero contextualiza el resultado esperado. Las rutas alternativas contemplan errores y recuperación. Los diagramas de AR documentan el diseño UX del Hito 3, anterior a la implementación Android con ARCore.
 
 <a id="wireflow-p01"></a>
 
@@ -3768,7 +3771,7 @@ Los recorridos se derivan de las tareas de las personas de 2.3.1 y del backlog d
 
 **User Goal:** Como padre o cuidador, quiero acompañar al niño en una lectura aumentada con posibilidad de volver al lector convencional.
 
-**Persona:** padre o cuidador. **Trazabilidad:** US85–US90. **Precondición:** Diseño móvil futuro; cuento disponible y adulto acompañante.
+**Persona:** padre o cuidador. **Trazabilidad:** US85–US90. **Precondición:** Diseño de interacción del Hito 3; cuento disponible y adulto acompañante.
 
 ![wireflow P06: Leer un cuento en AR](imgs/flows-hito3/P06-wireflow.png)
 
@@ -3776,7 +3779,7 @@ Los recorridos se derivan de las tareas de las personas de 2.3.1 y del backlog d
 
 **Ruta alternativa:** Sin permiso de cámara o superficie detectable: explicar la causa, reintentar el escaneo o continuar leyendo sin AR. **Recuperación:** Volver a lectura sin cámara.
 
-**Resultado esperado:** El lector conserva la opción de volver a la lectura convencional. Este wireflow documenta el diseño de la interacción. Para el estado del cliente Android, véase [7.2.2](#722-sprint-2).
+**Resultado esperado:** El lector conserva la opción de volver a la lectura convencional. Este wireflow documenta el diseño de interacción del Hito 3, anterior al cliente Flutter para Android. Para el estado del cliente Android, véase [7.2.2](#722-sprint-2).
 
 <a id="wireflow-d01"></a>
 
@@ -3864,7 +3867,7 @@ Los recorridos se derivan de las tareas de las personas de 2.3.1 y del backlog d
 
 **User Goal:** Como docente, quiero presentar una lectura aumentada durante una actividad guiada sin depender de la cámara para continuar.
 
-**Persona:** docente. **Trazabilidad:** US85–US90. **Precondición:** Diseño móvil futuro; cuento disponible y adulto acompañante.
+**Persona:** docente. **Trazabilidad:** US85–US90. **Precondición:** Diseño de interacción del Hito 3; cuento disponible y adulto acompañante.
 
 ![wireflow D06: Leer un cuento en AR](imgs/flows-hito3/D06-wireflow.png)
 
@@ -3872,7 +3875,7 @@ Los recorridos se derivan de las tareas de las personas de 2.3.1 y del backlog d
 
 **Ruta alternativa:** Sin permiso de cámara o superficie detectable: explicar la causa, reintentar el escaneo o continuar leyendo sin AR. **Recuperación:** Volver a lectura sin cámara.
 
-**Resultado esperado:** El lector conserva la opción de volver a la lectura convencional. El seguimiento físico de la versión Android está pendiente de verificación.
+**Resultado esperado:** El lector conserva la opción de volver a la lectura convencional. La lectura con ARCore fue probada en un dispositivo Android y cuenta con evidencia en video; véase [7.2.2](#722-sprint-2).
 
 <a id="643-applications-mock-ups"></a>
 ### 6.4.3. Applications Mock-ups
@@ -3882,7 +3885,7 @@ Los recorridos se derivan de las tareas de las personas de 2.3.1 y del backlog d
 Los recorridos de Valeria Torres priorizan revisión adulta y recuperación sencilla del recurso; los de Daniela Rojas contextualizan las mismas capacidades como preparación y reutilización de material educativo. La interfaz no presupone conocimientos de prompting ni expone configuración de infraestructura. La lectura móvil conserva controles de salida y alternativa convencional cuando la cámara no está disponible. Estas decisiones son criterios del diseño; las brechas de contraste y tamaño del frontend observadas en 6.1.2 siguen requiriendo corrección y evaluación en dispositivos antes de afirmar accesibilidad plena.
 
 
-Los mock-ups aplican color, tipografía, jerarquía y componentes a las mismas tareas de los wireframes. Los seis primeros son propuestas de interfaz web de escritorio; los tres últimos corresponden a la aplicación móvil futura.
+Los mock-ups aplican color, tipografía, jerarquía y componentes a las mismas tareas de los wireframes. Los seis primeros son propuestas de interfaz web de escritorio; los tres últimos son diseños móviles de Hito 3 para lectura convencional y AR.
 
 #### Web Application — mock-ups de escritorio
 
@@ -3901,22 +3904,22 @@ El conjunto visualiza la continuidad de la tarea desde autenticación hasta crea
 
 ![Composición de música](imgs/Mockups/MusicCreator.svg)
 
-#### Aplicación móvil prevista — mock-ups de lectura AR
+#### Mock-ups de Hito 3 para la aplicación Flutter Android — mock-ups de lectura AR
 
-<p align="center"><img src="imgs/Mockups/MobileStoryReader.png" alt="Mock-up móvil propuesto: lector de historias" title="Mobile mock-up — Story Reader (planned)" width="220" /></p>
-<p align="center"><img src="imgs/Mockups/MobileARCamera.png" alt="Mock-up móvil propuesto: cámara de realidad aumentada" title="Mobile mock-up — AR Camera (planned)" width="220" /></p>
-<p align="center"><img src="imgs/Mockups/MobileARStoryReader.png" alt="Mock-up móvil propuesto: cuento en realidad aumentada" title="Mobile mock-up — AR Story Reader (planned)" width="220" /></p>
+<p align="center"><img src="imgs/Mockups/MobileStoryReader.png" alt="Mock-up móvil diseño de Hito 3: lector de historias" title="Mobile mock-up — Story Reader (Hito 3)" width="220" /></p>
+<p align="center"><img src="imgs/Mockups/MobileARCamera.png" alt="Mock-up móvil diseño de Hito 3: cámara de realidad aumentada" title="Mobile mock-up — AR Camera (Hito 3)" width="220" /></p>
+<p align="center"><img src="imgs/Mockups/MobileARStoryReader.png" alt="Mock-up móvil diseño de Hito 3: cuento en realidad aumentada" title="Mobile mock-up — AR Story Reader (Hito 3)" width="220" /></p>
 
-La propuesta mantiene la lectura en formato vertical y sitúa los controles AR alrededor de la cámara y la página seleccionada. No representa una app ya implementada.
+La propuesta mantiene la lectura en formato vertical y sitúa los controles AR alrededor de la cámara y la página seleccionada. Son diseños históricos y no capturas de la aplicación Flutter Android actual.
 
-**Alcance frente a la Web Application actual.** Estos wireframes y mock-ups son artefactos de diseño, no capturas del frontend desplegado. Los diseños originales de Login incluyen “Remember me” y “Forgot password”; ninguna de esas funciones está implementada en el frontend ni hay rutas de recuperación de contraseña en el backend. En el flujo actual, el registro crea la sesión y redirige al usuario sin exigir un segundo login. Las pantallas y flujos AR son propuestas de la aplicación móvil aún no publicada.
+**Alcance frente a la Web Application actual.** Estos wireframes y mock-ups son artefactos de diseño, no capturas del frontend desplegado. Los diseños originales de Login incluyen “Remember me” y “Forgot password”; ninguna de esas funciones está implementada en el frontend ni hay rutas de recuperación de contraseña en el backend. En el flujo actual, el registro crea la sesión y redirige al usuario sin exigir un segundo login. Las pantallas y flujos AR son diseños de Hito 3; la lectura ARCore está implementada en el cliente Flutter para Android y su prueba se documenta en [7.2.2](#722-sprint-2).
 
 <a id="644-applications-user-flow-diagrams"></a>
 ### 6.4.4. Applications User Flow Diagrams
 
 Los diagramas incorporan las vistas de los mock-ups, la secuencia principal y una ruta de recuperación. Los identificadores P01–P06 y D01–D06 coinciden con los wireflows y el prototipo.
 
-Los recorridos se derivan de las tareas de las personas de 2.3.1 y del backlog de 3.2–3.4. Cada persona tiene un objetivo explícito por capacidad; comparte componentes, pero contextualiza el resultado esperado. Las rutas alternativas contemplan errores y recuperación. La AR conserva su condición de diseño futuro.
+Los recorridos se derivan de las tareas de las personas de 2.3.1 y del backlog de 3.2–3.4. Cada persona tiene un objetivo explícito por capacidad; comparte componentes, pero contextualiza el resultado esperado. Las rutas alternativas contemplan errores y recuperación. Los diagramas de AR documentan el diseño UX del Hito 3, anterior a la implementación Android con ARCore.
 
 <a id="userflow-p01"></a>
 
@@ -4004,7 +4007,7 @@ Los recorridos se derivan de las tareas de las personas de 2.3.1 y del backlog d
 
 **User Goal:** Como padre o cuidador, quiero acompañar al niño en una lectura aumentada con posibilidad de volver al lector convencional.
 
-**Persona:** padre o cuidador. **Trazabilidad:** US85–US90. **Precondición:** Diseño móvil futuro; cuento disponible y adulto acompañante.
+**Persona:** padre o cuidador. **Trazabilidad:** US85–US90. **Precondición:** Diseño de interacción del Hito 3; cuento disponible y adulto acompañante.
 
 ![userflow P06: Leer un cuento en AR](imgs/flows-hito3/P06-userflow.png)
 
@@ -4012,7 +4015,7 @@ Los recorridos se derivan de las tareas de las personas de 2.3.1 y del backlog d
 
 **Ruta alternativa:** Sin permiso de cámara o superficie detectable: explicar la causa, reintentar el escaneo o continuar leyendo sin AR. **Recuperación:** Volver a lectura sin cámara.
 
-**Resultado esperado:** El lector conserva la opción de volver a la lectura convencional. La captura del mock-up corresponde a la etapa de diseño.
+**Resultado esperado:** El lector conserva la opción de volver a la lectura convencional. El mock-up es un artefacto de diseño del Hito 3, no una captura de ejecución; la prueba ARCore en dispositivo se presenta en [7.2.2](#722-sprint-2).
 
 <a id="userflow-d01"></a>
 
@@ -4100,7 +4103,7 @@ Los recorridos se derivan de las tareas de las personas de 2.3.1 y del backlog d
 
 **User Goal:** Como docente, quiero presentar una lectura aumentada durante una actividad guiada sin depender de la cámara para continuar.
 
-**Persona:** docente. **Trazabilidad:** US85–US90. **Precondición:** Diseño móvil futuro; cuento disponible y adulto acompañante.
+**Persona:** docente. **Trazabilidad:** US85–US90. **Precondición:** Diseño de interacción del Hito 3; cuento disponible y adulto acompañante.
 
 ![userflow D06: Leer un cuento en AR](imgs/flows-hito3/D06-userflow.png)
 
@@ -4108,7 +4111,7 @@ Los recorridos se derivan de las tareas de las personas de 2.3.1 y del backlog d
 
 **Ruta alternativa:** Sin permiso de cámara o superficie detectable: explicar la causa, reintentar el escaneo o continuar leyendo sin AR. **Recuperación:** Volver a lectura sin cámara.
 
-**Resultado esperado:** El lector conserva la opción de volver a la lectura convencional. El prototipo precede a la implementación de ARCore descrita en 4.3.4.
+**Resultado esperado:** El lector conserva la opción de volver a la lectura convencional. Este userflow es un diseño de Hito 3 anterior al cliente Flutter para Android; la prueba ARCore en dispositivo se documenta en [7.2.2](#722-sprint-2).
 
 <a id="65-applications-prototyping"></a>
 
@@ -4121,13 +4124,13 @@ Las decisiones de interacción priorizan orientación por tarea, un paso activo 
 | Aplicación | Grabación del prototipo | Cobertura |
 | :--- | :--- | :--- |
 | Web Application | [Recorrido web con subtítulos en pantalla](assets/videos/prototype-web.mp4) | Acceso, cuentos, imágenes, música y biblioteca para ambas personas; una recuperación por recorrido. |
-| Aplicación móvil prevista | [Recorrido móvil con subtítulos en pantalla](assets/videos/prototype-mobile.mp4) | Lectura AR propuesta para ambas personas y salida hacia lectura convencional. |
+| Aplicación móvil — diseño de Hito 3 | [Recorrido móvil con subtítulos en pantalla](assets/videos/prototype-mobile.mp4) | Lectura AR propuesta para ambas personas y salida hacia lectura convencional. |
 
 ![Cuadro de la grabación web](imgs/evidence/prototype-web-video.png)
 
 ![Cuadro de la grabación móvil](imgs/evidence/prototype-mobile-video.png)
 
-Los videos muestran la simulación navegable de este hito con texto explicativo en pantalla. Su registro en Microsoft Stream sigue pendiente. En el Sprint 2 se incorporó un cliente Flutter con lectura AR nativa en Android. El video del prototipo documenta el diseño previo y la evidencia de ejecución disponible del cliente se presenta en [7.2.2](#722-sprint-2).
+Los videos muestran la simulación navegable de este hito con texto explicativo en pantalla. Su registro en Microsoft Stream sigue pendiente. El video de la tabla corresponde al prototipo de diseño de Hito 3. La aplicación Flutter para Android incluye lectura AR con ARCore; la prueba en dispositivo se documenta en [7.2.2](#722-sprint-2).
 
 <a id="capitulo-vii-product-implementation-validation-deployment"></a>
 # Capítulo VII: Product Implementation, Validation & Deployment
@@ -4144,7 +4147,7 @@ La versión de referencia es el código visible en los repositorios consultados 
 | :--- | :--- | :--- |
 | Web Application | Node.js 22 (configuración de tipos), Vue 3, TypeScript 5, Vite 6, Vue Router y Pinia | SPA con autenticación, autoría de historias, generación de imagen y música, biblioteca y perfil. `package.json` incluye `dev`, `build`, `type-check` y `lint`; no declara un script `test`. |
 | Backend/API | Python 3.12; FastAPI, SQLAlchemy 2, Alembic, Pydantic Settings y Uvicorn | API REST modular con SQLite en modo WAL, migraciones y documentación OpenAPI. |
-| Generación multimedia | Adaptadores para Z-Image-Turbo y ACE-Step; trabajador asíncrono; adaptadores simulados disponibles | Se ejecutó la evidencia local con generadores simulados y descargas de modelos desactivadas; no se midió calidad o rendimiento de los modelos reales. |
+| Generación multimedia | Adaptadores para Z-Image-Turbo y ACE-Step; trabajador asíncrono; adaptadores simulados disponibles | La evidencia histórica de Sprint 1 se ejecutó con adaptadores simulados y descargas de modelos desactivadas. La prueba posterior de inferencia real de imágenes en local se documenta en 7.2.2.5; la demo en nube devuelve muestras. No se reportan mediciones de rendimiento. |
 | Contenedores | Docker y Docker Compose | `compose.yaml` define la ejecución local de API y trabajador; la configuración documenta el perfil con GPU para inferencia real. |
 | Informe y prototipos | Markdown, PNG/SVG y HTML/CSS/JavaScript local | El prototipo de 6.5 navega entre exportaciones visuales sin persistencia o conexión a API. |
 | Calidad declarada en backend | Pytest, Ruff y Mypy | Hay configuración y archivos de pruebas en el repositorio; no se ejecutó la suite para este informe. |
@@ -4175,9 +4178,9 @@ Se documentan convenciones visibles en el código y la configuración. No se loc
 
 ### 7.1.4. Software Deployment Configuration
 
-`main` contiene la ejecución local con modelos. En `deploy`, Docker Compose ejecuta FastAPI y el worker de muestras en CPU. La API aplica Alembic al arrancar. Caddy sirve la web compilada y el APK, termina TLS y redirige HTTP a HTTPS. El frontend usa `/api/v1` en el mismo origen y el APK usa el dominio de la demo. [Aplicación web](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/login) · [Guía de despliegue](https://github.com/Tale-Star/backend/blob/deploy/DEPLOY.md).
+La aplicación web está publicada en Vercel en [talestar-demo-web.vercel.app](https://talestar-demo-web.vercel.app). Su proxy reenvía `/api/v1` a `https://talestar-demo-2026.southcentralus.cloudapp.azure.com`. El cambio de web corresponde al commit `6efb29f`; el backend/API, al commit `879847f`. En Azure, una VM Ubuntu ARM64 `Standard_B2pls_v2` con 2 vCPU y 4 GiB ejecuta Caddy, FastAPI y el worker. Caddy termina TLS, redirige HTTP a HTTPS y sirve el APK. La demo en nube entrega muestras para generación de imagen y música debido al costo de la infraestructura GPU y a los recursos disponibles para el equipo; la inferencia real de imágenes se comprobó en local según la evidencia descrita en [7.2.2.5](#sprint2-image-inference-local). La evidencia técnica complementaria se detalla en el [Anexo C](#anexo-c-desplegables). [Guía de despliegue](https://github.com/Tale-Star/backend/blob/deploy/DEPLOY.md).
 
-Supabase Free (Nano) ejecuta PostgreSQL 17.12 en Oregon. La API y el worker se conectan mediante psycopg por el Session Pooler en el puerto 5432 con verificación TLS del certificado y del nombre del servidor. Un volumen de Docker compartido en Azure conserva los archivos multimedia. Los resultados de las pruebas están en [Sprint 2](#722-sprint-2).
+Supabase Free ejecuta PostgreSQL 17.12. API y worker se conectan mediante psycopg por el Session Pooler con TLS `verify-full`. La migración vigente es `20261129_0004`; RLS está habilitado en diez tablas y la Data API está deshabilitada. Un volumen de Docker en Azure conserva los medios. Se comprobó que las cuentas, el PIN, los cuentos y la biblioteca persisten tras reiniciar API y worker. La ejecución y validación del corte están en [Sprint 2](#722-sprint-2).
 
 ## 7.2. Solution Implementation
 
@@ -4309,7 +4312,7 @@ El alcance técnico se reconstruyó con los cambios publicados y los flujos ejec
 | Registro, acceso y PIN parental | Verificados por API y en la web. La salida del modo infantil rechaza un PIN incorrecto y acepta el PIN configurado. |
 | Cuentos y biblioteca | Creación, edición y guardado verificados en Azure. Se recuperaron el cuento editado, la biblioteca y los medios después de reiniciar API y worker. |
 | Catálogo y trabajos de medios | Se consultaron cuatro cuentos de cuatro páginas y se descargaron las 17 imágenes PNG y cuatro canciones FLAC de la cuenta de presentación por HTTPS. |
-| Clientes web y Android | Web validada en navegador. APK publicado y probado contra la API pública en un Pixel 8 emulado. |
+| Clientes web y Android | Web validada en navegador. APK 1.0.4+5 descargado desde el dominio público, conectado a la API pública y abierto en un Pixel 8 emulado. |
 | Publicación | VM en Azure for Students, dominio HTTPS y Supabase Free migrado. |
 
 #### 7.2.2.3. Development Evidence for Sprint Review
@@ -4319,8 +4322,14 @@ Los cambios están publicados en GitHub en la rama `deploy` de cada repositorio.
 | Repositorio | Commit | Cambio |
 | :--- | :--- | :--- |
 | Backend | [879847f](https://github.com/Tale-Star/backend/commit/879847f3804cac6fc3d6c39c32e739c223f00958) | Conexión PostgreSQL, migración Alembic, worker de muestras y configuración Caddy. |
-| Web | [ea49f7c](https://github.com/Tale-Star/frontend-web/commit/ea49f7c54734f3a3b740fe6229396dd16d4a2a0a) | Conexión de mismo origen, acceso autenticado a medios y avisos de muestra. |
+| Web | [6efb29f](https://github.com/Tale-Star/frontend-web/commit/6efb29f) | Publicación en Vercel y proxy `/api/v1` hacia la API de Azure. |
 | Móvil | [07b8322](https://github.com/Tale-Star/frontend-mobile/commit/07b83225b31eab80771cfa4706b4ada2108b191f) | Origen de API configurable e identificador propio para el APK conectado. |
+
+##### Optimizaciones de ejecución
+
+El backend confirma la solicitud de creación con `202 Accepted` después de registrar el trabajo. El Worker reclama el pendiente más antiguo con una actualización condicional y el índice de estado y fecha de creación. Si el proceso se interrumpe, el Worker recupera los trabajos abandonados al tomar el bloqueo de cola. La descarga de archivos transmite bloques de 64 KiB. [Repositorio de trabajos](https://github.com/Tale-Star/backend/blob/879847f3804cac6fc3d6c39c32e739c223f00958/app/generative_media/infrastructure/generation_job_repository.py) · [Rutas de medios](https://github.com/Tale-Star/backend/blob/879847f3804cac6fc3d6c39c32e739c223f00958/app/generative_media/interfaces/routes.py).
+
+La web evita un segundo envío de imagen mientras solicita o consulta un trabajo. El cliente Android aumenta el intervalo de consulta en reintentos y conserva una caché de medios autenticada por cuenta. ComfyUI mantiene el modelo de imagen cargado entre solicitudes, lo que evita repetir la carga de pesos en cada generación. [Seguimiento web](https://github.com/Tale-Star/frontend-web/blob/6efb29f/src/composables/useImageGeneration.ts) · [Caché móvil](https://github.com/Tale-Star/frontend-mobile/blob/07b83225b31eab80771cfa4706b4ada2108b191f/lib/core/storage/authenticated_cache.dart) · [Adaptador ComfyUI](https://github.com/Tale-Star/backend/blob/59bd8afd49e1b5b65caf9a11eaa69869184d68e2/app/generative_media/infrastructure/comfyui_adapter.py).
 
 #### 7.2.2.4. Testing Suite Evidence for Sprint Review
 
@@ -4333,12 +4342,18 @@ La navegación local con Caddy permitió iniciar sesión, guardar una imagen de 
 | Flujo | Captura de la prueba local |
 | :--- | :--- |
 | Inicio de sesión web | <img src="imgs/evidence/sprint2-local-login.png" alt="Inicio de sesión de Tale Star en navegador" width="660" /> |
-| Imagen de muestra guardada | <img src="imgs/evidence/sprint2-local-images.png" alt="Resultado de imagen de muestra en la demo web" width="660" /> |
+| Imagen de muestra guardada | <img src="imgs/evidence/sprint2-local-images.png" alt="Interfaz local con imagen preexistente devuelta como muestra por el backend" width="660" /> |
 | Reproductor de audio de muestra | <img src="imgs/evidence/sprint2-local-music.png" alt="Reproductor de Tale Star con audio de muestra" width="660" /> |
 | Biblioteca con contenido persistido | <img src="imgs/evidence/sprint2-local-library.png" alt="Biblioteca de la cuenta de prueba con imágenes y cuentos" width="660" /> |
 | Inicio del APK en emulador | <img src="imgs/evidence/sprint2-local-android.png" alt="Pantalla de inicio de sesión en emulador Android Pixel 8" width="270" /> |
 
-En el entorno público se completaron trabajos de imagen y música con el catálogo de muestras. Después de reiniciar API y worker, se inició sesión con la misma cuenta y se recuperaron el texto editado, las tres clases de recursos guardados y archivos PNG y FLAC con los mismos hashes SHA-256. En la web se comprobó la reproducción del audio y la carga de las vistas de biblioteca. El seguimiento AR en un equipo físico sigue pendiente. El archivo del video de generación local está pendiente de incorporación en el [Anexo C](#anexo-c-desplegables).
+<a id="sprint2-image-inference-local"></a>
+**Caso de prueba: inferencia de imagen en local.** El equipo envía una instrucción desde Tale Star y graba la pantalla mientras se procesa la solicitud. La prueba muestra la actividad de los procesos de generación en el Administrador de tareas y la imagen resultante en la interfaz. El resultado esperado es que el trabajo pase de la solicitud a una imagen visible mientras el procesamiento se ejecuta en el equipo. La grabación reúne ambos momentos de la prueba. [Video de generación local · 1 min 27 s](https://youtu.be/VP7V8xh58Mg).
+
+<a id="sprint2-ar-demo"></a>
+**Demostración de realidad aumentada.** El equipo grabó el flujo de lectura con AR en un dispositivo Android físico. Esta evidencia complementa la prueba de instalación, inicio de sesión y consulta de Biblioteca con el APK conectado en el emulador. [Video de la demostración móvil · 3 min 7 s](https://youtu.be/b3CzHCrduWg).
+
+En el entorno público se completaron trabajos de imagen y música con el catálogo de muestras. Después de reiniciar API y worker, se inició sesión con la misma cuenta y se recuperaron el texto editado, las tres clases de recursos guardados y archivos PNG y FLAC con los mismos hashes SHA-256. En la web se comprobó la reproducción del audio y la carga de las vistas de biblioteca.
 
 | Flujo público en Azure | Captura |
 | :--- | :--- |
@@ -4358,17 +4373,34 @@ En el navegador se probó también el formulario de registro, la salida del modo
 
 #### 7.2.2.6. Services Documentation Evidence for Sprint Review
 
-Se verificaron la interfaz Swagger, el esquema en `/openapi.json` y el estado en `/health` tanto en el entorno local como por HTTPS en Azure. El contrato abarca autenticación, PIN parental, edición de cuentos, trabajos de muestra, medios y biblioteca. [Swagger público](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs).
+Se verificaron la interfaz Swagger, el esquema en `/openapi.json`, el estado en `/health` y las rutas GET públicas tanto en el entorno local como por HTTPS en Azure. El contrato abarca autenticación, PIN parental, edición de cuentos, trabajos de muestra, medios y biblioteca. [Swagger público](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs).
 
 <p align="center"><img src="imgs/evidence/sprint2-azure-swagger.png" alt="Swagger público con rutas de estado, autenticación y PIN parental" width="850" /></p>
 
 [Captura de Swagger local](imgs/evidence/sprint2-local-swagger.png).
 
+Las rutas de la tabla se publican bajo `/api/v1`. Los identificadores de ruta son UUID. A partir del acceso, las operaciones protegidas requieren `Authorization: Bearer <token>`. Los ejemplos usan valores de prueba.
+
+| Verbo y ruta | Entrada | Ejemplo de respuesta | Swagger |
+| --- | --- | --- | --- |
+| `POST /auth/register` | `email`, `display_name`, `password` y `parental_pin` opcional | `201` con el perfil creado y `access_token`. | [Registro](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs#/Authentication/register_api_v1_auth_register_post) |
+| `POST /auth/login` | `email` y `password` | `200` con `access_token` y `user`. Una credencial inválida devuelve `401`. | [Inicio de sesión](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs#/Authentication/login_api_v1_auth_login_post) |
+| `POST /auth/parental-pin/validate` | `pin` como cadena de 4 a 8 dígitos | `200` con `{"valid":true}` si coincide o `{"valid":false}` si el PIN es incorrecto. | [PIN parental](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs#/Authentication/validate_parental_pin_api_v1_auth_parental_pin_validate_post) |
+| `POST /stories` | Ejemplo de cuerpo `{"title":"Una aventura estelar"}` | `201` con `id`, `title` y datos del cuento creado. | [Crear cuento](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs#/Creative%20Authoring/create_story_api_v1_stories_post) |
+| `POST /stories/{story_id}/pages` | `story_id`, `page_number` y, opcionalmente, `text` | `201` con el `id` de la página, su número y texto. | [Agregar página](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs#/Creative%20Authoring/create_story_page_api_v1_stories__story_id__pages_post) |
+| `PATCH /stories/{story_id}/pages/{page_id}` | `story_id`, `page_id` y campos a editar. Ejemplo `{"text":"Comienza el viaje."}` | `200` con la página actualizada. | [Editar página](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs#/Creative%20Authoring/patch_story_page_api_v1_stories__story_id__pages__page_id__patch) |
+| `POST /generations/images` | Instrucciones de imagen, perfil y `seed` opcional | `202` con `id` y `status` inicial `Pending`. | [Solicitar imagen](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs#/Generative%20Media/create_image_generation_api_v1_generations_images_post) |
+| `POST /generations/music` | `Duration` de 30 a 210 s, `Bpm` de 30 a 300, `Language` y `Output` | `202` con `id` y `status` inicial `Pending`. | [Solicitar música](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs#/Generative%20Media/create_music_generation_api_v1_generations_music_post) |
+| `GET /generations/{job_id}` | Identificador del trabajo | `200` con estado `Pending`, `Processing`, `Succeeded` o `Failed`. Un trabajo completado incluye el recurso en `result`. | [Consultar trabajo](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs#/Generative%20Media/get_generation_api_v1_generations__job_id__get) |
+| `GET /media/assets/{asset_id}` | Identificador del archivo | `200` con los bytes de un recurso autorizado, por ejemplo `image/png`. | [Recuperar archivo](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs#/Media/get_media_by_id_api_v1_media_assets__asset_id__get) |
+| `POST /library` | `type` (`story`, `image` o `music`) y `resource_id` | `201` con la entrada guardada y su `id`. | [Guardar en Biblioteca](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs#/Content%20Library/create_library_item_api_v1_library_post) |
+| `GET /library` | Opciones de filtro descritas en OpenAPI | `200` con la lista de entradas de la cuenta autenticada. | [Consultar Biblioteca](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs#/Content%20Library/list_library_items_api_v1_library_get) |
+
 #### 7.2.2.7. Software Deployment Evidence for Sprint Review
 
-El 29 de noviembre de 2026 quedó activa la VM Ubuntu 24.04 ARM64 `Standard_B2pls_v2` de 2 vCPU y 4 GB en South Central US, con Azure for Students. La VM ejecuta los contenedores de Caddy, FastAPI y worker. El certificado del dominio se validó con un cliente TLS y HTTP redirige a HTTPS. El APK `1.0.4+5` se sirve desde el mismo dominio y su descarga se cotejó por SHA-256 con la compilación local.
+El 29 de noviembre de 2026 quedó activa la VM Ubuntu 24.04 ARM64 `Standard_B2pls_v2` de 2 vCPU y 4 GiB en South Central US, con Azure for Students. La VM ejecuta los contenedores de Caddy, FastAPI y worker. El certificado del dominio se validó con un cliente TLS y HTTP redirige a HTTPS. El APK `1.0.4+5` se sirve desde el mismo dominio; se confirmó que el archivo descargado conserva su firma y hash, registrado en el Anexo C. La aplicación web se publica en Vercel y reenvía `/api/v1` a la API pública de Azure.
 
-El proyecto Tale Star Demo en Supabase Free (Nano) quedó activo en Oregon. Se verificó `20261129_0004` como migración vigente y RLS en diez tablas. La Data API quedó deshabilitada. El catálogo de la cuenta de presentación contiene cuatro cuentos de cuatro páginas, 17 imágenes y cuatro canciones. Supabase guarda los registros y Azure entrega los medios autenticados desde el volumen compartido.
+El proyecto Tale Star Demo en Supabase Free quedó activo en Oregon con PostgreSQL 17.12. API y worker se conectan mediante psycopg por el Session Pooler con TLS `verify-full`. Se verificó `20261129_0004` como migración vigente y RLS en diez tablas; la Data API está deshabilitada. El catálogo de la cuenta de presentación contiene cuatro cuentos de cuatro páginas, 17 imágenes y cuatro canciones. Supabase guarda los registros y Azure entrega los medios autenticados desde el volumen compartido. Tras reiniciar API y worker se recuperaron las cuentas, el PIN, los cuentos y la biblioteca.
 
 #### 7.2.2.8. Team Collaboration Insights during Sprint
 
@@ -4508,6 +4540,14 @@ Sara consideró sencillo el proceso porque las herramientas están visibles y lo
 <a id="74-video-about-the-product"></a>
 ## 7.4. Video About-the-Product
 
+<a id="75-propuesta-de-automatizacion-con-n8n"></a>
+## 7.5. Propuesta de automatización futura con n8n
+
+Con n8n, padres y cuidadores podrían continuar con otras tareas mientras se prepara un recurso y retomarlo cuando lo necesiten con el niño. Los docentes podrían recuperar el material antes de su clase. Cuando el Worker termine y guarde el resultado, Tale Star enviaría al [webhook autenticado de n8n](https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.webhook/) un evento con el identificador del trabajo y su estado. El flujo descartaría avisos duplicados y consultaría la preferencia del titular mediante una ruta interna. Enviaría un correo solo si el adulto activó las notificaciones. El enlace llevaría al resultado, protegido por el inicio de sesión de Tale Star. Un [flujo de errores](https://docs.n8n.io/build/flow-logic/handle-errors-gracefully.md) registraría fallos de entrega para revisión del equipo. El aviso incluiría únicamente el estado y el enlace. Esta propuesta amplía los recorridos de los dos [Lean UX Problem Statements](#1221-lean-ux-problem-statements).
+
+<p align="center"><img src="imgs/diagrams/taleStarN8nProposal.png" alt="Figura 7.5.1. Propuesta de notificación autenticada al adulto al finalizar un trabajo en Tale Star" title="Figura 7.5.1 — Propuesta futura con n8n" width="100%" /></p>
+<p align="center"><em>Figura 7.5.1. Propuesta futura de aviso y recuperación de una creación.</em></p>
+
 <a id="conclusiones"></a>
 # Conclusiones
 
@@ -4518,20 +4558,20 @@ Sara consideró sencillo el proceso porque las herramientas están visibles y lo
 **Conclusiones**
 
 1. La solución cuenta con una Web Application conectada a una API para autenticación, autoría de historias/páginas, creación de imágenes y música, y consulta de contenido guardado. La API organiza esos comportamientos por contextos y tiene contrato OpenAPI; el proceso de generación está separado mediante trabajos asíncronos y adaptadores de infraestructura.
-2. La evidencia de ejecución de este informe se obtuvo en local con datos sintéticos y adaptadores de generación simulados. Acredita la apertura de los flujos principales y Swagger, pero no mide calidad de imágenes/música reales, rendimiento, seguridad en producción ni aceptación de usuarios.
-3. La Landing Page está publicada en GitHub Pages y comunica la propuesta y capacidades principales. Sus CTA para ingresar a la Web Application o descargar la aplicación móvil aún indican *Próximamente*, pues esos destinos no están publicados.
-4. La demo pública conservó la cuenta de prueba, el cuento editado y su biblioteca al reiniciar API y worker. Los archivos PNG y FLAC recuperados conservaron su SHA-256. La ejecución de modelos de imagen y música corresponde al entorno local de `main`.
-5. El APK Android de la rama `deploy` arrancó en un emulador. El cliente incorpora un lector con ARCore y todavía se debe comprobar el seguimiento y el anclaje en hardware compatible.
+2. Las pruebas del Sprint 2 comprobaron el acceso por HTTPS, el registro, el PIN parental, la edición de cuentos y la recuperación de recursos. El contrato público de la API y los recorridos probados están documentados en el Capítulo VII.
+3. La Landing Page presenta las capacidades del producto en GitHub Pages. El Anexo C reúne los accesos a la web publicada en Vercel y al APK Android.
+4. Tras reiniciar API y Worker, la cuenta de prueba recuperó el cuento editado, la Biblioteca y los archivos PNG y FLAC con el mismo SHA-256. Las pruebas de ejecución se registran en el Sprint 2.
+5. El APK Android abrió la Biblioteca conectada en el emulador Pixel 8. El equipo documentó también la lectura con AR en un equipo físico en la evidencia de ejecución del Sprint 2.
 
 6. La revisión de Hito 3 completa la especificación táctica objetivo y la trazabilidad de interacción mediante doce recorridos por persona. Los agregados, Value Objects y handlers propuestos definen una refactorización pendiente y no modifican el estado de implementación o despliegue descrito en esta entrega.
 
 **Recomendaciones**
 
-1. Publicar la Web Application y API en entornos accesibles, definiendo primero persistencia, almacenamiento de medios, trabajos asíncronos y protección de credenciales/modelos.
+1. Revisar la disponibilidad de Vercel, Azure y Supabase antes de las sesiones de validación. Respaldar los registros y archivos que se necesiten conservar.
 2. Configurar los CTA de la landing con destinos verificados y volver a capturar la página después de publicar esos componentes.
-3. Ejecutar y registrar las suites automatizadas del backend, validaciones del frontend y pruebas manuales del flujo; luego incluir resultados reales con fecha y alcance.
+3. Mantener las suites automatizadas al actualizar los componentes y ampliar la verificación con métricas de rendimiento y capacidad.
 4. Realizar validaciones con padres/cuidadores y docentes, registrar consentimiento, tareas y hallazgos, y usar los resultados para priorizar ajustes.
-5. Probar la lectura AR con un cuento ilustrado en un dispositivo Android compatible y registrar el seguimiento de superficie, el anclaje y la salida al lector convencional.
+5. Ampliar las pruebas de lectura AR a otros dispositivos Android compatibles y registrar tiempos de detección y estabilidad del anclaje en las superficies evaluadas.
 6. Mantener un tablero/acta por sprint con objetivo, responsables, estimaciones, criterios de aceptación y evidencia de revisión para que futuras versiones puedan atribuir el trabajo sin reconstrucciones.
 
 <a id="video-about-the-team"></a>
@@ -4602,6 +4642,10 @@ FastAPI. (n.d.). *FastAPI documentation*. https://fastapi.tiangolo.com/
 Vue.js. (n.d.). *Vue.js documentation*. https://vuejs.org/guide/introduction
 
 Docker Inc. (n.d.). *Docker Compose documentation*. https://docs.docker.com/compose/
+
+n8n. (s. f.). *Webhook*. [Documentación de n8n](https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.webhook/).
+
+n8n. (s. f.). *Handle errors gracefully*. [Documentación de n8n](https://docs.n8n.io/build/flow-logic/handle-errors-gracefully.md).
 
 SQLite. (n.d.). *Write-Ahead Logging*. https://www.sqlite.org/wal.html
 
@@ -4680,17 +4724,21 @@ Tale Star. (n.d.). *Entrevista 1: Sintia Micaela Olivera, segmento padres y cuid
 
 ### Aplicación web
 
-Vercel publica la web a partir de la rama `deploy` y reenvía `/api/v1` a la API de Azure. Se verificaron el inicio de sesión y la carga de la biblioteca con imágenes en la URL de producción. Supabase conserva los registros y el worker de Azure sirve las muestras. [Abrir la demo web en Vercel](https://talestar-demo-web.vercel.app/login) · [Consultar Swagger en Azure](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs).
+Vercel reenvía `/api/v1` a la API de Azure. Se verificó el inicio de sesión y la carga de las imágenes de la Biblioteca en producción. Supabase conserva los registros y Azure sirve los archivos multimedia. [Abrir Tale Star](https://talestar-demo-web.vercel.app/login) · [Consultar Swagger en Azure](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs).
 
 ### Aplicación móvil descargable
 
-El APK conectado de la rama `deploy` tiene versión `1.0.4+5` e identificador `com.startale.startale_mobile.demo`. Se verificaron instalación, acceso y consulta de biblioteca en el emulador Pixel 8. El APK offline `1.0.3` es una compilación anterior con datos incluidos. [Descargar APK conectado](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/downloads/Tale-Star-Demo-1.0.4.apk).
+El APK conectado de la rama `deploy` tiene versión `1.0.4+5` e identificador `com.startale.startale_mobile.demo`. Requiere Android 7.0 (API 24) o posterior. Se verificaron instalación, acceso y consulta de biblioteca en el emulador Pixel 8. El APK offline `1.0.3` es una compilación anterior con datos incluidos. [Descargar APK conectado](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/downloads/Tale-Star-Demo-1.0.4.apk).
 
-SHA-256 del APK conectado: `b66086d2284fbf470e1868c6f0b51bda2657dc12dbaf49c7cf3de34a3cf7338b`.
+SHA-256 del APK conectado: `b66086d2284fbf470e1868c6f0b51bda2657dc12dbaf49c7cf3de34a3cf7338b`. El APK descargado conserva la firma y el hash confirmados para este artefacto.
 
 ### Video de generación local
 
-El equipo conserva un video de la ejecución de `main` con generación real de imágenes y música. Su archivo o enlace está pendiente de incorporarse. La evidencia de esta ejecución corresponde al backend local y se registra por separado del video de exposición.
+El caso de prueba y el acceso a la grabación figuran en la [evidencia de inferencia de imágenes del Sprint 2](#sprint2-image-inference-local).
+
+### Demostración de realidad aumentada
+
+La grabación se incluye en la [evidencia de lectura AR del Sprint 2](#sprint2-ar-demo).
 
 <a id="anexo-d-landing-page-publicada"></a>
 ## Anexo D. Landing Page publicada
@@ -4718,11 +4766,11 @@ La Landing Page de Tale Star está publicada en [GitHub Pages](https://tale-star
 | Registro y Student Outcome | Aportes por autor en TB1/TP1/Hito 3; distinción de seis commits iniciales y correcciones posteriores. Acciones y conclusiones acumulativas y párrafo del Anexo A del Statement. |
 | Numeración UX | Se documenta equivalencia entre la lista de Hito 3 y la numeración sin duplicados del ejemplo. |
 | Prototipos | Recorridos locales y MP4 de web/móvil disponibles; publicación en Microsoft Stream pendiente. |
-| Despliegue | Landing pública; Web Application/API y ejecución de modelos reales no acreditadas públicamente. Las capturas locales no resuelven este requisito del Statement. |
+| Despliegue | Web Application en Vercel, API en Azure, registros en Supabase y APK Android conectado. Evidencias en 7.2.2.5 y 7.2.2.7. |
 | Validación y About-the-Product | 7.3.1 presenta el diseño de entrevistas y 7.3.2 registra entrevistas de padres/cuidadores y docentes; 7.3.3 y 7.4 permanecen vacías. El video About-the-Product se referencia en el Anexo F. |
 | Planificación y pruebas | Se conserva la reconstrucción del sprint y el inventario de pruebas; actas, tablero histórico y resultados de suites siguen sin aportarse. |
 
-La revisión corrige artefactos de diseño y comunicación. Las evidencias de despliegue, aceptación, ejecución de modelos y publicación institucional requieren actividades reales adicionales; no se sustituyen por capturas del prototipo ni por una afirmación de cumplimiento total.
+La revisión conserva la trazabilidad del Hito 3. El Sprint 2 documenta la validación del despliegue y las pruebas de ejecución posteriores.
 
 <a id="anexo-f-video-about-the-product"></a>
 ## Anexo F. Video About-the-Product
