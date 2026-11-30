@@ -169,6 +169,7 @@ La cuenta que GitHub muestra como `Sigilo-dev` corresponde a los commits cuya id
 - [Capítulo IV: Strategic-Level Software Design](#capítulo-iv-strategic-level-software-design)
   - [4.1. Strategic-Level Attribute-Driven Design](#41-strategic-level-attribute-driven-design)
     - [4.1.1. Design Purpose](#411-design-purpose)
+      - [Tecnologías emergentes y uso hipotético de n8n](#411-tecnologias-emergentes-y-uso-hipotetico-de-n8n)
     - [4.1.2. Attribute-Driven Design Inputs](#412-attribute-driven-design-inputs)
       - [4.1.2.1. Primary Functionality (Primary User Stories)](#4121-primary-functionality-primary-user-stories)
       - [4.1.2.2. Quality Attribute Scenarios](#4122-quality-attribute-scenarios)
@@ -334,7 +335,6 @@ La cuenta que GitHub muestra como `Sigilo-dev` corresponde a los commits cuya id
       - [Entrevista 3 — Sara Dávila](#validacion-entrevista-3-sara-davila)
     - [7.3.3. Evaluaciones según heurísticas](#733-evaluaciones-según-heurísticas)
   - [7.4. Video About-the-Product](#74-video-about-the-product)
-  - [7.5. Propuesta de automatización futura con n8n](#75-propuesta-de-automatizacion-con-n8n)
 - [Conclusiones](#conclusiones)
   - [Conclusiones y recomendaciones](#conclusiones-y-recomendaciones)
   - [Video About-the-Team](#video-about-the-team)
@@ -1862,6 +1862,16 @@ Para atender esta necesidad, Tale Star integra diferentes capacidades relacionad
 La integración de estas capacidades genera necesidades arquitectónicas específicas. Los procesos de generación de imágenes y música requieren procesamiento de inteligencia artificial que puede ser pesado y de duración variable, por lo que la arquitectura debe evitar que estas operaciones bloqueen la interacción con el sistema. El producto requiere conservar assets y recuperar su configuración para consulta, edición, reutilización y regeneración; el backend actual mantiene referencias de Biblioteca y metadata, pero no expone la configuración original del job desde el elemento guardado, por lo que esa capacidad sigue pendiente de implementación (CT11). La solución también debe proteger los recursos privados de los usuarios y mantener una separación adecuada entre las aplicaciones Web y Mobile y los servicios que procesan la información. En el caso de la realidad aumentada, su ejecución debe considerar las capacidades del dispositivo móvil y permitir el procesamiento local requerido para la experiencia.
 
 A partir de estas necesidades, el diseño arquitectónico de Tale Star estará guiado principalmente por los atributos de calidad de **performance, modifiability, reliability, security, availability, interoperability y simplicidad operacional**. Estos atributos permitirán orientar las decisiones arquitectónicas hacia una solución capaz de soportar los procesos de generación y almacenamiento de contenido, proteger los recursos de los usuarios, facilitar la evolución de los componentes de inteligencia artificial y mantener una estructura operativa adecuada para el alcance definido del sistema.
+
+<a id="411-tecnologias-emergentes-y-uso-hipotetico-de-n8n"></a>
+#### Tecnologías emergentes y uso hipotético de n8n
+
+Las tecnologías emergentes de Tale Star responden a la necesidad de preparar material infantil personalizado y leerlo en distintos contextos, descrita en los [Lean UX Problem Statements](#1221-lean-ux-problem-statements). La IA generativa crea ilustraciones y música a partir de las indicaciones del adulto, quien escribe el texto del cuento. En Android, ARCore detecta una superficie y permite anclar el cuento digital para leerlo página por página. La nube mantiene los recursos disponibles para retomarlos después. Vercel publica la aplicación web, Azure aloja la API, el worker y los archivos multimedia, y Supabase guarda los datos que permiten recuperar las creaciones.
+
+Como mejora futura, al terminar una creación el Worker enviaría un evento a un [webhook autenticado de n8n](https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base-webhook/). El flujo descartaría duplicados, comprobaría el consentimiento y avisaría solo al adulto que lo otorgó; el enlace al resultado exigiría iniciar sesión en Tale Star y los fallos de entrega quedarían registrados mediante un [flujo de errores](https://docs.n8n.io/build/flow-logic/handle-errors-gracefully.md). n8n se justifica porque permite que el adulto continúe con sus actividades en vez de revisar repetidamente si terminó la creación. La automatización es hipotética y no está implementada.
+
+<p align="center"><img src="imgs/diagrams/taleStarN8nProposal.png" alt="Figura 4.1.1. Propuesta futura de aviso al adulto al terminar una creación en Tale Star" title="Figura 4.1.1 — Propuesta futura con n8n" width="100%" /></p>
+<p align="center"><em>Figura 4.1.1. Propuesta futura de aviso y recuperación de una creación.</em></p>
 
 <a id="412-attribute-driven-design-inputs"></a>
 ### 4.1.2. Attribute-Driven Design Inputs
@@ -4683,14 +4693,6 @@ La grabación muestra el recorrido de una persona adulta desde el inicio de sesi
 | 09:48 | Demostración del modo infantil. |
 | 11:01 | Lectura y colocación del cuento en realidad aumentada. |
 
-<a id="75-propuesta-de-automatizacion-con-n8n"></a>
-## 7.5. Propuesta de automatización futura con n8n
-
-Con n8n, padres y cuidadores podrían continuar con otras tareas mientras se prepara un recurso y retomarlo cuando lo necesiten con el niño. Los docentes podrían recuperar el material antes de su clase. Cuando el Worker termine y guarde el resultado, Tale Star enviaría al [webhook autenticado de n8n](https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.webhook/) un evento con el identificador del trabajo y su estado. El flujo descartaría avisos duplicados y consultaría la preferencia del titular mediante una ruta interna. Enviaría un correo solo si el adulto activó las notificaciones. El enlace llevaría al resultado, protegido por el inicio de sesión de Tale Star. Un [flujo de errores](https://docs.n8n.io/build/flow-logic/handle-errors-gracefully.md) registraría fallos de entrega para revisión del equipo. El aviso incluiría únicamente el estado y el enlace. Esta propuesta amplía los recorridos de los dos [Lean UX Problem Statements](#1221-lean-ux-problem-statements).
-
-<p align="center"><img src="imgs/diagrams/taleStarN8nProposal.png" alt="Figura 7.5.1. Propuesta de notificación autenticada al adulto al finalizar un trabajo en Tale Star" title="Figura 7.5.1 — Propuesta futura con n8n" width="100%" /></p>
-<p align="center"><em>Figura 7.5.1. Propuesta futura de aviso y recuperación de una creación.</em></p>
-
 <a id="conclusiones"></a>
 # Conclusiones
 
@@ -4708,6 +4710,8 @@ Con n8n, padres y cuidadores podrían continuar con otras tareas mientras se pre
 
 6. La revisión de Hito 3 completa la especificación táctica objetivo y la trazabilidad de interacción mediante doce recorridos por persona. Los agregados, Value Objects y handlers propuestos definen una refactorización pendiente y no modifican el estado de implementación o despliegue descrito en esta entrega.
 
+7. La IA generativa, ARCore en Android y la nube de Vercel, Azure y Supabase articulan creación, lectura y continuidad de acceso a los cuentos ante la necesidad de preparar y recuperar material infantil personalizado. El informe presenta esta integración como aporte de diseño, sin atribuirle un impacto medido.
+
 **Recomendaciones**
 
 1. Revisar la disponibilidad de Vercel, Azure y Supabase antes de las sesiones de validación. Respaldar los registros y archivos que se necesiten conservar.
@@ -4716,6 +4720,7 @@ Con n8n, padres y cuidadores podrían continuar con otras tareas mientras se pre
 4. Realizar validaciones con padres/cuidadores y docentes, registrar consentimiento, tareas y hallazgos, y usar los resultados para priorizar ajustes.
 5. Ampliar las pruebas de lectura AR a otros dispositivos Android compatibles y registrar tiempos de detección y estabilidad del anclaje en las superficies evaluadas.
 6. Mantener un tablero/acta por sprint con objetivo, responsables, estimaciones, criterios de aceptación y evidencia de revisión para que futuras versiones puedan atribuir el trabajo sin reconstrucciones.
+7. Evaluar como mejora futura una notificación n8n de finalización dirigida al adulto que haya dado su consentimiento. Validar su utilidad y fiabilidad antes de implementarla, con control de duplicados, enlace protegido por sesión y registro de fallos.
 
 <a id="video-about-the-team"></a>
 

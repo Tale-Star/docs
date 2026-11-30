@@ -109,14 +109,7 @@ El proyecto Tale Star Demo en Supabase Free quedó activo en Oregon con PostgreS
 
 La integración se puede rastrear mediante los tres commits de 7.2.2.3 y las capturas registradas en este informe. El historial Git registra cambios por autor. La asignación formal de historias, las reuniones y el esfuerzo por integrante quedan pendientes de documentar con registros del equipo.
 
-<a id="75-propuesta-de-automatizacion-con-n8n"></a>
-## 7.5. Propuesta de automatización futura con n8n
-
-Con n8n, padres y cuidadores podrían continuar con otras tareas mientras se prepara un recurso y retomarlo cuando lo necesiten con el niño. Los docentes podrían recuperar el material antes de su clase. Cuando el Worker termine y guarde el resultado, Tale Star enviaría al [webhook autenticado de n8n](https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.webhook/) un evento con el identificador del trabajo y su estado. El flujo descartaría avisos duplicados y consultaría la preferencia del titular mediante una ruta interna. Enviaría un correo solo si el adulto activó las notificaciones. El enlace llevaría al resultado, protegido por el inicio de sesión de Tale Star. Un [flujo de errores](https://docs.n8n.io/build/flow-logic/handle-errors-gracefully.md) registraría fallos de entrega para revisión del equipo. El aviso incluiría únicamente el estado y el enlace. Esta propuesta amplía los recorridos de los dos [Lean UX Problem Statements](README.md#1221-lean-ux-problem-statements).
-
-<p align="center"><img src="imgs/diagrams/taleStarN8nProposal.png" alt="Figura 7.5.1. Propuesta de notificación autenticada al adulto al finalizar un trabajo en Tale Star" title="Figura 7.5.1 — Propuesta futura con n8n" width="100%" /></p>
-<p align="center"><em>Figura 7.5.1. Propuesta futura de aviso y recuperación de una creación.</em></p>
-
+La propuesta de tecnologías emergentes y el uso hipotético de n8n se documentan ahora en [4.1.1. Design Purpose del informe principal](README.md#411-design-purpose).
 
 <a id="anexo-c-desplegables"></a>
 ## Anexo C. Desplegables
