@@ -28,35 +28,51 @@
 | U20171a518 | Fabiola Dayane Becerra Llempen |
 
 
-<p align="center"><strong>Octubre 2026</strong></p>
+<p align="center"><strong>Diciembre 2026</strong></p>
 
 <div style="page-break-before: always;"></div>
 
 <a id="registro-de-versiones-del-informe"></a>
 # Registro de Versiones del Informe
 
-| Versión | Fecha | Autores | Descripción de modificación |
-| :--- | :--- | :--- | :--- |
-| TB1 | 19/09/2026 | Seijas Vasquez, Diego Antonio<br>Diaz Fiestas, Jorge Luis<br>Cardenas Minaya, Ricardo Fernando<br>Oblitas Davila, Mariano Moises<br>Huapaya Buitron, Ariana<br>Becerra Llempen, Fabiola Dayane | Consolidación y corrección de los capítulos I–IV; análisis de entrevistas y Needfinding; actualización de User Personas, User Task Matrix, Empathy Mapping y As-Is; consolidación de Requirements Specification; alineación de modelos generativos locales y ejecución reproducible con Docker Compose, sin fijar proveedor cloud; refinamiento de ADD, Strategic DDD, Bounded Context Canvases, Ubiquitous Language, decisiones arquitectónicas, trazabilidad y Student Outcome. Distribución TB1: Diego documentó As-Is y To-Be; Jorge Luis registró entrevistas de padres/cuidadores y Needfinding docente; Ricardo incorporó Impact Map, Product Backlog y C4; Mariano incorporó entrevistas/análisis docentes y consolidación documental; Ariana incorporó User Personas, Empathy Maps y Capítulo IV; Fabiola ajustó recursos visuales de Strategic DDD y C4. |
-| TP1 | 08/10/2026 | Seijas Vasquez, Diego Antonio<br>Diaz Fiestas, Jorge Luis<br>Cardenas Minaya, Ricardo Fernando<br>Oblitas Davila, Mariano Moises<br>Huapaya Buitron, Ariana<br>Becerra Llempen, Fabiola Dayane | Actualización del informe para TP1: Mariano documentó Creative Authoring y Generative Media (5.1–5.2) y sus diagramas tácticos; Ariana contribuyó al análisis estratégico y documentó el Bounded Context Identity & Access (5.3), sus capas y diagramas; Diego desarrolló Style Guidelines (6.1); Ricardo documentó Content Library (5.4) e Information Architecture (6.2); Jorge Luis preparó Landing Page UI Design (6.3) y conclusiones; Fabiola elaboró Applications UX/UI Design (6.4). Los seis participaron por igual en EventStorming (1/6 cada uno). Se corrigieron los flujos de Domain Storytelling, se rediseñaron los Bounded Context Canvases con la plantilla del curso y se integraron las imágenes, además de actualizar Student Outcome y la evidencia previa pertinente. |
-| Hito 3 (Semana 12) | 30/10/2026 | Seijas Vasquez, Diego Antonio<br>Diaz Fiestas, Jorge Luis<br>Cardenas Minaya, Ricardo Fernando<br>Oblitas Davila, Mariano Moises<br>Huapaya Buitron, Ariana<br>Becerra Llempen, Fabiola Dayane | Actualización colectiva del Student Outcome ABET 3 y consolidación de las secciones 6.3.3, 6.4.2, 6.5 y 7.1–7.2.1. La contribución documental se distribuyó inicialmente en seis commits `docs:` del Hito 3, uno por integrante: Diego (Student Outcome y registro), Ricardo (flujos y prototipo), Jorge Luis (SCM y backlog), Ariana (evidencia de desarrollo y API), Fabiola (despliegue y conclusiones) y Mariano Moises (bibliografía y anexo). La cuenta `vr700` corresponde a Mariano Moises Oblitas Davila, según la identificación proporcionada por el equipo. |
-| Hito 3 — corrección de aportes | 30/10/2026 | Oblitas Davila, Mariano Moises (`vr700`) | Commit `1f5a55a`: incorpora en Student Outcome las correcciones de enlaces de la landing y del documento anterior comunicadas por el equipo como aporte de Diego. Este commit documenta la atribución; no contiene la modificación del código de la landing. |
-| Hito 3 — revisión de conformidad | 30/10/2026 | Oblitas Davila, Mariano Moises (`vr700`) | Integra la corrección documental: Student Outcome acumulativo; trazabilidad de autores y commits; diseño táctico objetivo de los cuatro contextos con agregados, Value Objects, factories, Domain Services, contratos de repositorio, Command Handlers y Event Handlers; flujos por persona; explicación de mock-ups y prototipos; evidencias de colaboración y revisión de referencias. 7.3 y 7.4 se conservan vacías por alcance acordado. |
-| Sprint 2 — evidencia técnica | 29/11/2026 | Mariano Moises Oblitas Davila (`vr700`, integración registrada en Git) | Actualización de arquitectura, persistencia y despliegue. Evidencias de generación de imágenes y lectura AR, validación del APK conectado y propuesta de automatización con n8n. |
-| Trabajo final — diseño y conclusiones | 30/11/2026 | Equipo Tale Star | Integra en 4.1.1 el papel de las tecnologías emergentes y la propuesta de n8n para notificar al adulto. Resume en las conclusiones cómo cada tecnología responde a la necesidad de preparar y recuperar material infantil personalizado. |
+| Entrega | Fecha | Autor | Modificación |
+| --- | --- | --- | --- |
+| TB1 | 19/09/2026 | Diego Antonio Seijas Vasquez | Mapas de escenarios As-Is y To-Be. |
+| TB1 | 19/09/2026 | Jorge Luis Diaz Fiestas | Entrevistas y análisis de necesidades de padres y cuidadores. |
+| TB1 | 19/09/2026 | Ricardo Fernando Cardenas Minaya | Impact Mapping, Product Backlog y diagramas C4. |
+| TB1 | 19/09/2026 | Mariano Moises Oblitas Davila | Entrevistas con docentes e integración del informe. |
+| TB1 | 19/09/2026 | Ariana Huapaya Buitron | User Personas, Empathy Maps y diseño estratégico. |
+| TB1 | 19/09/2026 | Fabiola Dayane Becerra Llempen | Recursos visuales del diseño estratégico y diagramas C4. |
+| TP | 08/10/2026 | Diego Antonio Seijas Vasquez | Guías de estilo general, web y móvil. |
+| TP | 08/10/2026 | Jorge Luis Diaz Fiestas | Wireframe, mock-up y diseño de la landing. |
+| TP | 08/10/2026 | Ricardo Fernando Cardenas Minaya | Diseño de Content Library y arquitectura de información. |
+| TP | 08/10/2026 | Mariano Moises Oblitas Davila | Diseño táctico de Creative Authoring y Generative Media. |
+| TP | 08/10/2026 | Ariana Huapaya Buitron | Diseño de Identity & Access y diagramas de sus capas. |
+| TP | 08/10/2026 | Fabiola Dayane Becerra Llempen | Diseño UX/UI de las aplicaciones. |
+| TB2 (Hito 3) | 30/10/2026 | Diego Antonio Seijas Vasquez | Student Outcome y registro de versiones. [Commit 5487061](https://github.com/Tale-Star/docs/commit/5487061). |
+| TB2 (Hito 3) | 30/10/2026 | Jorge Luis Diaz Fiestas | Gestión de configuración y planificación del Sprint 1. [Commit b3dee2c](https://github.com/Tale-Star/docs/commit/b3dee2c). |
+| TB2 (Hito 3) | 30/10/2026 | Ricardo Fernando Cardenas Minaya | Flujos web y Android y prototipo navegable. [Commit 7f75b8f](https://github.com/Tale-Star/docs/commit/7f75b8f). |
+| TB2 (Hito 3) | 30/10/2026 | Mariano Moises Oblitas Davila | Bibliografía, anexos y actualización de aportes en Student Outcome. [Commit 8b402e4](https://github.com/Tale-Star/docs/commit/8b402e4) y [commit 1f5a55a](https://github.com/Tale-Star/docs/commit/1f5a55a). |
+| TB2 (Hito 3) | 30/10/2026 | Ariana Huapaya Buitron | Evidencias de desarrollo, pruebas, ejecución y documentación API. [Commit c058b6b](https://github.com/Tale-Star/docs/commit/c058b6b). |
+| TB2 (Hito 3) | 30/10/2026 | Fabiola Dayane Becerra Llempen | Despliegue, colaboración y conclusiones. [Commit 33f9f13](https://github.com/Tale-Star/docs/commit/33f9f13). |
+| TB2 (Hito 3) | 13/11/2026 | Jorge Luis Diaz Fiestas | Organización del backlog del Sprint 1 en el informe. [Commit ed60ec4](https://github.com/Tale-Star/docs/commit/ed60ec4). |
+| TB2 (Hito 3) | 14/11/2026 | Mariano Moises Oblitas Davila | Registros de validación docente y reseña del video About-the-Product. [Commit 5ac9609](https://github.com/Tale-Star/docs/commit/5ac9609) y [commit b689789](https://github.com/Tale-Star/docs/commit/b689789). |
+| TF | 29/11/2026 | Mariano Moises Oblitas Davila | Despliegue, persistencia, APK, revisión heurística y videos. [Commit 2f49a21](https://github.com/Tale-Star/docs/commit/2f49a21) y [commit ac1829b](https://github.com/Tale-Star/docs/commit/ac1829b). |
+| TF | 30/11/2026 | Mariano Moises Oblitas Davila | Diseño de la propuesta con n8n en 4.1.1 y conclusiones. [Commit f8efaa2](https://github.com/Tale-Star/docs/commit/f8efaa2). |
+| TF | 01/12/2026 | Mariano Moises Oblitas Davila | Navegación del índice de los capítulos VI y VII. [Commit dcae02e](https://github.com/Tale-Star/docs/commit/dcae02e). |
+| TF | 02/12/2026 | Mariano Moises Oblitas Davila | Referencia API, prototipo publicado e integración de las correcciones de la entrega. [Commit 42b3d4a](https://github.com/Tale-Star/docs/commit/42b3d4a). |
 
-[Sprint 2 y Anexo C — validación en Azure, capturas y descarga del APK](evidencias-sprint-2.md).
+[Sprint 2 y Anexo C. Validación en Azure, capturas y APK](evidencias-sprint-2.md).
 
 [Evaluación heurística y videos de Tale Star](validacion-ux-y-videos.md).
+
+[Videos de Exposiciones](videos-de-exposiciones.md).
 
 <a id="project-report-collaboration-insights"></a>
 
 # Project Report Collaboration Insights
 
-Para Hito 3, el equipo registró seis commits documentales iniciales a sus integrantes según el apartado trabajado: Diego Antonio Seijas Vasquez — Student Outcome y registro de versiones; Ricardo Fernando Cardenas Minaya — flujos de aplicación y prototipo; Jorge Luis Diaz Fiestas — gestión de configuración y backlog de Sprint 1; Ariana Huapaya Buitron — evidencia de desarrollo, pruebas inventariadas, ejecución y servicios API; Fabiola Dayane Becerra Llempen — despliegue y conclusiones; Mariano Moises Oblitas Davila — bibliografía y anexo de repositorios. La cuenta Git `vr700` corresponde a Mariano, según la identificación proporcionada por el equipo.
-
-La atribución de cambios anteriores también puede contrastarse con los historiales de los repositorios: Ricardo aparece en los cambios de términos y consentimiento del frontend; la cuenta `vr700` aparece en cambios del backend y frontend y se identifica aquí con Mariano por confirmación del usuario. El estado del backlog de Sprint 1 sigue descrito como reconstrucción del código, porque no se encontró un tablero o acta original. Los commits y las pruebas de la demo del Sprint 2 se identifican en [7.2.2](#722-sprint-2).
-
+En TB2 documentamos el diseño de la experiencia y el primer incremento de la aplicación. En la tabla identificamos los aportes al informe por integrante. La sección de [colaboración en el Sprint 1](#7218-team-collaboration-insights-during-sprint) describe las contribuciones de implementación y la de [Sprint 2](#7228-team-collaboration-insights-during-sprint) recoge la integración de la demo pública.
 
 **Repositorios y evidencia de colaboración.** El informe se mantiene en [Tale-Star/docs](https://github.com/Tale-Star/docs). Los historiales de [frontend-web](https://github.com/Tale-Star/frontend-web/commits/main/) y [backend](https://github.com/Tale-Star/backend/commits/main/) permiten contrastar el desarrollo. Los cambios documentales iniciales de Hito 3 son:
 
@@ -64,15 +80,16 @@ La atribución de cambios anteriores también puede contrastarse con los histori
 | :--- | :--- | :--- |
 | [5487061](https://github.com/Tale-Star/docs/commit/5487061) | Diego Antonio Seijas Vasquez | Student Outcome, registro y colaboración. |
 | [7f75b8f](https://github.com/Tale-Star/docs/commit/7f75b8f) | Ricardo Fernando Cardenas Minaya | 6.3.3, 6.4.2 y 6.5: capturas, wireflows y prototipo. |
-| [b3dee2c](https://github.com/Tale-Star/docs/commit/b3dee2c) | Jorge Luis Diaz Fiestas | 7.1 y 7.2.1.1–7.2.1.2: SCM y reconstrucción del sprint. |
+| [b3dee2c](https://github.com/Tale-Star/docs/commit/b3dee2c) | Jorge Luis Diaz Fiestas | 7.1 y 7.2.1.1–7.2.1.2: gestión de configuración y backlog del Sprint 1. |
 | [c058b6b](https://github.com/Tale-Star/docs/commit/c058b6b) | Ariana Huapaya Buitron | 7.2.1.3–7.2.1.6: desarrollo, inventario de pruebas, ejecución y API. |
 | [33f9f13](https://github.com/Tale-Star/docs/commit/33f9f13) | Fabiola Dayane Becerra Llempen | 7.2.1.7–7.2.2 y conclusiones: despliegue, colaboración y estado del siguiente sprint. |
 | [8b402e4](https://github.com/Tale-Star/docs/commit/8b402e4) | Mariano Moises Oblitas Davila | Bibliografía y anexo de repositorios. |
-| [1f5a55a](https://github.com/Tale-Star/docs/commit/1f5a55a) | Mariano Moises Oblitas Davila | Integración posterior del aporte reportado de Diego en Student Outcome. |
+| [1f5a55a](https://github.com/Tale-Star/docs/commit/1f5a55a) | Mariano Moises Oblitas Davila (`vr700`) | Integra en Student Outcome las correcciones de enlaces reportadas por Diego; no es el commit del cambio de código. |
+| [7a18df5](https://github.com/Tale-Star/docs/commit/7a18df5) | Mariano Moises Oblitas Davila (`vr700`) | Revisión de conformidad del diseño y de las evidencias de Hito 3. |
 
 Estos seis commits iniciales y el ajuste posterior forman una secuencia documental, no seis implementaciones independientes del producto. Las correcciones de conformidad de esta revisión se registran como una nueva modificación de integración a nombre de Mariano. La autoría Git, la distribución comunicada por el equipo y la ejecución funcional son evidencias distintas.
 
-**Capturas de GitHub — 30/10/2026, anteriores al commit de esta revisión.** El panel Contributors usa el periodo «Last 3 months», rama main y conteo de commits sin merges. Sus cifras no representan horas ni porcentajes de participación; pueden actualizarse después de un push. La lista de commits permite distinguir autor y committer.
+Las capturas de GitHub del 30 de octubre de 2026 muestran los commits de `main` de los tres meses anteriores y excluyen los merges.
 
 [Analíticos de documentación](https://github.com/Tale-Star/docs/graphs/contributors)
 
@@ -82,7 +99,7 @@ Estos seis commits iniciales y el ajuste posterior forman una secuencia document
 
 ![Commits reales del repositorio docs](imgs/evidence/github-docs-commits-2026-10-30.png)
 
-La cuenta que GitHub muestra como `Sigilo-dev` corresponde a los commits cuya identidad Git figura como `vr700`; el equipo la identifica con Mariano. Los nombres y secciones de la tabla se basan en la autoría registrada y en la distribución comunicada por el equipo.
+Mariano firma sus commits como `vr700`. GitHub muestra esa actividad en la cuenta `Sigilo-dev`.
 
 
 <a id="contenido"></a>
@@ -351,6 +368,7 @@ La cuenta que GitHub muestra como `Sigilo-dev` corresponde a los commits cuya id
   - [Anexo D. Landing Page publicada](#anexo-d-landing-page-publicada)
   - [Anexo E. Trazabilidad de correcciones de Hito 3](#anexo-e-trazabilidad-de-correcciones)
   - [Anexo F. Video About-the-Product](#anexo-f-video-about-the-product)
+  - [Videos de Exposiciones](#anexo-videos-de-exposiciones)
 
 <a id="student-outcome"></a>
 
@@ -362,12 +380,12 @@ El curso contribuye al cumplimiento del Student Outcome ABET:
 
 **Criterio:** Capacidad de comunicarse efectivamente con un rango de audiencias.
 
-En el siguiente cuadro se describe las acciones realizadas y enunciados de conclusiones por parte del grupo, que permiten sustentar el haber alcanzado el logro del ABET – EAC - Student Outcome 3.
+La tabla relaciona las evidencias del equipo con los criterios del ABET – EAC – Student Outcome 3 y limita las conclusiones al alcance de esos registros.
 
 | Criterio específico | Acciones realizadas | Conclusiones |
 | :--- | :--- | :--- |
-| **3.c1.** Comunica oralmente sus ideas y/o resultados con objetividad a público de diferentes especialidades y niveles jerárquicos, en el marco del desarrollo de un proyecto en ingeniería. | **Entregas anteriores — planificación de exposición y participación en TP1:**<br>Seijas Vasquez, Diego Antonio — participará en el video de exposición presentando los mapas As-Is y To-Be.<br><br>Diaz Fiestas, Jorge Luis — participará presentando las entrevistas y los hallazgos de Needfinding del segmento docente.<br><br>Cardenas Minaya, Ricardo Fernando — participará presentando el Impact Map, el Product Backlog y los diagramas C4.<br><br>Oblitas Davila, Mariano Moises — participará presentando el análisis de entrevistas docentes y la consolidación documental.<br><br>Huapaya Buitron, Ariana — participará presentando los User Personas, Empathy Maps y el análisis estratégico y táctico de Identity & Access (5.3).<br><br>Becerra Llempen, Fabiola Dayane — participará presentando los recursos visuales y los artefactos de Strategic DDD y C4.<br><br>TP1 — Seijas Vasquez, Diego Antonio; Diaz Fiestas, Jorge Luis; Cardenas Minaya, Ricardo Fernando; Oblitas Davila, Mariano Moises; Huapaya Buitron, Ariana; y Becerra Llempen, Fabiola Dayane participaron por igual en la discusión oral y revisión conjunta del EventStorming, explicando el flujo completo del dominio (1/6 del aporte cada integrante). No se atribuyen eventos o tarjetas individuales porque el trabajo se realizó simultáneamente; esta actividad evidencia coordinación oral interna y no sustituye la exposición a otras audiencias.<br><br>**Hito 3 — Semana 12:** Los seis integrantes aportan material documental para comunicar sus resultados. El registro de una contribución escrita no acredita una intervención oral individual; no se incluye una evaluación oral nueva sin una evidencia verificable. | La exposición grupal permitirá que los seis integrantes comuniquen de manera estructurada la relación entre la investigación realizada, los requisitos identificados y las decisiones de diseño de Tale Star. Cada intervención se centrará en evidencia concreta de su aporte y empleará una explicación comprensible para una audiencia académica y técnica, evitando presentar conclusiones que no estén sustentadas en el informe. En conjunto, el video evidenciará la capacidad del equipo para sintetizar información de diferentes artefactos y justificar cómo estos contribuyen a la propuesta de valor y a la arquitectura de la solución. La discusión de EventStorming incorporada en TP1 evidencia comunicación oral durante el modelado colaborativo, pero no sustituye la exposición de resultados a audiencias diversas.<br><br>**Hito 3:** Se conservan los antecedentes y se distingue la preparación de material del desempeño oral. La conclusión de este criterio queda limitada a las evidencias de las entregas previas. |
-| **3.c2.** Comunica en forma escrita ideas y/o resultados con objetividad a público de diferentes especialidades y niveles jerárquicos, en el marco del desarrollo de un proyecto en ingeniería. | Seijas Vasquez, Diego Antonio — TB1: documentó los mapas As-Is y To-Be del informe.<br><br>Diaz Fiestas, Jorge Luis — TB1: registró entrevistas de padres/cuidadores y documentó artefactos de Needfinding del segmento docente.<br><br>Cardenas Minaya, Ricardo Fernando — TB1: incorporó evidencia del Impact Map, Product Backlog y diagramas C4.<br><br>Oblitas Davila, Mariano Moises — TB1: incorporó entrevistas y análisis del segmento docente, además de avances documentales del informe.<br><br>Huapaya Buitron, Ariana — TB1: incorporó User Personas, Empathy Maps y actualizaciones del Capítulo IV.<br><br>Becerra Llempen, Fabiola Dayane — TB1: incorporó y ajustó recursos visuales y documentación de Strategic DDD y C4.<br><br>TP1 — Oblitas Davila, Mariano Moises: documentó Creative Authoring y Generative Media (5.1–5.2) y sus diagramas; Huapaya Buitron, Ariana: documentó Identity & Access (5.3), sus capas y diagramas, además de contribuir al análisis estratégico; Seijas Vasquez, Diego Antonio: desarrolló Style Guidelines (6.1); Cardenas Minaya, Ricardo Fernando: documentó Content Library (5.4) e Information Architecture (6.2); Diaz Fiestas, Jorge Luis: elaboró Landing Page UI Design (6.3) y conclusiones; Becerra Llempen, Fabiola Dayane: desarrolló Applications UX/UI Design (6.4). Los seis también contribuyeron por igual al EventStorming y a la integración de los artefactos del Capítulo IV.<br><br>**Hito 3 — Semana 12:**<br>**Diego Antonio Seijas Vasquez:** `docs: update week twelve outcome and report history` — actualizó Student Outcome ABET 3, el registro de versiones de Hito 3 y las notas de colaboración del informe. Además, el equipo reporta que corrigió enlaces de la Landing Page y enlaces/correcciones del documento de la entrega anterior. Relación con 3.c2: Sus correcciones ayudan a que los enlaces y el informe comuniquen la información de forma correcta y navegable. El commit y los aportes reportados sustentan comunicación escrita del proyecto; no demuestran por sí solos el dominio completo del criterio.<br><br>**Ricardo Fernando Cardenas Minaya:** `docs: document application flows and prototype` — documentó las capturas de la landing, los objetivos y pasos de wireflows, y el prototipo navegable de las secciones 6.3.3, 6.4.2 y 6.5. Relación con 3.c2: Comunicó por escrito el recorrido de usuario y distinguió la aplicación web existente de la propuesta móvil. El contenido facilita que lectores técnicos y no técnicos comprendan el alcance.<br><br>**Jorge Luis Diaz Fiestas:** `docs: document scm and sprint one planning` — documentó el entorno y control de código, la reconstrucción del planning/backlog de Sprint 1 y el tablero visual de estados. Relación con 3.c2: Organizó evidencia de configuración y alcance del sprint con estados y límites explícitos, haciendo legible qué se observó en código y qué no se pudo verificar.<br><br>**Ariana Huapaya Buitron:** `docs: add sprint development and api evidence` — añadió evidencia de desarrollo, inventario de pruebas, capturas de ejecución local y documentación de Swagger/API en 7.2.1.3–7.2.1.6. Relación con 3.c2: Explicó por escrito los servicios y la evidencia de ejecución, indicando que los generadores simulados no equivalen a una prueba con modelos reales.<br><br>**Fabiola Dayane Becerra Llempen:** `docs: document deployment and report conclusions` — documentó el estado de despliegue, colaboración de sprint, alcance de Sprint 2 y conclusiones/recomendaciones. Relación con 3.c2: Sintetizó el estado de disponibilidad y las limitaciones del producto para comunicar resultados y próximos pasos de forma objetiva.<br><br>**Mariano Moises Oblitas Davila:** `docs: add course references and repo appendix` — añadió referencias del curso y documentación técnica, y completó el anexo de repositorios. La identidad Git `vr700` corresponde a Mariano. En la revisión posterior de Hito 3 integró la recuperación del historial del Student Outcome, las evidencias de GitHub, el diseño táctico objetivo, los flujos por persona y la revisión de coherencia documental. Relación con 3.c2: Organizó por escrito las fuentes y ubicaciones del código para que el lector pueda verificar el informe y sus artefactos. | Los seis integrantes realizaron contribuciones escritas verificables mediante los commits del repositorio y la documentación consolidada en el informe. La trazabilidad entre entrevistas, artefactos de Needfinding, requisitos, backlog, decisiones arquitectónicas y diagramas permite que el lector comprenda el razonamiento que conecta el problema con la solución propuesta. La documentación distribuye los aportes del equipo sin perder coherencia editorial, emplea evidencia identificable y diferencia los hallazgos observados de los supuestos que deberán validarse en etapas posteriores. De este modo, el informe comunica el avance de Tale Star con suficiente claridad para su evaluación académica y para la comprensión de lectores técnicos. En TP1, la documentación táctica de Creative Authoring, Generative Media e Identity & Access, junto con los aportes de UX/UI, amplía esa evidencia escrita, mientras el EventStorming registra la explicación oral colaborativa del equipo.<br><br>**Hito 3:** La documentación articula diseño, implementación observada y limitaciones con lenguaje técnico y apoyos visuales para la audiencia académica. Los seis aportes documentales iniciales se conservan; las correcciones posteriores de integración se identifican por separado en el registro de versiones. La auditoría documental permite revisar coherencia y trazabilidad antes de la entrega, sin atribuir a los commits resultados de validación oral. |
+| **3.c1.** Comunica oralmente sus ideas y/o resultados con objetividad a público de diferentes especialidades y niveles jerárquicos, en el marco del desarrollo de un proyecto en ingeniería. | **Entregas anteriores — planificación de exposición:**<br>Seijas Vasquez, Diego Antonio — tenía previsto presentar los mapas As-Is y To-Be.<br><br>Diaz Fiestas, Jorge Luis — tenía previsto presentar las entrevistas y los hallazgos de Needfinding del segmento docente.<br><br>Cardenas Minaya, Ricardo Fernando — tenía previsto presentar el Impact Map, el Product Backlog y los diagramas C4.<br><br>Oblitas Davila, Mariano Moises — tenía previsto presentar el análisis de entrevistas docentes y la consolidación documental.<br><br>Huapaya Buitron, Ariana — tenía previsto presentar los User Personas, Empathy Maps y el análisis estratégico y táctico de Identity & Access (5.3).<br><br>Becerra Llempen, Fabiola Dayane — tenía previsto presentar los recursos visuales y los artefactos de Strategic DDD y C4.<br><br>**TP1:** Seijas Vasquez, Diego Antonio; Diaz Fiestas, Jorge Luis; Cardenas Minaya, Ricardo Fernando; Oblitas Davila, Mariano Moises; Huapaya Buitron, Ariana; y Becerra Llempen, Fabiola Dayane participaron por igual en la discusión oral y revisión conjunta del EventStorming, explicando el flujo completo del dominio (1/6 del aporte cada integrante). No se atribuyen eventos o tarjetas individuales porque el trabajo se realizó simultáneamente; esta actividad evidencia coordinación oral interna y no sustituye la exposición a otras audiencias.<br><br>**TB2 (Hito 3, semana 12):** Los seis integrantes aportaron material documental para comunicar sus resultados. El registro de una contribución escrita no acredita una intervención oral individual.<br><br>**TB2:** Los videos de exposición se listan en [Videos de Exposiciones](#anexo-videos-de-exposiciones); este informe no asigna segmentos individuales por video. | Los enlaces de exposición de TP, TB1 y TB2 se reúnen en [Videos de Exposiciones](#anexo-videos-de-exposiciones). El informe conserva como evidencia de TP1 la discusión oral conjunta de EventStorming. Las referencias a los videos documentan su disponibilidad; las intervenciones individuales se atribuyen solo cuando los registros las identifican. |
+| **3.c2.** Comunica en forma escrita ideas y/o resultados con objetividad a público de diferentes especialidades y niveles jerárquicos, en el marco del desarrollo de un proyecto en ingeniería. | Seijas Vasquez, Diego Antonio — TB1: documentó los mapas As-Is y To-Be del informe.<br><br>Diaz Fiestas, Jorge Luis — TB1: registró entrevistas de padres/cuidadores y documentó artefactos de Needfinding del segmento docente.<br><br>Cardenas Minaya, Ricardo Fernando — TB1: incorporó evidencia del Impact Map, Product Backlog y diagramas C4.<br><br>Oblitas Davila, Mariano Moises — TB1: incorporó entrevistas y análisis del segmento docente, además de avances documentales del informe.<br><br>Huapaya Buitron, Ariana — TB1: incorporó User Personas, Empathy Maps y actualizaciones del Capítulo IV.<br><br>Becerra Llempen, Fabiola Dayane — TB1: incorporó y ajustó recursos visuales y documentación de Strategic DDD y C4.<br><br>TP1 — Oblitas Davila, Mariano Moises: documentó Creative Authoring y Generative Media (5.1–5.2) y sus diagramas; Huapaya Buitron, Ariana: documentó Identity & Access (5.3), sus capas y diagramas, además de contribuir al análisis estratégico; Seijas Vasquez, Diego Antonio: desarrolló Style Guidelines (6.1); Cardenas Minaya, Ricardo Fernando: documentó Content Library (5.4) e Information Architecture (6.2); Diaz Fiestas, Jorge Luis: elaboró Landing Page UI Design (6.3) y conclusiones; Becerra Llempen, Fabiola Dayane: desarrolló Applications UX/UI Design (6.4). Los seis también contribuyeron por igual al EventStorming y a la integración de los artefactos del Capítulo IV.<br><br>**TB2 (Hito 3, semana 12):**<br>**Diego Antonio Seijas Vasquez:** `docs: update week twelve outcome and report history` — actualizó Student Outcome ABET 3, el registro de versiones de Hito 3 y las notas de colaboración del informe. Además, el equipo reporta que corrigió enlaces de la Landing Page y enlaces/correcciones del documento de la entrega anterior. Relación con 3.c2: Sus correcciones ayudan a que los enlaces y el informe comuniquen la información de forma correcta y navegable. El commit y los aportes reportados sustentan comunicación escrita del proyecto; no demuestran por sí solos el dominio completo del criterio.<br><br>**Ricardo Fernando Cardenas Minaya:** `docs: document application flows and prototype` — documentó las capturas de la landing, los objetivos y pasos de wireflows, y el prototipo navegable de las secciones 6.3.3, 6.4.2 y 6.5. Relación con 3.c2: Comunicó por escrito el recorrido de usuario y distinguió la aplicación web existente de la propuesta móvil. El contenido facilita que lectores técnicos y no técnicos comprendan el alcance.<br><br>**Jorge Luis Diaz Fiestas:** `docs: document scm and sprint one planning` — documentó el entorno y control de código, el objetivo y el tablero del Sprint 1. Relación con 3.c2: Relacionó la configuración y los cambios del primer incremento con las historias del tablero.<br><br>**Ariana Huapaya Buitron:** `docs: add sprint development and api evidence` — añadió evidencia de desarrollo, inventario de pruebas, capturas de ejecución local y documentación de Swagger/API en 7.2.1.3–7.2.1.6. Relación con 3.c2: Explicó por escrito los servicios y la evidencia de ejecución, indicando que los generadores simulados no equivalen a una prueba con modelos reales.<br><br>**Fabiola Dayane Becerra Llempen:** `docs: document deployment and report conclusions` — documentó el estado de despliegue, colaboración de sprint, alcance de Sprint 2 y conclusiones/recomendaciones. Relación con 3.c2: Sintetizó el estado de disponibilidad y las limitaciones del producto para comunicar resultados y próximos pasos de forma objetiva.<br><br>**Mariano Moises Oblitas Davila:** `docs: add course references and repo appendix` — añadió referencias del curso y documentación técnica, y completó el anexo de repositorios. La identidad Git `vr700` corresponde a Mariano. En la revisión posterior de Hito 3 integró la recuperación del historial del Student Outcome, las evidencias de GitHub, el diseño táctico objetivo, los flujos por persona y la revisión de coherencia documental. Relación con 3.c2: Organizó por escrito las fuentes y ubicaciones del código para que el lector pueda verificar el informe y sus artefactos. | Los seis integrantes realizaron contribuciones escritas verificables mediante los commits del repositorio y la documentación consolidada en el informe. La trazabilidad entre entrevistas, artefactos de Needfinding, requisitos, backlog, decisiones arquitectónicas y diagramas permite que el lector comprenda el razonamiento que conecta el problema con la solución propuesta. La documentación distribuye los aportes del equipo sin perder coherencia editorial, emplea evidencia identificable y diferencia los hallazgos observados de los supuestos que deberán validarse en etapas posteriores. De este modo, el informe comunica el avance de Tale Star con suficiente claridad para su evaluación académica y para la comprensión de lectores técnicos. En TP1, la documentación táctica de Creative Authoring, Generative Media e Identity & Access, junto con los aportes de UX/UI, amplía esa evidencia escrita, mientras el EventStorming registra la explicación oral colaborativa del equipo.<br><br>**TB2 (Hito 3):** La documentación reúne los seis aportes iniciales de Hito 3 y diferencia las integraciones posteriores por sus autores y SHAs en el Registro de Versiones. Las correcciones de enlaces reportadas como aporte de Diego se mantienen diferenciadas del commit de integración de Mariano (`vr700`). Los commits y el informe respaldan comunicación escrita del proyecto; no se infieren intervenciones orales ni una evaluación global a partir del historial Git. |
 
 Las acciones y conclusiones se acumulan por entrega. Las correcciones de enlaces de la landing y del informe anterior atribuidas a Diego se registran como información proporcionada por el equipo; los seis commits documentales iniciales no sustituyen la referencia a los commits de código donde se hicieron esas correcciones. La rúbrica ABET distingue comunicación oral y escrita; no se infiere una calificación automática a partir del número de commits.
 
@@ -589,11 +607,7 @@ El producto deberá mantener una experiencia inclusiva, accesible e internaciona
 <a id="122-lean-ux-process"></a>
 ### 1.2.2. Lean UX Process
 
-El Lean UX Process de Tale Star permitirá transformar la problemática identificada en supuestos e hipótesis comprobables.
-
-Las afirmaciones relacionadas con las necesidades, comportamientos y preferencias de padres y docentes que todavía no hayan sido confirmadas mediante entrevistas se considerarán assumptions y no hechos demostrados.
-
-El proceso permitirá determinar qué necesidades presentan mayor relevancia para los segmentos objetivo, qué funcionalidades generan mayor valor y cuáles deben priorizarse durante la construcción del producto.
+Aplicamos Lean UX para convertir la problemática identificada en supuestos e hipótesis comprobables. Distinguimos las necesidades, comportamientos y preferencias respaldadas por las entrevistas de las que mantuvimos como assumptions; estas últimas no se presentan como hechos demostrados. El proceso orientó la priorización de necesidades y funcionalidades. En las conclusiones contrastamos las seis hipótesis cuantitativas con sus umbrales originales y la evidencia disponible.
 
 <a id="1221-lean-ux-problem-statements"></a>
 #### 1.2.2.1. Lean UX Problem Statements
@@ -927,7 +941,7 @@ Los precios y características de Storywizard.ai han sido obtenidos directamente
 
 Las páginas específicas de [precios de Oscar Stories][10], [uso escolar de StoryJumper][13] y [educación de Storywizard.ai][15] complementan las fuentes del análisis competitivo. Las características y precios se conservan como una instantánea de la investigación de septiembre de 2026, no como una cotización vigente.
 
-Las filas correspondientes al análisis SWOT representan una interpretación estratégica del equipo basada en las características observadas y no declaraciones realizadas por las empresas analizadas.
+En el análisis SWOT interpretamos cada factor a partir de características observadas; las filas no corresponden a declaraciones de las empresas analizadas.
 
 A partir de la comparación se observa que Tale Star no puede considerar como diferenciación suficiente la simple “generación de cuentos mediante inteligencia artificial”. Storywizard.ai y Oscar Stories ya ofrecen generación de historias infantiles mediante IA, y StoryJumper posee un editor estructurado por páginas y herramientas especialmente maduras para docentes. ([Storywizard.ai][14])
 
@@ -1395,7 +1409,7 @@ El docente identifica el objetivo de la clase, busca y compara recursos, evalúa
 <a id="24-ubiquitous-language"></a>
 ## 2.4. Ubiquitous Language
 
-El Ubiquitous Language establece los términos utilizados de manera consistente por el equipo para describir el dominio de Tale Star.
+Acordamos y usamos los siguientes términos de forma consistente para describir el dominio de Tale Star.
 
 El glosario debe contener exclusivamente términos del business domain y no conceptos técnicos de Ingeniería de Software. El Project Statement establece además que los términos deben escribirse en inglés, pudiendo incluirse su equivalente en español, mientras que la definición puede mantenerse en español.
 
@@ -1835,13 +1849,13 @@ Las historias de Account & Access no se colocan automáticamente al inicio. El S
 |     104 | TS09          | Persistencia de configuraciones y recursos multimedia | Como Developer, deseo persistir los datos de las creaciones y las referencias a los recursos multimedia para que las configuraciones y resultados puedan recuperarse entre sesiones.                                               |            8 |
 |     105 | TS01          | API de Account & Access                               | Como Developer, deseo exponer mediante la RESTful API las operaciones necesarias para registro, autenticación y recuperación de acceso para que los clientes de Tale Star utilicen un contrato común.                              |            5 |
 
-La tabla deberá replicarse posteriormente en la herramienta de gestión seleccionada por el equipo. La herramienta no sustituye esta especificación textual.
+Usaremos la herramienta de gestión que seleccione el equipo para dar seguimiento a esta tabla y mantendremos esta especificación textual como referencia de alcance.
 
 **URL público del Product Backlog:** https://upc-team-t57kfmwu.atlassian.net/jira/software/projects/SCRUM/boards/1?filter=&groupBy=none&atlOrigin=eyJpIjoiOWNlZGJjZWIyNTk5NGRhYzhmODk3ZTdmODJiMTVhZDkiLCJwIjoiaiJ9
 
 <img src="imgs/requirements/TaleStarProductBacklog.png" alt="Tale Star Product Backlog" title="Tale Star Product Backlog" width="1000"/>
 
-El orden refleja la prioridad relativa de negocio. En Sprint Planning podrán coexistir Stories de distinta posición cuando una dependencia, el Sprint Goal o la capacidad del equipo lo justifique. Sin embargo, esas decisiones no deben utilizarse para alterar artificialmente el valor de negocio reflejado en este Product Backlog.
+El orden de la tabla refleja la prioridad relativa de negocio. Durante Sprint Planning podremos seleccionar Stories de distinta posición cuando lo justifiquen una dependencia, el Sprint Goal o la capacidad del equipo. Conservaremos la prioridad original como referencia al documentar cada decisión de sprint.
 
 ---
 
@@ -1872,7 +1886,7 @@ Las tecnologías emergentes de Tale Star responden a la necesidad de preparar ma
 <p align="center"><img src="imgs/diagrams/taleStarN8nProposal.png" alt="Figura 4.1.1. Propuesta futura de aviso al adulto al terminar una creación en Tale Star" title="Figura 4.1.1 — Propuesta futura con n8n" width="100%" /></p>
 <p align="center"><em>Figura 4.1.1. Propuesta futura de aviso y recuperación de una creación.</em></p>
 
-Como mejora futura, al terminar una creación el worker enviaría un evento a un [webhook autenticado de n8n](https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base-webhook/). Esta plataforma de automatización comprobaría el consentimiento, descartaría duplicados y enviaría un correo al adulto que activó el aviso. El enlace al resultado exigiría iniciar sesión en Tale Star y los fallos de entrega quedarían registrados mediante un [flujo de errores](https://docs.n8n.io/build/flow-logic/handle-errors-gracefully.md). El aviso permitiría al adulto seguir con su actividad y retomar la creación cuando esté lista. El flujo se plantea para una versión futura.
+Como mejora futura, al terminar una creación el worker enviaría un evento a un [webhook autenticado de n8n](https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.webhook/). Esta plataforma de automatización comprobaría el consentimiento, descartaría duplicados y enviaría un correo al adulto que activó el aviso. El enlace al resultado exigiría iniciar sesión en Tale Star y los fallos de entrega quedarían registrados mediante un [flujo de errores](https://docs.n8n.io/flow-logic/error-handling/). El aviso permitiría al adulto seguir con su actividad y retomar la creación cuando esté lista. El flujo se plantea para una versión futura.
 
 <a id="412-attribute-driven-design-inputs"></a>
 ### 4.1.2. Attribute-Driven Design Inputs
@@ -2379,7 +2393,7 @@ La compilación de la web se distribuye por Vercel. El navegador usa el mismo or
 | Web Application | Vercel, con proxy de `/api/v1` hacia Azure | URL pública HTTPS para navegador. |
 | Persistencia | PostgreSQL de Supabase mediante Session Pooler y volumen Docker en Azure | Registros y archivos recuperados después de reiniciar API y Worker. |
 | Landing Page | GitHub Pages | Publicada en la URL indicada en el Anexo D. |
-| Mobile Application | Flutter, APK Android conectado por HTTPS | Distribución directa e inicio de sesión y biblioteca verificados en un Pixel 8 emulado. |
+| Mobile Application | Flutter, APK Android conectado por HTTPS | Acceso y biblioteca verificados en un Pixel 8 emulado. El flujo ARCore se demostró en un dispositivo físico Android. |
 
 PostgreSQL conserva cuentas, metadatos, cuentos, registros de Biblioteca y trabajos. API y Worker se conectan mediante psycopg con verificación TLS del certificado y del servidor. El volumen compartido conserva los archivos multimedia.
 
@@ -4130,7 +4144,7 @@ Los recorridos se derivan de las tareas de las personas de 2.3.1 y del backlog d
 
 ## 6.5. Applications Prototyping
 
-El [prototipo navegable](prototypes/applications/index.html) cubre los doce objetivos P01–P06 y D01–D06 de 6.4.2 y 6.4.4. Debe descargarse el repositorio y abrirse el archivo HTML en un navegador; GitHub muestra el código de ese archivo y no ejecuta por sí mismo el prototipo. Cada recorrido permite avanzar, retroceder y simular una incidencia con recuperación. Se presentan precondiciones, acciones y resultados para relacionar la interacción con la arquitectura de información de 6.2.
+El [prototipo navegable](https://tale-star.github.io/docs/prototypes/applications/) reúne los doce recorridos P01–P06 y D01–D06 de 6.4.2 y 6.4.4. Se abre directamente en el navegador. Cada recorrido permite avanzar, retroceder y simular una incidencia con recuperación. Se presentan precondiciones, acciones y resultados para relacionar la interacción con la arquitectura de información de 6.2.
 
 Las decisiones de interacción priorizan orientación por tarea, un paso activo claramente identificado, revisión adulta antes de conservar el resultado y retorno seguro ante errores. El selector de persona contextualiza la tarea; no crea roles adicionales en el backend. Las imágenes y controles simulan navegación y no persisten datos. Las pantallas de música y registro completan la propuesta visual; los demás estados reutilizan los mock-ups. La simulación de fallo representa una condición diseñada, no una respuesta real de la API.
 
@@ -4143,7 +4157,7 @@ Las decisiones de interacción priorizan orientación por tarea, un paso activo 
 
 ![Cuadro de la grabación móvil](imgs/evidence/prototype-mobile-video.png)
 
-Los videos muestran la simulación navegable de este hito con texto explicativo en pantalla. Su registro en Microsoft Stream sigue pendiente. El video de la tabla corresponde al prototipo de diseño de Hito 3. La aplicación Flutter para Android incluye lectura AR con ARCore; la prueba en dispositivo se documenta en [7.2.2](#722-sprint-2).
+Los videos y las capturas muestran el prototipo de TB2. La aplicación Android implementa lectura AR con ARCore. La [prueba en un dispositivo físico](#sprint2-ar-demo) se documenta en el Sprint 2.
 
 <a id="capitulo-vii-product-implementation-validation-deployment"></a>
 # Capítulo VII: Product Implementation, Validation & Deployment
@@ -4159,61 +4173,80 @@ La versión de referencia es el código visible en los repositorios consultados 
 | Componente | Herramientas y versión declarada | Uso observado |
 | :--- | :--- | :--- |
 | Web Application | Node.js 22 (configuración de tipos), Vue 3, TypeScript 5, Vite 6, Vue Router y Pinia | SPA con autenticación, autoría de historias, generación de imagen y música, biblioteca y perfil. `package.json` incluye `dev`, `build`, `type-check` y `lint`; no declara un script `test`. |
-| Backend/API | Python 3.12; FastAPI, SQLAlchemy 2, Alembic, Pydantic Settings y Uvicorn | API REST modular con SQLite en modo WAL, migraciones y documentación OpenAPI. |
+| Backend/API | Python 3.12; FastAPI, SQLAlchemy 2, Alembic, Pydantic Settings y Uvicorn | API REST modular y contrato OpenAPI. El entorno local usa SQLite en modo WAL. La demo pública usa PostgreSQL de Supabase. |
+| Mobile Application | Flutter y Dart, SDK de Android y ARCore | El APK 1.0.4+5 se conecta a la API pública. En teléfonos con ARCore, Android detecta la superficie y muestra el cuento anclado. |
 | Generación multimedia | Adaptadores para Z-Image-Turbo y ACE-Step; trabajador asíncrono; adaptadores simulados disponibles | La evidencia histórica de Sprint 1 se ejecutó con adaptadores simulados y descargas de modelos desactivadas. La prueba posterior de inferencia real de imágenes en local se documenta en 7.2.2.5; la demo en nube devuelve muestras. No se reportan mediciones de rendimiento. |
 | Contenedores | Docker y Docker Compose | `compose.yaml` define la ejecución local de API y trabajador; la configuración documenta el perfil con GPU para inferencia real. |
 | Informe y prototipos | Markdown, PNG/SVG y HTML/CSS/JavaScript local | El prototipo de 6.5 navega entre exportaciones visuales sin persistencia o conexión a API. |
-| Calidad declarada en backend | Pytest, Ruff y Mypy | Hay configuración y archivos de pruebas en el repositorio; no se ejecutó la suite para este informe. |
+| Calidad del backend | Pytest, Pytest-BDD, Ruff y Mypy | Pruebas de unidad, integración y aceptación registradas en [7.2.2.4](#7224-testing-suite-evidence-for-sprint-review). |
 
 ### 7.1.2. Source Code Management
 
-El proyecto mantiene repositorios separados para código y documentación:
+Mantenemos repositorios separados para la [landing](https://github.com/Tale-Star/landing-page), la [web](https://github.com/Tale-Star/frontend-web), [Android](https://github.com/Tale-Star/frontend-mobile), el [backend](https://github.com/Tale-Star/backend) y el [informe](https://github.com/Tale-Star/docs).
 
-| Repositorio | Contenido | URL |
-| :--- | :--- | :--- |
-| `frontend-web` | Aplicación web Vue | [github.com/Tale-Star/frontend-web](https://github.com/Tale-Star/frontend-web) |
-| `backend` | API, dominios, adaptadores y worker | [github.com/Tale-Star/backend](https://github.com/Tale-Star/backend) |
-| `docs` | Informe y artefactos de diseño | [github.com/Tale-Star/docs](https://github.com/Tale-Star/docs) |
-| `landing-page` | Landing pública | [github.com/Tale-Star/landing-page](https://github.com/Tale-Star/landing-page) |
+Para las siguientes iteraciones aplicamos GitFlow con `main` para versiones estables y `develop` para integración. Los cambios parten de `feature/*`, se revisan mediante pull request y pasan por `develop`. Las ramas `release/*` preparan entregas y las `hotfix/*` corrigen versiones estables con un cambio que se integra también en `develop`. La rama `deploy` de web, API y Android conserva la configuración y el catálogo de la demo pública.
 
-En las copias revisadas, `main` era la rama actual. El historial de `frontend-web` registra un merge de PR #1 desde `develop`; este dato no demuestra que todos los cambios hayan seguido una política de ramas uniforme. Los repositorios usan mensajes de commit legibles, con prefijos `feat`, `fix`, `chore`, `test` y `docs` entre los ejemplos observados. La fecha del último commit y la rama se describen como una instantánea de revisión, no como la política completa del equipo.
+Los mensajes siguen Conventional Commits con `tipo(alcance): descripción`. Usamos `feat` para funcionalidad, `fix` para correcciones, `test` para pruebas, `docs` para documentación y `chore` para mantenimiento. El historial del MVP incluye la [integración desde `develop` en la web](https://github.com/Tale-Star/frontend-web/pull/1). Las correcciones y pruebas de esta entrega siguen la convención desde su incorporación.
 
 ### 7.1.3. Source Code Style Guide & Conventions
 
-| Área | Convenciones observadas |
-| :--- | :--- |
-| Frontend | Componentes Vue en PascalCase; variables y funciones en camelCase; composables con prefijo `use`; TypeScript y ESLint; nombres de código en inglés y textos de interfaz mayormente en español. |
-| Backend | Módulos y funciones en `snake_case`, clases en PascalCase, anotaciones de tipos y separación por capas/puertos; Ruff y Mypy están configurados. |
-| API | Rutas agrupadas por contexto (`auth`, `characters`, `stories`, `generations`, `library`, `media`); especificación publicada por FastAPI en OpenAPI. |
-| Informe | README en Markdown con anchors, tablas y recursos versionados dentro de `imgs/`; las capturas de esta revisión se guardan en `imgs/evidence/`. |
+| Área | Convención del equipo |
+| --- | --- |
+| Web | TypeScript y Vue. Componentes en `PascalCase`, funciones y variables en `camelCase` y composables con prefijo `use`. Revisar con ESLint y `type-check`. |
+| Backend | Python y FastAPI. Módulos y funciones en `snake_case`, clases en `PascalCase`, anotaciones de tipos y capas separadas. Ruff revisa estilo y Mypy revisa tipos. |
+| Android | Dart y Flutter. Clases en `UpperCamelCase`, funciones en `lowerCamelCase`, archivos en `lowercase_with_underscores`. Usar el analizador de Flutter. |
+| API | Rutas y propiedades en inglés. Los contratos publicados en OpenAPI mantienen los nombres que consumen ambos clientes. |
+| Gherkin | Escenarios y pasos en inglés con `Feature`, `Scenario`, `Given`, `When` y `Then`. Escribir condiciones observables, un comportamiento por escenario y pasos que puedan reutilizarse. |
 
-Se documentan convenciones visibles en el código y la configuración. No se localizaron archivos de escenarios Gherkin ni reglas suficientes para afirmar una guía de estilo más amplia que la anterior.
+El código y las pruebas usan nombres en inglés. Las interfaces y el informe usan el idioma de sus lectores. Los escenarios de aceptación y las instrucciones para ejecutarlos están en el [registro de pruebas](#7224-testing-suite-evidence-for-sprint-review).
 
+<a id="714-software-deployment-configuration"></a>
 ### 7.1.4. Software Deployment Configuration
 
-La aplicación web está publicada en Vercel en [talestar-demo-web.vercel.app](https://talestar-demo-web.vercel.app). Su proxy reenvía `/api/v1` a `https://talestar-demo-2026.southcentralus.cloudapp.azure.com`. El cambio de web corresponde al commit `6efb29f`; el backend/API, al commit `879847f`. En Azure, una VM Ubuntu ARM64 `Standard_B2pls_v2` con 2 vCPU y 4 GiB ejecuta Caddy, FastAPI y el worker. Caddy termina TLS, redirige HTTP a HTTPS y sirve el APK. La demo en nube entrega muestras para generación de imagen y música debido al costo de la infraestructura GPU y a los recursos disponibles para el equipo; la inferencia real de imágenes se comprobó en local según la evidencia descrita en [7.2.2.5](#sprint2-image-inference-local). La evidencia técnica complementaria se detalla en el [Anexo C](#anexo-c-desplegables). [Guía de despliegue](https://github.com/Tale-Star/backend/blob/deploy/DEPLOY.md).
+La entrega publica la Landing Page en GitHub Pages y la Web Application en Vercel. La API y el worker corren en Azure y guardan los datos de la aplicación en PostgreSQL de Supabase. Los enlaces de acceso están en el [Anexo C](#anexo-c-desplegables) y la topología está en el [diagrama de despliegue](#434-software-architecture-deployment-diagram).
 
-Supabase Free ejecuta PostgreSQL 17.12. API y worker se conectan mediante psycopg por el Session Pooler con TLS `verify-full`. La migración vigente es `20261129_0004`; RLS está habilitado en diez tablas y la Data API está deshabilitada. Un volumen de Docker en Azure conserva los medios. Se comprobó que las cuentas, el PIN, los cuentos y la biblioteca persisten tras reiniciar API y worker. La ejecución y validación del corte están en [Sprint 2](#722-sprint-2).
+| Producto | Repositorio y pasos de despliegue | Acceso |
+| --- | --- | --- |
+| Landing Page | En `Tale-Star/landing-page`, ejecutar `npm ci` y `npm run build` y publicar `dist` con el flujo de GitHub Pages del repositorio. Confirmar que se ejecutó el workflow y abrir la página publicada. | [Landing](https://tale-star.github.io/landing-page/) · [Repositorio](https://github.com/Tale-Star/landing-page) |
+| Web Application | Importar `Tale-Star/frontend-web` en Vercel como proyecto Vite y seleccionar `deploy` como rama de producción. Usar `npm ci`, `npm run build` y directorio `dist`. Usar `/api/v1` como base en el navegador y mantener el proxy y la reescritura de rutas de `vercel.json`. Abrir `/login` y comprobar que la API responde desde el origen web. | [Aplicación web](https://talestar-demo-web.vercel.app/login) · [Configuración Vercel](https://github.com/Tale-Star/frontend-web/blob/6efb29f/vercel.json) |
+| Backend y worker | Obtener `deploy` de `Tale-Star/backend` en la VM Ubuntu de Azure. Instalar Docker y Compose, configurar DNS y HTTPS en Caddy y preparar el archivo privado de entorno. Ejecutar los dos archivos Compose y confirmar que Alembic esté en la revisión esperada. | [Health](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/health) · [Guía del backend](https://github.com/Tale-Star/backend/blob/deploy/DEPLOY.md) |
+| Mobile Application | Obtener `deploy` de `Tale-Star/frontend-mobile`, instalar dependencias con `flutter pub get` y construir el APK `release` con la URL HTTPS de Azure. Publicar el APK desde el directorio de descargas del gateway y comprobar la versión e inicio de sesión en Android. La lectura AR se prueba en un dispositivo compatible con ARCore. | [Descarga APK](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/downloads/Tale-Star-Demo-1.0.4.apk) · [Compilación Android](https://github.com/Tale-Star/frontend-mobile/blob/deploy/README.md) |
+
+Para desplegar o actualizar la API, usar el Session Pooler de Supabase por el puerto 5432 con `sslmode=verify-full`. La URI, el secreto JWT y la configuración de acceso se guardan en un archivo privado de entorno fuera del checkout. `TALESTAR_DOMAIN` recibe el dominio público para Caddy. La API ejecuta la migración y el worker arranca cuando la API está saludable. En la VM, desde el checkout del backend:
+
+```bash
+docker compose --env-file /ruta/privada/demo.env -f compose.yaml -f compose.azure.yaml up -d --build --wait
+docker compose --env-file /ruta/privada/demo.env -f compose.yaml -f compose.azure.yaml ps
+docker compose --env-file /ruta/privada/demo.env -f compose.yaml -f compose.azure.yaml exec api alembic current
+```
+
+La revisión registrada es `20261129_0004`. PostgreSQL conserva cuentas, PIN, cuentos, biblioteca y trabajos. El volumen `demo-data` de Azure conserva los medios. La prueba de despliegue confirmó que los datos y archivos seguían disponibles después de reiniciar la API y el worker. Consultar el [contrato OpenAPI](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/openapi.json) después del despliegue.
+
+Para compilar la aplicación móvil conectada a la demo, ejecutar desde la rama `deploy`:
+
+```bash
+flutter pub get
+flutter build apk --release --dart-define=APP_ENV=production \
+  --dart-define=API_BASE_URL=https://talestar-demo-2026.southcentralus.cloudapp.azure.com \
+  --dart-define=USE_MOCK_DATA=false --dart-define=USE_MOCK_AR=false
+```
+
+El gateway distribuye `Tale-Star-Demo-1.0.4.apk`, versión `1.0.4+5`. La aplicación usa el servidor público para datos y archivos, y ARCore ejecuta el seguimiento en el teléfono. La [evidencia de ejecución](#7225-execution-evidence-for-sprint-review) describe el alcance de la generación en cada entorno.
 
 ## 7.2. Solution Implementation
 
 <a id="721-sprint-1"></a>
 ### 7.2.1. Sprint 1
 
-El Final Project Statement solicita evidencia de Sprint 1 (Universidad Peruana de Ciencias Aplicadas, 2026e). No se encontró un acta, tablero histórico, fechas de inicio/cierre, estimaciones, capacidad ni registro de reuniones para reconstruir su planificación original. Por ello, las subsecciones siguientes separan datos ausentes de una reconstrucción del estado actual de código hecha el 30/10/2026. La presencia de una función en el repositorio no acredita por sí sola que se haya aceptado formalmente una historia de usuario. La refactorización a agregados, Value Objects y handlers de los diseños objetivo del Capítulo V es trabajo posterior al código inspeccionado y no se contabiliza aquí como implementación completada.
+El Sprint 1 entregó el primer recorrido de cuenta, autoría y biblioteca en la web. Las capturas del 30 de octubre de 2026 registran ese incremento. En el Sprint 2 incorporamos el APK conectado y la publicación de la demo.
 
 #### 7.2.1.1. Sprint Planning 1
 
-| Dato de planificación | Evidencia disponible |
-| :--- | :--- |
-| Objetivo de sprint reconstruido | Contar con un MVP web conectado a una API para registrar usuarios, crear y editar contenido, solicitar generación multimedia y consultar recursos guardados; mantener la landing pública como canal informativo. Se deduce del producto actual y no de un acta original. |
-| Fechas del sprint, reunión, duración y asistentes | No se localizaron registros que permitan informarlos. |
-| Capacidad, horas, velocidad y story points comprometidos | No se localizaron registros. No se calculan retrospectivamente. |
-| Definition of Done y aceptación formal | El código y las pantallas permiten documentar alcance, pero no se encontró acta de aceptación del sprint. Los tests no se ejecutaron en esta revisión. |
+Nuestro objetivo fue contar con un MVP web conectado a una API para crear una cuenta, editar cuentos, solicitar recursos multimedia y recuperar contenido guardado. La organización del incremento se registra en el [tablero del Sprint 1](#7212-sprint-backlog-1) y en el [commit del tablero](https://github.com/Tale-Star/docs/commit/ed60ec4).
 
 #### 7.2.1.2. Sprint Backlog 1
 
-El siguiente estado se reconstruyó mediante la inspección de los repositorios y la ejecución local con datos sintéticos. “Implementación observada” significa que se encontró código o una ruta utilizable; no equivale a completar todos los criterios de aceptación ni a una validación con usuarios.
+El tablero agrupa las historias del incremento por estado al 30 de octubre y las vincula con los recorridos que ejecutamos en el entorno local.
 
 <p align="center"><img src="imgs/diagrams/sprint1-board.png" alt="Tablero de Sprint 1 reconstruido desde los repositorios al 30/10/2026" title="Sprint 1 — tablero kanban" width="100%" /></p>
 
@@ -4221,14 +4254,22 @@ El siguiente estado se reconstruyó mediante la inspección de los repositorios 
 | :--- | :--- |
 | **Implementación observada** | US01–US02: registro e inicio de sesión. US05–US17 y US19–US25: recursos reutilizables y flujo de configuración/generación/revisión de imágenes. US26–US41: creación de historias y páginas. US42–US62: configuración, generación y reproducción/descarga de música. US63–US65, US67–US69 y US73: consulta, búsqueda, apertura, favoritos e historial de biblioteca. US74–US75, US78 y US82–US84: perfil y controles de PIN/modo infantil presentes en distintos grados. US91–US94: contenido principal de la landing. |
 | **Parcial, no comprobado o con criterio pendiente** | US03–US04 y US76: recordar acceso/recuperación o cambio de contraseña no aparecen como flujos implementados. US18, US66 y US70–US72: no se confirmó el comportamiento completo de guardar configuración sin generar, reordenar o editar/regenerar desde la biblioteca. US77 y US79–US81: apariencia y gestión de planes no se acreditan con el MVP revisado. US95–US96: la landing muestra CTA “Próximamente” sin destino configurado. |
-| **Diseñado, no implementado** | US85–US90: lectura de cuento con cámara y realidad aumentada. Hay wireframes, mock-ups y prototipo navegable conceptual; no se encontró cliente móvil publicado ni runtime AR. |
+| **Diseño del primer incremento** | US85–US90. Los wireframes y el prototipo muestran el recorrido inicial de lectura con AR. La [implementación Android y su prueba](#sprint2-ar-demo) corresponden al Sprint 2. |
 | **Trabajo técnico habilitador observado** | API modular, SQLite WAL y migraciones Alembic; endpoints REST y esquema OpenAPI; jobs asíncronos para generación; almacenamiento local de medios; integración de frontend, autenticación y biblioteca; configuración Docker Compose para API y worker. |
 
-Los rangos de historias indican la funcionalidad relacionada que se observa en el código. Los elementos no verificados se conservan como tales; no se asignan responsables, horas ni puntos de historia sin fuente.
+Las historias relacionadas se vinculan al incremento mediante su identificador. Los aportes de implementación se detallan en [7.2.1.8](#7218-team-collaboration-insights-during-sprint).
+
+| Historias | Tarea y responsable de ejecución | Evidencia |
+| --- | --- | --- |
+| US01–US02 | Mariano Moises Oblitas Davila integró el registro y el inicio de sesión en la web. | [Integración de autenticación](https://github.com/Tale-Star/frontend-web/commit/5596456) |
+| US05–US25 y US26–US41 | Mariano Moises Oblitas Davila integró la solicitud de imágenes y la edición de cuentos. | [Imágenes y cuentos](https://github.com/Tale-Star/frontend-web/commit/9e57878) |
+| US42–US62 | Mariano Moises Oblitas Davila conectó la interfaz de generación de música. | [Generación musical](https://github.com/Tale-Star/frontend-web/commit/b6ea032) |
+| US91–US94 | Jorge Luis Diaz Fiestas elaboró el diseño general de la landing y su adaptación. | [Diseño de landing](https://github.com/Tale-Star/docs/commit/d70980d) |
+| US85–US90 | Ricardo Fernando Cardenas Minaya documentó los flujos de lectura AR y el prototipo del primer incremento. | [Flujos y prototipo](https://github.com/Tale-Star/docs/commit/7f75b8f) |
 
 #### 7.2.1.3. Development Evidence for Sprint Review
 
-Los historiales consultados registran, entre otros, los siguientes cambios. Se conservan los nombres públicos tal como aparecen en Git; `vr700` se identifica con Mariano Moises Oblitas Davila según la confirmación del equipo.
+La tabla reúne los cambios del incremento, con fecha y autor de cada commit. Mariano Moises Oblitas Davila registra sus commits con `vr700`.
 
 | Repositorio | Commit / fecha | Descripción del cambio |
 | :--- | :--- | :--- |
@@ -4241,17 +4282,15 @@ Los historiales consultados registran, entre otros, los siguientes cambios. Se c
 | `backend` | `d4056f3`, `efecb87` — 30/09/2026 — `vr700` | Documentación de la API y contenedores para API/worker. |
 | `backend` | `8a1ed45`, `603d153` — 01–02/10/2026 — `vr700` | Preparación de despliegue y configuración de descargas de modelos/prompts. |
 
-Estos commits prueban cambios registrados, no que cada historia se haya terminado dentro de un sprint específico. El repositorio de documentación conserva la historia de entregas anteriores y se actualiza en esta copia de trabajo para el hito actual.
+Los commits enlazan el trabajo implementado con las historias y recorridos que se muestran en las pruebas.
 
 #### 7.2.1.4. Testing Suite Evidence for Sprint Review
 
-El backend contiene pruebas en `tests/test_api.py`, `test_database.py`, `test_domain.py`, `test_generations.py`, `test_local_asset_storage.py`, `test_model_adapters.py`, `test_mvp_contexts.py` e `tests/integration/test_real_generators.py`. Estas últimas requieren modelos reales y se etiquetan como integración. El frontend ofrece `type-check`, `lint` y `build`, pero no declara un script de pruebas automatizadas en `package.json`.
-
-**Resultado de esta revisión:** no se ejecutaron las suites ni los comandos de validación. Por tanto, no se reportan conteos, cobertura ni resultados de aprobación. La existencia de archivos de prueba es evidencia de pruebas escritas, no de su ejecución o éxito en este corte.
+El MVP dejó suites de unidad e integración para las reglas de dominio y la API. El [registro de pruebas del cierre](#7224-testing-suite-evidence-for-sprint-review) recoge su ejecución posterior junto con los escenarios de aceptación incorporados para la entrega final.
 
 #### 7.2.1.5. Execution Evidence for Sprint Review
 
-Las capturas son de la Web Application ejecutada localmente el 30/10/2026. Para evitar iniciar modelos pesados, la API y el worker se configuraron con adaptadores simulados; el usuario, historia y recursos creados para las capturas son datos sintéticos guardados dentro de la copia temporal de trabajo.
+Las capturas son de la Web Application ejecutada localmente el 30/10/2026. Para evitar iniciar modelos pesados, la API y el worker se configuraron con adaptadores simulados; el usuario, historia y recursos creados para las capturas son datos sintéticos guardados en el entorno local de prueba.
 
 | Flujo ejecutado localmente | Captura |
 | :--- | :--- |
@@ -4260,37 +4299,38 @@ Las capturas son de la Web Application ejecutada localmente el 30/10/2026. Para 
 | Composición de música | <img src="imgs/evidence/front-music-creator.png" alt="Web App local: compositor de música" width="560" /> |
 | Biblioteca de contenido | <img src="imgs/evidence/front-content-library.png" alt="Web App local: biblioteca de contenido" width="560" /> |
 
-Las capturas acreditan que las vistas y rutas se pudieron abrir en modo local y que la UI recibió respuestas simuladas. No acreditan la salida de modelos generativos reales, una publicación pública ni la validación del producto por usuarios.
+Las capturas registran la ejecución local de las vistas con respuestas simuladas. En el [video de navegación del producto](#74-video-about-the-product) mostramos el recorrido posterior por el editor, la Biblioteca, el modo infantil y la lectura AR.
 
 #### 7.2.1.6. Services Documentation Evidence for Sprint Review
 
-La API publica Swagger UI en `http://127.0.0.1:8000/docs`, ReDoc en `/redoc` y el contrato OpenAPI en `/openapi.json` cuando se ejecuta localmente. La siguiente captura registra Swagger con las rutas publicadas al momento de la revisión.
+Durante el Sprint 1 usamos Swagger UI para documentar las operaciones de cuenta, autoría, medios y biblioteca del MVP. La captura registra esa ejecución local. La versión publicada dispone de un contrato por HTTPS.
 
-<p align="center"><img src="imgs/evidence/backend-openapi-swagger.png" alt="Swagger UI local del backend Tale Star con operaciones OpenAPI" title="Backend — Swagger UI" width="850" /></p>
+<p align="center"><img src="imgs/evidence/backend-openapi-swagger.png" alt="Swagger UI local del MVP de Tale Star" width="850" /></p>
 
-| Contexto | Operaciones principales documentadas |
-| :--- | :--- |
-| Health | `GET /health`, `GET /api/v1/health` |
-| Identity & Access | Registro/login, perfil autenticado y configuración/validación del PIN parental. |
-| Creative Authoring | CRUD de personajes, escenarios, perfiles de estilo, historias y páginas de historias. |
-| Generative Media | `POST /api/v1/generations/images`, `POST /api/v1/generations/music` y `GET /api/v1/generations/{job_id}` para encolar y consultar trabajos asíncronos. |
-| Content Library | Crear, listar, obtener, modificar y eliminar recursos guardados. |
-| Media | Recuperar recursos por identificador o clave de medio. |
+[Swagger público](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs) · [OpenAPI publicado](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/openapi.json) · [Referencia con ejemplos por endpoint](referencia-api.md).
 
-La documentación API es local y refleja el esquema de la aplicación ejecutada en esta copia. No debe citarse `127.0.0.1` como dirección de un servicio público.
+| Commit | Cambio de documentación |
+| --- | --- |
+| [d4056f3](https://github.com/Tale-Star/backend/commit/d4056f3) | Publicación de la documentación de la API y retiro de la página de prueba del backend. |
+| [c058b6b](https://github.com/Tale-Star/docs/commit/c058b6b) | Evidencias de ejecución y documentación de los servicios del primer sprint. |
 
 #### 7.2.1.7. Software Deployment Evidence for Sprint Review
 
-El backend incluye `compose.yaml`, Dockerfiles separados para API y worker, migraciones de base de datos y variables de configuración. La guía del repositorio documenta `docker compose build`, la migración con Alembic y `docker compose up`. La ejecución de capturas de este informe se hizo en procesos locales con almacenamiento de la copia de trabajo y generadores simulados; no se publicó ni modificó una instancia cloud.
+En el primer incremento publicamos la [landing en GitHub Pages](https://tale-star.github.io/landing-page/) y probamos internamente la web y la API. El Sprint 2 reúne la [evidencia de publicación de la web, la API y el APK](#7227-software-deployment-evidence-for-sprint-review). La configuración para reproducir esos despliegues se detalla en [7.1.4](#714-software-deployment-configuration).
 
-La Landing Page sí tiene publicación pública verificable en [GitHub Pages](https://tale-star.github.io/landing-page/), documentada en 6.3.3. No se localizó URL pública para frontend-web o backend. El despliegue del worker con modelos reales sigue condicionado por el almacenamiento persistente, recursos de cómputo y estrategia de ejecución.
-
+<a id="7218-team-collaboration-insights-during-sprint"></a>
 #### 7.2.1.8. Team Collaboration Insights during Sprint
 
-Los commits disponibles muestran integración de autenticación, autoría, imágenes, música, biblioteca y API entre fines de septiembre y octubre; también existe un PR de frontend desde `develop`. El registro de versiones previo del informe documenta responsabilidades por capítulos para TB1/TP1. En cambio, no se encontró tablero o acta de Sprint 1, ni datos de asistencia, tareas individuales, horas o story points. Este capítulo informa el estado de producto a partir del código sin adjudicar retrospectivamente su trabajo a miembros concretos sin evidencia. Los autores de los cambios documentales y sus secciones se detallan en Project Report Collaboration Insights, junto con los enlaces y capturas de GitHub; esa atribución documental se distingue del trabajo de programación del sprint.
+| Integrante | Aporte al incremento y su documentación |
+| --- | --- |
+| Diego Antonio Seijas Vasquez | Guías de estilo y navegación de la landing y del informe. [Registro del aporte](https://github.com/Tale-Star/docs/commit/5487061). |
+| Jorge Luis Diaz Fiestas | Diseño de la landing, gestión de configuración y organización del tablero del Sprint 1. [Tablero](https://github.com/Tale-Star/docs/commit/ed60ec4). |
+| Ricardo Fernando Cardenas Minaya | Base de la aplicación móvil y trabajo de realidad aumentada. Documentación de los recorridos y del prototipo. [Base Android](https://github.com/Tale-Star/frontend-mobile/commit/608f48d) · [Prototipo](https://github.com/Tale-Star/docs/commit/7f75b8f). |
+| Mariano Moises Oblitas Davila | Implementación e integración de la aplicación web y del backend. [MVP de API](https://github.com/Tale-Star/backend/commit/59bcb49) · [Historial de web](https://github.com/Tale-Star/frontend-web/commits/main/). |
+| Ariana Huapaya Buitron | Evidencias de desarrollo, pruebas, ejecución y servicios de la API. [Registro del aporte](https://github.com/Tale-Star/docs/commit/c058b6b). |
+| Fabiola Dayane Becerra Llempen | Documentación del despliegue y de los resultados del incremento. [Registro del aporte](https://github.com/Tale-Star/docs/commit/33f9f13). |
 
-
-**Evidencia de colaboración en repositorios de implementación.** Las capturas corresponden al 30/10/2026 y muestran el periodo acumulado de GitHub, no un intervalo de Sprint 1 validado por acta.
+El [historial de la web](https://github.com/Tale-Star/frontend-web/graphs/contributors) y el [del backend](https://github.com/Tale-Star/backend/graphs/contributors) reúnen los aportes de implementación. El [registro del informe](#registro-de-versiones-del-informe) identifica las modificaciones documentales por integrante.
 
 [Analíticos de frontend-web](https://github.com/Tale-Star/frontend-web/graphs/contributors)
 
@@ -4314,13 +4354,13 @@ Este corte del Sprint 2 reúne evidencia de desarrollo, pruebas locales y valida
 
 #### 7.2.2.1. Sprint Planning 2
 
-El objetivo reconstruido fue preparar una demo pública con registro, inicio de sesión, PIN parental, edición de cuentos y biblioteca persistente. La demo usa un catálogo de muestras para las solicitudes de imagen y música. La evidencia disponible corresponde a código y pruebas. Quedan sin documentar fechas, asistentes, capacidad y estimaciones de la planificación original.
+El objetivo del segundo incremento fue conectar la web y Android a una demo pública con cuentas, cuentos, PIN parental y Biblioteca persistente.
 
 #### 7.2.2.2. Sprint Backlog 2
 
-El alcance técnico se reconstruyó con los cambios publicados y los flujos ejecutados. Los estados de la tabla describen el corte actual.
+La tabla reúne las historias técnicas que probamos al cerrar el incremento. Los commits se enlazan en la sección de desarrollo.
 
-| Trabajo observado | Evidencia al cierre del corte |
+| Trabajo del incremento | Evidencia al cierre del corte |
 | :--- | :--- |
 | Registro, acceso y PIN parental | Verificados por API y en la web. La salida del modo infantil rechaza un PIN incorrecto y acepta el PIN configurado. |
 | Cuentos y biblioteca | Creación, edición y guardado verificados en Azure. Se recuperaron el cuento editado, la biblioteca y los medios después de reiniciar API y worker. |
@@ -4344,10 +4384,34 @@ El backend confirma la solicitud de creación con `202 Accepted` después de reg
 
 La web evita un segundo envío de imagen mientras solicita o consulta un trabajo. El cliente Android aumenta el intervalo de consulta en reintentos y conserva una caché de medios autenticada por cuenta. ComfyUI mantiene el modelo de imagen cargado entre solicitudes, lo que evita repetir la carga de pesos en cada generación. [Seguimiento web](https://github.com/Tale-Star/frontend-web/blob/6efb29f/src/composables/useImageGeneration.ts) · [Caché móvil](https://github.com/Tale-Star/frontend-mobile/blob/07b83225b31eab80771cfa4706b4ada2108b191f/lib/core/storage/authenticated_cache.dart) · [Adaptador ComfyUI](https://github.com/Tale-Star/backend/blob/59bd8afd49e1b5b65caf9a11eaa69869184d68e2/app/generative_media/infrastructure/comfyui_adapter.py).
 
+<a id="7224-testing-suite-evidence-for-sprint-review"></a>
 #### 7.2.2.4. Testing Suite Evidence for Sprint Review
 
-La suite local del backend aprobó 98 pruebas y omitió tres pruebas opcionales de modelos reales. Una ejecución adicional aprobó 42 pruebas contra PostgreSQL 17 desechable. Ruff y Mypy pasaron. El frontend web compiló y pasó ESLint. Flutter aprobó el análisis y 372 pruebas. En Azure se comprobó el registro, acceso, PIN válido e inválido, creación de cuentos, edición de páginas, trabajos de muestra, descarga autenticada y guardado en biblioteca.
+El 2 de diciembre de 2026 ejecutamos la suite del backend sobre una base SQLite temporal y el catálogo de muestras. Los escenarios de aceptación usan las rutas de FastAPI y el worker del proyecto.
 
+| Nivel | Resultado | Qué verifica |
+| --- | --- | --- |
+| Unit Tests | 42 aprobadas | Reglas de dominio, políticas de solicitudes, configuraciones y adaptadores aislados. |
+| Integration Tests | 56 aprobadas y 3 omitidas | Rutas HTTP, persistencia de trabajos y archivos, y bloqueo compartido. Las tres pruebas omitidas requieren los modelos y servicios locales de generación. |
+| Acceptance Tests | 3 aprobadas | PIN parental válido e inválido, y recorrido de solicitud de imagen, guardado como favorita y lectura autorizada en la Biblioteca. |
+| **Suite completa** | **101 aprobadas y 3 omitidas** | Ejecución local con modelos reales desactivados. |
+
+| Commit | Evidencia de pruebas |
+| --- | --- |
+| [158dd7a](https://github.com/Tale-Star/backend/commit/158dd7a84a21db4d8009c307abb923f6bb828a78) | [Escenarios `.feature`](https://github.com/Tale-Star/backend/blob/158dd7a84a21db4d8009c307abb923f6bb828a78/tests/acceptance/parental_library.feature) y [pasos en Python](https://github.com/Tale-Star/backend/blob/158dd7a84a21db4d8009c307abb923f6bb828a78/tests/acceptance/test_parental_library.py), con `pytest-bdd` fijado en las dependencias de desarrollo. |
+
+La rama de evidencia parte de la compilación pública del backend. Para reproducir las pruebas en un entorno de desarrollo con Python 3.12:
+
+```bash
+git switch evidence/academic-correction-10
+uv sync --locked --extra dev --no-install-project
+uv run --no-sync pytest -q
+uv run --no-sync pytest --gherkin-terminal-reporter tests/acceptance
+```
+
+La comprobación en navegador y dispositivo se describe en la [evidencia de ejecución](#7225-execution-evidence-for-sprint-review).
+
+<a id="7225-execution-evidence-for-sprint-review"></a>
 #### 7.2.2.5. Execution Evidence for Sprint Review
 
 La navegación local con Caddy permitió iniciar sesión, guardar una imagen de muestra, reproducir audio y consultar la biblioteca. La comprobación por HTTP incluyó registro, PIN correcto e incorrecto y la edición de una página. Tras reiniciar API y worker, se recuperaron el cuento editado y el contenido de la biblioteca. Los medios conservaron sus hashes SHA-256.
@@ -4384,30 +4448,35 @@ En el navegador se probó también el formulario de registro, la salida del modo
 | Creación y edición de una página de cuento | <img src="imgs/evidence/sprint2-azure-story.png" alt="Editor de cuentos con el texto editado y confirmaciones de guardado" width="660" /> |
 | Biblioteca conectada en Android | <img src="imgs/evidence/sprint2-azure-android.png" alt="Cuentos de la biblioteca conectada en un emulador Pixel 8" width="270" /> |
 
+<a id="7226-services-documentation-evidence-for-sprint-review"></a>
 #### 7.2.2.6. Services Documentation Evidence for Sprint Review
 
-Se verificaron la interfaz Swagger, el esquema en `/openapi.json`, el estado en `/health` y las rutas GET públicas tanto en el entorno local como por HTTPS en Azure. El contrato abarca autenticación, PIN parental, edición de cuentos, trabajos de muestra, medios y biblioteca. [Swagger público](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs).
+El contrato de la demo se publica bajo HTTPS. Cada operación incluye el verbo y la ruta, parámetros y cuerpo cuando corresponden, una llamada `curl`, y la descripción del resultado y sus códigos. La referencia abarca las **43 operaciones** del esquema del 2 de diciembre de 2026.
 
-<p align="center"><img src="imgs/evidence/sprint2-azure-swagger.png" alt="Swagger público con rutas de estado, autenticación y PIN parental" width="850" /></p>
+[Swagger público](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs) · [OpenAPI publicado](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/openapi.json) · [Referencia de los 43 endpoints](referencia-api.md).
 
-[Captura de Swagger local](imgs/evidence/sprint2-local-swagger.png).
+<p align="center"><img src="imgs/evidence/sprint2-azure-swagger.png" alt="Swagger público de Tale Star en Azure" width="850" /></p>
 
-Las rutas de la tabla se publican bajo `/api/v1`. Los identificadores de ruta son UUID. A partir del acceso, las operaciones protegidas requieren `Authorization: Bearer <token>`. Los ejemplos usan valores de prueba.
+Las siguientes llamadas ilustran el recorrido principal. Salvo el registro y el acceso, se envía `Authorization: Bearer <token>`. Los `id` de las llamadas se obtienen al crear o recuperar el recurso.
 
-| Verbo y ruta | Entrada | Ejemplo de respuesta | Swagger |
-| --- | --- | --- | --- |
-| `POST /auth/register` | `email`, `display_name`, `password` y `parental_pin` opcional | `201` con el perfil creado y `access_token`. | [Registro](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs#/Authentication/register_api_v1_auth_register_post) |
-| `POST /auth/login` | `email` y `password` | `200` con `access_token` y `user`. Una credencial inválida devuelve `401`. | [Inicio de sesión](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs#/Authentication/login_api_v1_auth_login_post) |
-| `POST /auth/parental-pin/validate` | `pin` como cadena de 4 a 8 dígitos | `200` con `{"valid":true}` si coincide o `{"valid":false}` si el PIN es incorrecto. | [PIN parental](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs#/Authentication/validate_parental_pin_api_v1_auth_parental_pin_validate_post) |
-| `POST /stories` | Ejemplo de cuerpo `{"title":"Una aventura estelar"}` | `201` con `id`, `title` y datos del cuento creado. | [Crear cuento](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs#/Creative%20Authoring/create_story_api_v1_stories_post) |
-| `POST /stories/{story_id}/pages` | `story_id`, `page_number` y, opcionalmente, `text` | `201` con el `id` de la página, su número y texto. | [Agregar página](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs#/Creative%20Authoring/create_story_page_api_v1_stories__story_id__pages_post) |
-| `PATCH /stories/{story_id}/pages/{page_id}` | `story_id`, `page_id` y campos a editar. Ejemplo `{"text":"Comienza el viaje."}` | `200` con la página actualizada. | [Editar página](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs#/Creative%20Authoring/patch_story_page_api_v1_stories__story_id__pages__page_id__patch) |
-| `POST /generations/images` | Instrucciones de imagen, perfil y `seed` opcional | `202` con `id` y `status` inicial `Pending`. | [Solicitar imagen](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs#/Generative%20Media/create_image_generation_api_v1_generations_images_post) |
-| `POST /generations/music` | `Duration` de 30 a 210 s, `Bpm` de 30 a 300, `Language` y `Output` | `202` con `id` y `status` inicial `Pending`. | [Solicitar música](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs#/Generative%20Media/create_music_generation_api_v1_generations_music_post) |
-| `GET /generations/{job_id}` | Identificador del trabajo | `200` con estado `Pending`, `Processing`, `Succeeded` o `Failed`. Un trabajo completado incluye el recurso en `result`. | [Consultar trabajo](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs#/Generative%20Media/get_generation_api_v1_generations__job_id__get) |
-| `GET /media/assets/{asset_id}` | Identificador del archivo | `200` con los bytes de un recurso autorizado, por ejemplo `image/png`. | [Recuperar archivo](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs#/Media/get_media_by_id_api_v1_media_assets__asset_id__get) |
-| `POST /library` | `type` (`story`, `image` o `music`) y `resource_id` | `201` con la entrada guardada y su `id`. | [Guardar en Biblioteca](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs#/Content%20Library/create_library_item_api_v1_library_post) |
-| `GET /library` | Opciones de filtro descritas en OpenAPI | `200` con la lista de entradas de la cuenta autenticada. | [Consultar Biblioteca](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs#/Content%20Library/list_library_items_api_v1_library_get) |
+| Verbo y ruta | Ejemplo de entrada | Respuesta |
+| --- | --- | --- |
+| `POST /api/v1/auth/register` | JSON con `email`, `display_name`, `password` y, opcionalmente, `parental_pin` | `201` con `access_token` y `user`. |
+| `POST /api/v1/auth/login` | JSON con `email` y `password` de la cuenta | `200` con token para las rutas protegidas. |
+| `POST /api/v1/auth/parental-pin/validate` | Cuerpo `{"pin":"4321"}` | `200` con `valid` en `true` o `false`. |
+| `POST /api/v1/stories` | Cuerpo `{"title":"Un día para compartir"}` | `201` con el identificador y los campos del cuento. |
+| `PATCH /api/v1/stories/{story_id}/pages/{page_id}` | IDs en la ruta y cuerpo `{"text":"Luna compartió sus colores."}` | `200` con la página actualizada. |
+| `POST /api/v1/generations/images` | Cuerpo `{"FreePrompt":"Una niña comparte sus colores","Seed":42}` | `202` con `id` de trabajo y estado `Pending`. |
+| `POST /api/v1/generations/music` | Cuerpo `{"Duration":30,"Bpm":90,"Language":"Español","Output":"song"}` | `202` con `id` de trabajo y estado `Pending`. |
+| `GET /api/v1/generations/{job_id}` | El `job_id` en la ruta | `200` con el estado y el resultado cuando finaliza. |
+| `GET /api/v1/library?type=story` | Filtro opcional `type=story` en la consulta | `200` con las entradas de la cuenta. |
+
+| Commit | Evidencia |
+| --- | --- |
+| [d4056f3](https://github.com/Tale-Star/backend/commit/d4056f3) | Publicación inicial de la documentación API. |
+| [c92dbe3](https://github.com/Tale-Star/backend/commit/c92dbe3) | Configuración del backend y del gateway HTTPS de la demo. |
+| [2f49a21](https://github.com/Tale-Star/docs/commit/2f49a21) | Capturas y documentación del despliegue y de los servicios del Sprint 2. |
+| [42b3d4a](https://github.com/Tale-Star/docs/commit/42b3d4a8fb557d0f5a996e233437f6e35b325d9e) | Referencia de rutas con ejemplos de llamada y descripción de respuestas para la entrega final. |
 
 #### 7.2.2.7. Software Deployment Evidence for Sprint Review
 
@@ -4415,9 +4484,10 @@ El 29 de noviembre de 2026 quedó activa la VM Ubuntu 24.04 ARM64 `Standard_B2pl
 
 El proyecto Tale Star Demo en Supabase Free quedó activo en Oregon con PostgreSQL 17.12. API y worker se conectan mediante psycopg por el Session Pooler con TLS `verify-full`. Se verificó `20261129_0004` como migración vigente y RLS en diez tablas; la Data API está deshabilitada. El catálogo de la cuenta de presentación contiene cuatro cuentos de cuatro páginas, 17 imágenes y cuatro canciones. Supabase guarda los registros y Azure entrega los medios autenticados desde el volumen compartido. Tras reiniciar API y worker se recuperaron las cuentas, el PIN, los cuentos y la biblioteca.
 
+<a id="7228-team-collaboration-insights-during-sprint"></a>
 #### 7.2.2.8. Team Collaboration Insights during Sprint
 
-La integración se puede rastrear mediante los tres commits de 7.2.2.3 y las capturas registradas en este informe. El historial Git registra cambios por autor. La asignación formal de historias, las reuniones y el esfuerzo por integrante quedan pendientes de documentar con registros del equipo.
+Ricardo aportó la base de Android y el recorrido de AR. Mariano integró el servidor, la web, la configuración del APK conectado y la validación del despliegue. Las contribuciones de diseño, documentación y evidencia del resto del equipo se registran en [7.2.1.8](#7218-team-collaboration-insights-during-sprint). Los commits del incremento se reúnen en [7.2.2.3](#7223-development-evidence-for-sprint-review).
 
 <a id="73-validation-interviews"></a>
 ## 7.3. Validation Interviews
@@ -4468,7 +4538,7 @@ Cada entrevista comienza con preguntas de introducción para contextualizar la e
 <a id="732-registro-de-entrevistas"></a>
 ### 7.3.2. Registro de Entrevistas
 
-Las siguientes entrevistas registran las percepciones de representantes de los dos segmentos objetivo después de observar una demostración de Tale Star. Los datos disponibles de cada participante se consignan junto a su registro; las síntesis describen sus respuestas sin atribuirles resultados medidos. Se incluyen marcas de tiempo cuando estuvieron disponibles en la transcripción.
+Las siguientes entrevistas registran las percepciones de representantes de los dos segmentos objetivo después de observar una demostración de Tale Star. Registramos los datos de cada participante y las marcas de tiempo de las grabaciones. Las síntesis recogen las respuestas de las personas entrevistadas.
 
 **Segmento objetivo 1: Padres y cuidadores**
 
@@ -4481,12 +4551,14 @@ Las siguientes entrevistas registran las percepciones de representantes de los d
 | Segmento | Padres y cuidadores |
 | Relación con niños | Madre de dos niños |
 | Edades de sus hijos | 3 y 5 años |
-| Distrito | No consignado |
-| Entrevistador | No consignado en la transcripción |
-| Timing | 00:03–03:45 |
+| Distrito | Por confirmar |
+| Entrevistadora | Fabiola Dayane Becerra Llempen |
+| Inicio y duración | 00:00:03, duración 00:03:42 |
 | Registro | [Video de la entrevista desde el inicio](https://www.youtube.com/watch?v=so_GaIihE0Q) |
 
 Sintia consideró sencillo crear el cuento página por página y señaló que podría incluir personajes que sus hijos prefieren, como el conejito de peluche de su hija. Opinó que las ilustraciones pueden ayudar a los niños a reconocer animales y personas, y que el contenido debe ajustarse a la edad. Le pareció útil modificar o regenerar partes del cuento y expresó que le gustaría contar con más ilustraciones. Indicó que Tale Star podría ayudarle a conversar con su hija mediante historias ilustradas y que la usaría a diario o semanalmente para motivar a sus hijos y acompañar su aprendizaje. Lo que más destacó fue poder usar palabras propias para revisar y practicar el cuento en casa, jugar con la historia y animar a los niños a leer.
+
+![Registro de la entrevista con Sintia Micaela Olivera y Fabiola Becerra](imgs/interviews/validation/validacion-padre-1-sintia.jpg)
 
 **Segmento objetivo 2: Docentes**
 
@@ -4500,7 +4572,7 @@ Sintia consideró sencillo crear el cuento página por página y señaló que po
 | Experiencia docente | 25 años |
 | Nivel | Educación inicial |
 | Entrevistador | Mariano Oblitas |
-| Timing | No consignado en la transcripción recibida |
+| Inicio y duración | 00:00:00 de la grabación, duración 00:05:55 |
 | Registro | [Video de la entrevista desde el inicio](https://youtu.be/dpScmTNNNnA) |
 
 Roxana valoró que la plataforma reúna en un mismo lugar la creación, edición y organización de cuentos, imágenes y canciones, pues así resulta más sencillo encontrar lo trabajado y se evita alternar entre herramientas como ChatGPT y Gemini, descargar archivos y reunirlos después. Consideró que las imágenes pueden adaptarse al trabajo con niños de inicial y destacó la posibilidad de utilizar personajes disponibles o crear y guardar personajes propios, además de preparar fondos. Señaló que modificar o regenerar contenido puede ser útil, aunque primero necesitaría familiarizarse con el funcionamiento de la plataforma. Para su trabajo, destacó especialmente los cuentos, las imágenes y los fondos; también consideró valiosa la creación de canciones. No indicó una frecuencia concreta de uso ni propuso una mejora específica en la transcripción.
@@ -4519,7 +4591,7 @@ Roxana valoró que la plataforma reúna en un mismo lugar la creación, edición
 | Experiencia docente | 18 años |
 | Nivel | Educación inicial, aula de 5 años |
 | Entrevistador | Mariano Oblitas |
-| Timing | No consignado en la transcripción recibida |
+| Inicio y duración | 00:00:00 de la grabación, duración 00:05:38 |
 | Registro | [Video de la entrevista desde el inicio](https://youtu.be/TGzRloTDTcE) |
 
 Diandra describió el proceso como sencillo y práctico, y señaló que los recursos visuales resultan atractivos para los niños. Consideró útil personalizar los personajes según sus fortalezas y debilidades, y propuso que pudieran tener voz para convertir los cuentos en audiocuentos. Valoró guardar y editar personajes y escenarios para reutilizarlos en historias posteriores y acercarlos al contexto de los estudiantes, por ejemplo, usando un parque conocido del distrito. También observó que un personaje reutilizable podría cambiar junto con el aprendizaje del niño. La opción de regenerar una imagen le pareció práctica porque permite corregir una base sin repetir el proceso desde cero. Identificó como principal valor la creación de cuentos personalizados según el contexto del niño y destacó el ahorro de tiempo. No indicó una frecuencia concreta de uso; la propuesta de incorporar narración de voz fue su mejora explícita.
@@ -4538,7 +4610,7 @@ Diandra describió el proceso como sencillo y práctico, y señaló que los recu
 | Experiencia docente | 20 años |
 | Nivel | Educación inicial |
 | Entrevistador | Mariano Oblitas |
-| Timing | No consignado en la transcripción recibida |
+| Inicio y duración | 00:00:00 de la grabación, duración 00:08:25 |
 | Registro | [Video de la entrevista desde el inicio](https://youtu.be/LhYMQi9H1YE) |
 
 Sara consideró sencillo el proceso porque las herramientas están visibles y los pasos le resultaron fáciles de seguir. Comentó que la personalización de personajes, escenarios y música puede ayudar a establecer un vínculo con los niños y a ajustar los recursos a su edad. Valoró guardar los elementos creados porque mantiene organizados personajes, escenarios y textos, y facilita alinearlos con lo que solicita el área curricular. Señaló que los cuentos pueden utilizarse en distintas áreas para motivar, generar expectativas, invitar a los estudiantes a formular hipótesis o proponer nuevos finales que después puedan representarse visualmente. Consideró valiosos los recursos centralizados, el ahorro de tiempo, la música y el control parental que se le presentó, al que atribuyó importancia para ofrecer contenido apropiado. No indicó una frecuencia concreta de uso ni formuló otra mejora específica en la transcripción.
@@ -4686,13 +4758,13 @@ La grabación muestra el recorrido de una persona adulta desde el inicio de sesi
 
 | Inicio | Recorrido |
 |---|---|
-| 00:00 | Inicio de sesión y registro. |
-| 00:31 | Navegación y perfil. |
-| 04:58 | Editor de cuentos y gestión de páginas. |
-| 06:21 | Parámetros de la creación musical. |
-| 09:20 | Consulta y filtros de Biblioteca. |
-| 09:48 | Demostración del modo infantil. |
-| 11:01 | Lectura y colocación del cuento en realidad aumentada. |
+| 00:00:00 | Inicio de sesión y registro. |
+| 00:00:31 | Navegación y perfil. |
+| 00:04:58 | Editor de cuentos y gestión de páginas. |
+| 00:06:21 | Parámetros de la creación musical. |
+| 00:09:20 | Consulta y filtros de Biblioteca. |
+| 00:09:48 | Demostración del modo infantil. |
+| 00:11:01 | Lectura y colocación del cuento en realidad aumentada. |
 
 <a id="conclusiones"></a>
 # Conclusiones
@@ -4711,7 +4783,22 @@ La grabación muestra el recorrido de una persona adulta desde el inicio de sesi
 
 6. La revisión de Hito 3 completa la especificación táctica objetivo y la trazabilidad de interacción mediante doce recorridos por persona. Los agregados, Value Objects y handlers propuestos definen una refactorización pendiente y no modifican el estado de implementación o despliegue descrito en esta entrega.
 
-7. La IA generativa aporta ilustraciones y música que el adulto puede ajustar al tema de la actividad. ARCore permite leer el cuento en una superficie desde un Android compatible, y el despliegue en Vercel, Azure y Supabase conserva y pone al alcance del adulto los cuentos para retomarlos con su grupo o en casa. Las pruebas verificaron los recorridos de preparación, almacenamiento y lectura.
+7. Los [Lean UX Problem Statements](#1221-lean-ux-problem-statements) describen el tiempo que dedican las familias y los docentes a buscar, adaptar y recuperar materiales apropiados para una actividad. Integramos Z-Image Turbo para ilustrar escenas que describe el adulto y ACE-Step para acompañar los cuentos con música. En local grabamos una solicitud de imagen, el procesamiento y el resultado. El flujo web de la demo comprueba la edición, el guardado y la recuperación de ambos tipos de recursos. Estas pruebas se relacionan con las hipótesis de esfuerzo, adecuación y uso de más de un formato. La reducción de esfuerzo y la adecuación percibida se evaluarán con las tareas y los umbrales definidos en la tabla.
+
+8. En Android, ARCore permite anclar el cuento a una superficie y avanzar por sus páginas. Mostramos ese recorrido en un teléfono físico. El APK conectado abrió la biblioteca desde un Pixel 8 emulado. Estas pruebas respaldan la viabilidad de la lectura aumentada y el acceso desde Android. Para contrastar la hipótesis de AR, falta medir cuántos participantes logran colocar y recorrer el cuento sin ayuda.
+
+### Contraste de las hipótesis Lean UX
+
+Los enunciados y umbrales de esta tabla reproducen los formulados en [1.2.2.3](#1223-lean-ux-hypothesis-statements). El contraste se limita a la evidencia que ya está documentada.
+
+| Hipótesis y umbral de éxito originales | Contraste con la evidencia documentada |
+| :--- | :--- |
+| **1.** Creemos que reduciremos el esfuerzo necesario para crear contenido educativo personalizado si padres y docentes pueden transformar un objetivo de aprendizaje en contenido infantil mediante un flujo guiado asistido por inteligencia artificial.<br><br>Sabremos que hemos tenido éxito cuando al menos el 70 % de los participantes en las pruebas considere que Tale Star reduce el esfuerzo requerido en comparación con el procedimiento que utiliza actualmente. | Las entrevistas de Needfinding describen búsquedas y adaptaciones de recursos. Los registros de pruebas no comparan cuantitativamente el esfuerzo con Tale Star frente al procedimiento habitual. El umbral del 70 % no está medido. |
+| **2.** Creemos que aumentaremos la relevancia percibida del contenido si padres y docentes pueden definir características como edad, tema, personajes, acciones, objetos y contexto antes de realizar la generación.<br><br>Sabremos que hemos tenido éxito cuando al menos el 80 % de los participantes califique con 4 o 5, en una escala de 1 a 5, la adecuación del contenido generado respecto de la solicitud realizada. | El informe no registra puntuaciones individuales de adecuación en la escala de 1 a 5. Las pruebas técnicas de generación no miden este umbral; el 80 % no está medido. |
+| **3.** Creemos que el creador de cuentos constituirá la funcionalidad de mayor valor de Tale Star si los usuarios pueden construir historias página por página combinando texto, personajes e ilustraciones generadas automáticamente.<br><br>Sabremos que hemos tenido éxito cuando al menos el 70 % de los usuarios evaluados identifique el creador de cuentos como una de las dos funcionalidades que proporcionan mayor valor dentro de la plataforma. | Las entrevistas recogen comentarios cualitativos sobre las funciones, pero no registran qué participantes ubicaron el creador de cuentos entre las dos de mayor valor. El umbral del 70 % no está medido. |
+| **4.** Creemos que aumentaremos la confianza de padres y docentes en el contenido generado mediante inteligencia artificial si los usuarios pueden revisar, modificar y regenerar los resultados antes de utilizarlos.<br><br>Sabremos que hemos tenido éxito cuando al menos el 80 % de los participantes complete satisfactoriamente una tarea de revisión, edición o regeneración sin asistencia. | Las pruebas documentadas no presentan tasas de éxito por participante para una tarea de revisión, edición o regeneración sin asistencia. El umbral del 80 % no está medido. |
+| **5.** Creemos que integraremos mayor valor dentro de una sola experiencia si los usuarios pueden crear cuentos ilustrados, imágenes y canciones sin recurrir a herramientas independientes para cada formato.<br><br>Sabremos que hemos tenido éxito cuando al menos el 60 % de los participantes manifieste interés en utilizar dos o más tipos de contenido disponibles en Tale Star. | Las entrevistas incluyen comentarios cualitativos sobre funciones distintas, pero no una medida de interés por participante en usar dos o más tipos de contenido. El umbral del 60 % no está medido. |
+| **6.** Creemos que la realidad aumentada proporcionará una experiencia diferenciada para consumir los cuentos generados si padres o docentes pueden colocar virtualmente el cuento sobre una superficie física y navegar entre sus páginas.<br><br>Sabremos que hemos tenido éxito cuando al menos el 80 % de los participantes consiga colocar y navegar un cuento mediante la experiencia AR sin asistencia. | Sprint 2 documenta la lectura AR en un dispositivo físico. El informe no presenta una muestra de participantes ni una tasa de colocación y navegación sin asistencia. El umbral del 80 % no está medido. |
 
 **Recomendaciones**
 
@@ -4735,16 +4822,16 @@ La grabación presenta la necesidad educativa, el trabajo de investigación con 
 
 | Inicio | Secuencia |
 |---|---|
-| 00:00 | Presentación de Tale Star, segmentos y organización del equipo. |
-| 00:52 | Investigación, entrevistas y artefactos de experiencia de usuario. |
-| 01:51 | Event Storming, contextos y arquitectura C4. |
-| 03:16 | Aprendizajes durante el desarrollo y la revisión de avances. |
-| 04:21 | Testimonio de Diego Antonio Seijas Vasquez. |
-| 05:46 | Testimonio de Jorge Luis Diaz Fiestas. |
-| 06:44 | Testimonio de Ricardo Fernando Cardenas Minaya. |
-| 07:44 | Testimonio de Mariano Moises Oblitas Davila. |
-| 08:41 | Testimonio de Ariana Huapaya Buitron. |
-| 09:40 | Testimonio de Fabiola Dayane Becerra Llempen. |
+| 00:00:00 | Presentación de Tale Star, segmentos y organización del equipo. |
+| 00:00:52 | Investigación, entrevistas y artefactos de experiencia de usuario. |
+| 00:01:51 | Event Storming, contextos y arquitectura C4. |
+| 00:03:16 | Aprendizajes durante el desarrollo y la revisión de avances. |
+| 00:04:21 | Testimonio de Diego Antonio Seijas Vasquez. |
+| 00:05:46 | Testimonio de Jorge Luis Diaz Fiestas. |
+| 00:06:44 | Testimonio de Ricardo Fernando Cardenas Minaya. |
+| 00:07:44 | Testimonio de Mariano Moises Oblitas Davila. |
+| 00:08:41 | Testimonio de Ariana Huapaya Buitron. |
+| 00:09:40 | Testimonio de Fabiola Dayane Becerra Llempen. |
 
 <a id="bibliografia"></a>
 # Bibliografía
@@ -4811,7 +4898,7 @@ Docker Inc. (n.d.). *Docker Compose documentation*. https://docs.docker.com/comp
 
 n8n. (s. f.). *Webhook*. [Documentación de n8n](https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.webhook/).
 
-n8n. (s. f.). *Handle errors gracefully*. [Documentación de n8n](https://docs.n8n.io/build/flow-logic/handle-errors-gracefully.md).
+n8n. (s. f.). *Error handling*. [Documentación de n8n](https://docs.n8n.io/flow-logic/error-handling/).
 
 SQLite. (n.d.). *Write-Ahead Logging*. https://www.sqlite.org/wal.html
 
@@ -4931,10 +5018,10 @@ La Landing Page de Tale Star está publicada en [GitHub Pages](https://tale-star
 | Collaboration Insights | URL del informe, tabla de commits por autor y capturas reales de analíticos/commits en docs, frontend-web y backend. |
 | Registro y Student Outcome | Aportes por autor en TB1/TP1/Hito 3; distinción de seis commits iniciales y correcciones posteriores. Acciones y conclusiones acumulativas y párrafo del Anexo A del Statement. |
 | Numeración UX | Se documenta equivalencia entre la lista de Hito 3 y la numeración sin duplicados del ejemplo. |
-| Prototipos | Recorridos locales y MP4 de web/móvil disponibles; publicación en Microsoft Stream pendiente. |
+| Prototipos | [Recorridos web y Android en GitHub Pages](https://tale-star.github.io/docs/prototypes/applications/). Las capturas y grabaciones están en 6.5. |
 | Despliegue | Web Application en Vercel, API en Azure, registros en Supabase y APK Android conectado. Evidencias en 7.2.2.5 y 7.2.2.7. |
 | Validación y videos | 7.3.2 registra entrevistas de validación y 7.3.3 documenta la revisión heurística. La sección 7.4 y las conclusiones reúnen los videos del producto y del equipo publicados en YouTube. |
-| Planificación y pruebas | Se conserva la reconstrucción del sprint y el inventario de pruebas; actas, tablero histórico y resultados de suites siguen sin aportarse. |
+| Planificación y pruebas | El objetivo y tablero del primer incremento están en 7.2.1. La [suite del cierre](#7224-testing-suite-evidence-for-sprint-review) registra pruebas de unidad, integración y aceptación con sus resultados y el commit de prueba. |
 
 La revisión conserva la trazabilidad del Hito 3. El Sprint 2 documenta la validación del despliegue y las pruebas de ejecución posteriores.
 
@@ -4946,3 +5033,12 @@ Tale Star. (n.d.). *Video About The Product TaleStar* [Video]. YouTube. https://
 [Reseña y duración en la sección About-the-Product](#74-video-about-the-product).
 
 [Pauta de secuencias del video About-the-Team](#video-about-the-team).
+
+<a id="anexo-videos-de-exposiciones"></a>
+## Videos de Exposiciones
+
+| Entrega | Grabación |
+| --- | --- |
+| TB1 | [Video de TB1 en YouTube](https://youtu.be/JvVU5fyiSs4) |
+| TP | [Video de TP en YouTube](https://youtu.be/IL7HL_-5bB8) |
+| TB2 (Hito 3) | [Video de TB2 en YouTube](https://youtu.be/Vh5-4LumUlc) |

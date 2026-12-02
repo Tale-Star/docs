@@ -4,11 +4,11 @@ Este corte del Sprint 2 reúne evidencia de desarrollo, pruebas locales y valida
 
 ## 7.2.2.1. Sprint Planning 2
 
-El objetivo reconstruido fue preparar una demo pública con registro, inicio de sesión, PIN parental, edición de cuentos y biblioteca persistente. La demo usa un catálogo de muestras para las solicitudes de imagen y música. La evidencia disponible corresponde a código y pruebas. Quedan sin documentar fechas, asistentes, capacidad y estimaciones de la planificación original.
+El objetivo del segundo incremento fue conectar la web y Android a una demo pública con cuentas, cuentos, PIN parental y Biblioteca persistente.
 
 ## 7.2.2.2. Sprint Backlog 2
 
-El alcance técnico se reconstruyó con los cambios publicados y los flujos ejecutados. Los estados de la tabla describen el corte actual.
+La tabla reúne el trabajo que probamos al cerrar el incremento.
 
 | Trabajo observado | Evidencia al cierre del corte |
 | :--- | :--- |
@@ -36,7 +36,29 @@ La web evita un segundo envío de imagen mientras solicita o consulta un trabajo
 
 ## 7.2.2.4. Testing Suite Evidence for Sprint Review
 
-La suite local del backend aprobó 98 pruebas y omitió tres pruebas opcionales de modelos reales. Una ejecución adicional aprobó 42 pruebas contra PostgreSQL 17 desechable. Ruff y Mypy pasaron. El frontend web compiló y pasó ESLint. Flutter aprobó el análisis y 372 pruebas. En Azure se comprobó el registro, acceso, PIN válido e inválido, creación de cuentos, edición de páginas, trabajos de muestra, descarga autenticada y guardado en biblioteca.
+El 2 de diciembre de 2026 ejecutamos la suite del backend sobre una base SQLite temporal y el catálogo de muestras. Los escenarios de aceptación usan las rutas de FastAPI y el worker del proyecto.
+
+| Nivel | Resultado | Qué verifica |
+| --- | --- | --- |
+| Unit Tests | 42 aprobadas | Reglas de dominio, políticas de solicitudes, configuraciones y adaptadores aislados. |
+| Integration Tests | 56 aprobadas y 3 omitidas | Rutas HTTP, persistencia de trabajos y archivos, y bloqueo compartido. Las tres pruebas omitidas requieren los modelos y servicios locales de generación. |
+| Acceptance Tests | 3 aprobadas | PIN parental válido e inválido, y recorrido de solicitud de imagen, guardado como favorita y lectura autorizada en la Biblioteca. |
+| **Suite completa** | **101 aprobadas y 3 omitidas** | Ejecución local con modelos reales desactivados. |
+
+| Commit | Evidencia de pruebas |
+| --- | --- |
+| [158dd7a](https://github.com/Tale-Star/backend/commit/158dd7a84a21db4d8009c307abb923f6bb828a78) | [Escenarios `.feature`](https://github.com/Tale-Star/backend/blob/158dd7a84a21db4d8009c307abb923f6bb828a78/tests/acceptance/parental_library.feature) y [pasos en Python](https://github.com/Tale-Star/backend/blob/158dd7a84a21db4d8009c307abb923f6bb828a78/tests/acceptance/test_parental_library.py), con `pytest-bdd` fijado en las dependencias de desarrollo. |
+
+La rama de evidencia parte de la compilación pública del backend. Para reproducir las pruebas en un entorno de desarrollo con Python 3.12:
+
+```bash
+git switch evidence/academic-correction-10
+uv sync --locked --extra dev --no-install-project
+uv run --no-sync pytest -q
+uv run --no-sync pytest --gherkin-terminal-reporter tests/acceptance
+```
+
+La comprobación en navegador y dispositivo se describe en la [evidencia de ejecución](README.md#7225-execution-evidence-for-sprint-review).
 
 ## 7.2.2.5. Execution Evidence for Sprint Review
 
@@ -76,28 +98,32 @@ En el navegador se probó también el formulario de registro, la salida del modo
 
 ## 7.2.2.6. Services Documentation Evidence for Sprint Review
 
-Se verificaron la interfaz Swagger, el esquema en `/openapi.json`, el estado en `/health` y las rutas GET públicas tanto en el entorno local como por HTTPS en Azure. El contrato abarca autenticación, PIN parental, edición de cuentos, trabajos de muestra, medios y biblioteca. [Swagger público](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs).
+El contrato de la demo se publica bajo HTTPS. Cada operación incluye el verbo y la ruta, parámetros y cuerpo cuando corresponden, una llamada `curl`, y la descripción del resultado y sus códigos. La referencia abarca las **43 operaciones** del esquema del 2 de diciembre de 2026.
 
-<p align="center"><img src="imgs/evidence/sprint2-azure-swagger.png" alt="Swagger público con rutas de estado, autenticación y PIN parental" width="850" /></p>
+[Swagger público](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs) · [OpenAPI publicado](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/openapi.json) · [Referencia de los 43 endpoints](referencia-api.md).
 
-[Captura de Swagger local](imgs/evidence/sprint2-local-swagger.png).
+<p align="center"><img src="imgs/evidence/sprint2-azure-swagger.png" alt="Swagger público de Tale Star en Azure" width="850" /></p>
 
-Las rutas de la tabla se publican bajo `/api/v1`. Los identificadores de ruta son UUID. A partir del acceso, las operaciones protegidas requieren `Authorization: Bearer <token>`. Los ejemplos usan valores de prueba.
+Las siguientes llamadas ilustran el recorrido principal. Salvo el registro y el acceso, se envía `Authorization: Bearer <token>`. Los `id` de las llamadas se obtienen al crear o recuperar el recurso.
 
-| Verbo y ruta | Entrada | Ejemplo de respuesta | Swagger |
-| --- | --- | --- | --- |
-| `POST /auth/register` | `email`, `display_name`, `password` y `parental_pin` opcional | `201` con el perfil creado y `access_token`. | [Registro](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs#/Authentication/register_api_v1_auth_register_post) |
-| `POST /auth/login` | `email` y `password` | `200` con `access_token` y `user`. Una credencial inválida devuelve `401`. | [Inicio de sesión](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs#/Authentication/login_api_v1_auth_login_post) |
-| `POST /auth/parental-pin/validate` | `pin` como cadena de 4 a 8 dígitos | `200` con `{"valid":true}` si coincide o `{"valid":false}` si el PIN es incorrecto. | [PIN parental](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs#/Authentication/validate_parental_pin_api_v1_auth_parental_pin_validate_post) |
-| `POST /stories` | Ejemplo de cuerpo `{"title":"Una aventura estelar"}` | `201` con `id`, `title` y datos del cuento creado. | [Crear cuento](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs#/Creative%20Authoring/create_story_api_v1_stories_post) |
-| `POST /stories/{story_id}/pages` | `story_id`, `page_number` y, opcionalmente, `text` | `201` con el `id` de la página, su número y texto. | [Agregar página](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs#/Creative%20Authoring/create_story_page_api_v1_stories__story_id__pages_post) |
-| `PATCH /stories/{story_id}/pages/{page_id}` | `story_id`, `page_id` y campos a editar. Ejemplo `{"text":"Comienza el viaje."}` | `200` con la página actualizada. | [Editar página](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs#/Creative%20Authoring/patch_story_page_api_v1_stories__story_id__pages__page_id__patch) |
-| `POST /generations/images` | Instrucciones de imagen, perfil y `seed` opcional | `202` con `id` y `status` inicial `Pending`. | [Solicitar imagen](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs#/Generative%20Media/create_image_generation_api_v1_generations_images_post) |
-| `POST /generations/music` | `Duration` de 30 a 210 s, `Bpm` de 30 a 300, `Language` y `Output` | `202` con `id` y `status` inicial `Pending`. | [Solicitar música](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs#/Generative%20Media/create_music_generation_api_v1_generations_music_post) |
-| `GET /generations/{job_id}` | Identificador del trabajo | `200` con estado `Pending`, `Processing`, `Succeeded` o `Failed`. Un trabajo completado incluye el recurso en `result`. | [Consultar trabajo](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs#/Generative%20Media/get_generation_api_v1_generations__job_id__get) |
-| `GET /media/assets/{asset_id}` | Identificador del archivo | `200` con los bytes de un recurso autorizado, por ejemplo `image/png`. | [Recuperar archivo](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs#/Media/get_media_by_id_api_v1_media_assets__asset_id__get) |
-| `POST /library` | `type` (`story`, `image` o `music`) y `resource_id` | `201` con la entrada guardada y su `id`. | [Guardar en Biblioteca](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs#/Content%20Library/create_library_item_api_v1_library_post) |
-| `GET /library` | Opciones de filtro descritas en OpenAPI | `200` con la lista de entradas de la cuenta autenticada. | [Consultar Biblioteca](https://talestar-demo-2026.southcentralus.cloudapp.azure.com/docs#/Content%20Library/list_library_items_api_v1_library_get) |
+| Verbo y ruta | Ejemplo de entrada | Respuesta |
+| --- | --- | --- |
+| `POST /api/v1/auth/register` | JSON con `email`, `display_name`, `password` y, opcionalmente, `parental_pin` | `201` con `access_token` y `user`. |
+| `POST /api/v1/auth/login` | JSON con `email` y `password` de la cuenta | `200` con token para las rutas protegidas. |
+| `POST /api/v1/auth/parental-pin/validate` | Cuerpo `{"pin":"4321"}` | `200` con `valid` en `true` o `false`. |
+| `POST /api/v1/stories` | Cuerpo `{"title":"Un día para compartir"}` | `201` con el identificador y los campos del cuento. |
+| `PATCH /api/v1/stories/{story_id}/pages/{page_id}` | IDs en la ruta y cuerpo `{"text":"Luna compartió sus colores."}` | `200` con la página actualizada. |
+| `POST /api/v1/generations/images` | Cuerpo `{"FreePrompt":"Una niña comparte sus colores","Seed":42}` | `202` con `id` de trabajo y estado `Pending`. |
+| `POST /api/v1/generations/music` | Cuerpo `{"Duration":30,"Bpm":90,"Language":"Español","Output":"song"}` | `202` con `id` de trabajo y estado `Pending`. |
+| `GET /api/v1/generations/{job_id}` | El `job_id` en la ruta | `200` con el estado y el resultado cuando finaliza. |
+| `GET /api/v1/library?type=story` | Filtro opcional `type=story` en la consulta | `200` con las entradas de la cuenta. |
+
+| Commit | Evidencia |
+| --- | --- |
+| [d4056f3](https://github.com/Tale-Star/backend/commit/d4056f3) | Publicación inicial de la documentación API. |
+| [c92dbe3](https://github.com/Tale-Star/backend/commit/c92dbe3) | Configuración del backend y del gateway HTTPS de la demo. |
+| [2f49a21](https://github.com/Tale-Star/docs/commit/2f49a21) | Capturas y documentación del despliegue y de los servicios del Sprint 2. |
+| [42b3d4a](https://github.com/Tale-Star/docs/commit/42b3d4a8fb557d0f5a996e233437f6e35b325d9e) | Referencia de rutas con ejemplos de llamada y descripción de respuestas para la entrega final. |
 
 ## 7.2.2.7. Software Deployment Evidence for Sprint Review
 
@@ -107,7 +133,7 @@ El proyecto Tale Star Demo en Supabase Free quedó activo en Oregon con PostgreS
 
 ## 7.2.2.8. Team Collaboration Insights during Sprint
 
-La integración se puede rastrear mediante los tres commits de 7.2.2.3 y las capturas registradas en este informe. El historial Git registra cambios por autor. La asignación formal de historias, las reuniones y el esfuerzo por integrante quedan pendientes de documentar con registros del equipo.
+Ricardo aportó la base de Android y el recorrido de AR. Mariano integró la web, el servidor y el APK conectado a la demo. Los [aportes por integrante](README.md#7218-team-collaboration-insights-during-sprint) están en el informe.
 
 La propuesta de tecnologías emergentes y el uso hipotético de n8n se documentan ahora en [4.1.1. Design Purpose del informe principal](README.md#411-design-purpose).
 
