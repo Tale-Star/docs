@@ -198,8 +198,8 @@
       "acompañar al niño en una lectura aumentada con posibilidad de volver al lector convencional",
       "presentar una lectura aumentada durante una actividad guiada sin depender de la cámara para continuar"
     ],
-    "pre": "Diseño móvil futuro; cuento disponible y adulto acompañante.",
-    "success": "El lector conserva salida hacia lectura convencional. Flujo conceptual, no app móvil implementada.",
+    "pre": "Prototipo de lectura AR; cuento disponible y adulto acompañante.",
+    "success": "El lector permite volver a la lectura convencional. Este recorrido simula la interacción de la app Android.",
     "id": "P06",
     "persona": "Valeria Torres",
     "role": "padre o cuidador",
@@ -411,8 +411,8 @@
       "acompañar al niño en una lectura aumentada con posibilidad de volver al lector convencional",
       "presentar una lectura aumentada durante una actividad guiada sin depender de la cámara para continuar"
     ],
-    "pre": "Diseño móvil futuro; cuento disponible y adulto acompañante.",
-    "success": "El lector conserva salida hacia lectura convencional. Flujo conceptual, no app móvil implementada.",
+    "pre": "Prototipo de lectura AR; cuento disponible y adulto acompañante.",
+    "success": "El lector permite volver a la lectura convencional. Este recorrido simula la interacción de la app Android.",
     "id": "D06",
     "persona": "Daniela Rojas",
     "role": "docente",
