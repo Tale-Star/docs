@@ -4,7 +4,16 @@ Este corte del Sprint 2 reúne evidencia de desarrollo, pruebas locales y valida
 
 ## 7.2.2.1. Sprint Planning 2
 
-El objetivo del segundo incremento fue conectar la web y Android a una demo pública con cuentas, cuentos, PIN parental y Biblioteca persistente.
+Nuestro objetivo fue conectar la web y Android a una demo pública con cuentas, cuentos, PIN parental y Biblioteca persistente, y comprobar el uso de AR en Android.
+
+| Fecha de la evidencia (Lima) | Avance | Registro |
+| --- | --- | --- |
+| 06/11/2026 | Ricardo Fernando Cardenas Minaya incorpora la base del cliente Android. | [Frontend móvil `608f48d`](https://github.com/Tale-Star/frontend-mobile/commit/608f48d) |
+| 14/11/2026 | Mariano Moises Oblitas Davila integra el anclaje en AR de cuentos recuperados del backend. | [Frontend móvil `cf243a0`](https://github.com/Tale-Star/frontend-mobile/commit/cf243a0) |
+| 28/11/2026 | Mariano incorpora la creación de medios y cuentos en Android y optimiza el modelo de imagen residente en el entorno local. | [Frontend móvil `badadad`](https://github.com/Tale-Star/frontend-mobile/commit/badadad) · [Backend `59bd8af`](https://github.com/Tale-Star/backend/commit/59bd8af) |
+| 29/11/2026 | Mariano integra Supabase, la web en Vercel y el APK conectado. El equipo registra la comprobación del incremento. | [Backend `c92dbe3`](https://github.com/Tale-Star/backend/commit/c92dbe3) · [Web `6efb29f`](https://github.com/Tale-Star/frontend-web/commit/6efb29f) · [APK `07b8322`](https://github.com/Tale-Star/frontend-mobile/commit/07b8322) · [Informe `2f49a21`](https://github.com/Tale-Star/docs/commit/2f49a21) |
+
+Consideramos cumplido el recorrido de entrega cuando el adulto puede entrar, configurar o validar el PIN, guardar y volver a abrir un cuento y recuperar su Biblioteca con el APK conectado. Para comprobar la persistencia reiniciamos la API y el worker y recuperamos los datos y archivos. La lectura AR tiene su propia prueba en un teléfono compatible. La evidencia técnica del incremento abarca del 6 al 29 de noviembre.
 
 ## 7.2.2.2. Sprint Backlog 2
 

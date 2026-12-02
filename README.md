@@ -61,6 +61,9 @@
 | TF | 30/11/2026 | Mariano Moises Oblitas Davila | Diseño de la propuesta con n8n en 4.1.1 y conclusiones. [Commit f8efaa2](https://github.com/Tale-Star/docs/commit/f8efaa2). |
 | TF | 01/12/2026 | Mariano Moises Oblitas Davila | Navegación del índice de los capítulos VI y VII. [Commit dcae02e](https://github.com/Tale-Star/docs/commit/dcae02e). |
 | TF | 02/12/2026 | Mariano Moises Oblitas Davila | Referencia API, prototipo publicado e integración de las correcciones de la entrega. [Commit 42b3d4a](https://github.com/Tale-Star/docs/commit/42b3d4a). |
+| TF | 02/12/2026 | Mariano Moises Oblitas Davila | Trazabilidad de sprints, puntos por estado y tareas con responsables, fechas y evidencia Git. |
+
+[Sprint 1. Planificación, tablero y commits](sprint-1.md).
 
 [Sprint 2 y Anexo C. Validación en Azure, capturas y APK](evidencias-sprint-2.md).
 
@@ -1851,7 +1854,7 @@ Las historias de Account & Access no se colocan automáticamente al inicio. El S
 
 Usaremos la herramienta de gestión que seleccione el equipo para dar seguimiento a esta tabla y mantendremos esta especificación textual como referencia de alcance.
 
-**URL público del Product Backlog:** https://upc-team-t57kfmwu.atlassian.net/jira/software/projects/SCRUM/boards/1?filter=&groupBy=none&atlOrigin=eyJpIjoiOWNlZGJjZWIyNTk5NGRhYzhmODk3ZTdmODJiMTVhZDkiLCJwIjoiaiJ9
+[Product Backlog en Jira](https://upc-team-t57kfmwu.atlassian.net/jira/software/projects/SCRUM/boards/1) (acceso del equipo). La captura documenta el inventario general del proyecto.
 
 <img src="imgs/requirements/TaleStarProductBacklog.png" alt="Tale Star Product Backlog" title="Tale Star Product Backlog" width="1000"/>
 
@@ -4240,32 +4243,62 @@ El gateway distribuye `Tale-Star-Demo-1.0.4.apk`, versión `1.0.4+5`. La aplicac
 
 El Sprint 1 entregó el primer recorrido de cuenta, autoría y biblioteca en la web. Las capturas del 30 de octubre de 2026 registran ese incremento. En el Sprint 2 incorporamos el APK conectado y la publicación de la demo.
 
+<a id="7211-sprint-planning-1"></a>
 #### 7.2.1.1. Sprint Planning 1
 
-Nuestro objetivo fue contar con un MVP web conectado a una API para crear una cuenta, editar cuentos, solicitar recursos multimedia y recuperar contenido guardado. La organización del incremento se registra en el [tablero del Sprint 1](#7212-sprint-backlog-1) y en el [commit del tablero](https://github.com/Tale-Star/docs/commit/ed60ec4).
+Nuestro objetivo fue entregar un MVP web conectado a una API para que el adulto pudiera crear su cuenta, editar un cuento, solicitar imágenes y música y recuperar material desde la Biblioteca. La landing debía presentar Tale Star a familias y docentes. Para la revisión usamos como criterio recorrer estos flujos con datos de prueba y comprobar que la landing estuviera publicada. Las [capturas de ejecución](#7215-execution-evidence-for-sprint-review) muestran los recorridos de autoría, imagen, música y Biblioteca del entorno local.
 
+| Dato | Registro del incremento |
+| --- | --- |
+| Periodo documentado | **30/09/2026–30/10/2026, hora de Lima**. Entre el commit del MVP de la API y el corte que usamos para registrar la revisión del primer incremento. |
+| Reunión de planificación | El registro versionado del sprint no incluye acta con fecha, hora, lugar o asistentes. El tablero y las tareas recogen el trabajo que quedó documentado en los repositorios. |
+| Revisión del incremento | El 30 de octubre incorporamos el objetivo, el tablero, las capturas de ejecución y la documentación de la API. [Planificación y tablero](https://github.com/Tale-Star/docs/commit/b3dee2c) · [Evidencia de ejecución](https://github.com/Tale-Star/docs/commit/c058b6b). |
+| Suma de Story Points | **247 SP** en las 96 historias de usuario del tablero, al sumar sus valores del [Product Backlog](#34-product-backlog). Las nueve historias técnicas aportan otros 63 SP al inventario general del producto. |
+| Puntos en Done | **170 SP** en 70 historias. La suma describe el estado del tablero al corte. La capacidad y velocidad comprometidas al inicio requieren el registro de planificación original. |
+
+| Fecha (Lima) | Hito | Evidencia |
+| --- | --- | --- |
+| 30/09/2026 | MVP de la API y contenedores de API y worker. | [MVP `59bcb49`](https://github.com/Tale-Star/backend/commit/59bcb49) · [Contenedores `efecb87`](https://github.com/Tale-Star/backend/commit/efecb87). |
+| 01/10/2026 | Integración de cuenta, imágenes, cuentos, música y Biblioteca en la web. | [Autenticación `5596456`](https://github.com/Tale-Star/frontend-web/commit/5596456) · [Web integrada `a176967`](https://github.com/Tale-Star/frontend-web/commit/a176967). |
+| 02/10/2026 | Implementación y primera publicación registrada de la landing. | [Landing `49daf24`](https://github.com/Tale-Star/landing-page/commit/49daf24a) · [Ejecución del workflow](https://github.com/Tale-Star/landing-page/actions/runs/37080846978). |
+| 26/10/2026 | Integración de los términos y del consentimiento en el registro web. | [PR #1](https://github.com/Tale-Star/frontend-web/pull/1) · [Merge `d48b11d`](https://github.com/Tale-Star/frontend-web/commit/d48b11d). |
+| 30/10/2026 | Corte de revisión del MVP y registro del tablero. | [Informe `b3dee2c`](https://github.com/Tale-Star/docs/commit/b3dee2c) · [Capturas y API `c058b6b`](https://github.com/Tale-Star/docs/commit/c058b6b). |
+
+<a id="7212-sprint-backlog-1"></a>
 #### 7.2.1.2. Sprint Backlog 1
 
-El tablero agrupa las historias del incremento por estado al 30 de octubre y las vincula con los recorridos que ejecutamos en el entorno local.
+El tablero del corte conserva la prioridad y las estimaciones del Product Backlog. Jorge registró la primera versión en SVG el 30 de octubre y el 13 de noviembre enlazó la versión Kanban en PNG. Ambas imágenes están versionadas. [Tablero en GitHub](sprint-1.md#7212-sprint-backlog-1) · [Primera versión](https://github.com/Tale-Star/docs/blob/b3dee2c/imgs/diagrams/sprint1-evidence-board.svg) · [Versión Kanban](https://github.com/Tale-Star/docs/blob/6ec39d9/imgs/diagrams/sprint1-board.png).
 
-<p align="center"><img src="imgs/diagrams/sprint1-board.png" alt="Tablero de Sprint 1 reconstruido desde los repositorios al 30/10/2026" title="Sprint 1 — tablero kanban" width="100%" /></p>
+![Tablero del Sprint 1 con los estados del corte del 30 de octubre de 2026](imgs/diagrams/sprint1-board.png)
 
-| Estado de código al 30/10/2026 | Historias / capacidad y evidencia localizada |
-| :--- | :--- |
-| **Implementación observada** | US01–US02: registro e inicio de sesión. US05–US17 y US19–US25: recursos reutilizables y flujo de configuración/generación/revisión de imágenes. US26–US41: creación de historias y páginas. US42–US62: configuración, generación y reproducción/descarga de música. US63–US65, US67–US69 y US73: consulta, búsqueda, apertura, favoritos e historial de biblioteca. US74–US75, US78 y US82–US84: perfil y controles de PIN/modo infantil presentes en distintos grados. US91–US94: contenido principal de la landing. |
-| **Parcial, no comprobado o con criterio pendiente** | US03–US04 y US76: recordar acceso/recuperación o cambio de contraseña no aparecen como flujos implementados. US18, US66 y US70–US72: no se confirmó el comportamiento completo de guardar configuración sin generar, reordenar o editar/regenerar desde la biblioteca. US77 y US79–US81: apariencia y gestión de planes no se acreditan con el MVP revisado. US95–US96: la landing muestra CTA “Próximamente” sin destino configurado. |
-| **Diseño del primer incremento** | US85–US90. Los wireframes y el prototipo muestran el recorrido inicial de lectura con AR. La [implementación Android y su prueba](#sprint2-ar-demo) corresponden al Sprint 2. |
-| **Trabajo técnico habilitador observado** | API modular, SQLite WAL y migraciones Alembic; endpoints REST y esquema OpenAPI; jobs asíncronos para generación; almacenamiento local de medios; integración de frontend, autenticación y biblioteca; configuración Docker Compose para API y worker. |
+| Estado al corte | Historias | SP | Alcance |
+| --- | ---: | ---: | --- |
+| Done | **70** | **170** | Cuenta, elementos creativos, generación de imagen y música, autoría, Biblioteca y contenido de la landing. |
+| In Review | 5 | 19 | Guardado de configuraciones, reordenamiento y modificación o regeneración desde la Biblioteca. |
+| In Progress | 8 | 16 | Accesos desde la landing, perfil, PIN y modo infantil. |
+| To Do | 13 | 42 | Recuperación de acceso, preferencias y planes, y lectura AR, cuyo diseño se documentó en el primer incremento. |
+| **Total** | **96** | **247** | Historias del tablero al 30/10/2026. |
 
-Las historias relacionadas se vinculan al incremento mediante su identificador. Los aportes de implementación se detallan en [7.2.1.8](#7218-team-collaboration-insights-during-sprint).
+Las 70 historias en Done se distribuyen en cuenta (US01–US02, 6 SP), elementos reutilizables (US05–US08, 10 SP), imágenes (US09–US17 y US19–US25, 38 SP), cuentos (US26–US41, 40 SP), música (US42–US62, 49 SP), Biblioteca (US63–US65, US67–US69 y US73, 19 SP) y landing (US91–US94, 8 SP). El desglose usa los estados del tablero y los puntos de cada historia del Product Backlog.
 
-| Historias | Tarea y responsable de ejecución | Evidencia |
-| --- | --- | --- |
-| US01–US02 | Mariano Moises Oblitas Davila integró el registro y el inicio de sesión en la web. | [Integración de autenticación](https://github.com/Tale-Star/frontend-web/commit/5596456) |
-| US05–US25 y US26–US41 | Mariano Moises Oblitas Davila integró la solicitud de imágenes y la edición de cuentos. | [Imágenes y cuentos](https://github.com/Tale-Star/frontend-web/commit/9e57878) |
-| US42–US62 | Mariano Moises Oblitas Davila conectó la interfaz de generación de música. | [Generación musical](https://github.com/Tale-Star/frontend-web/commit/b6ea032) |
-| US91–US94 | Jorge Luis Diaz Fiestas elaboró el diseño general de la landing y su adaptación. | [Diseño de landing](https://github.com/Tale-Star/docs/commit/d70980d) |
-| US85–US90 | Ricardo Fernando Cardenas Minaya documentó los flujos de lectura AR y el prototipo del primer incremento. | [Flujos y prototipo](https://github.com/Tale-Star/docs/commit/7f75b8f) |
+La matriz vincula cada tarea con su responsable de ejecución y una entrega en Git. Las horas son estimaciones retrospectivas de cada tarea. Se estiman según el alcance del cambio, su integración y su comprobación, de forma independiente de los Story Points.
+
+| Historia | Tarea | Responsable y fecha (Lima) | Estimación (h) | Evidencia y estado |
+| --- | --- | --- | ---: | --- |
+| US01–US02, TS01 | S1-T01. Publicar el MVP de la API e integrar registro y acceso en la web. | Mariano Moises Oblitas Davila, 30/09–01/10 | 10 | Done. [API](https://github.com/Tale-Star/backend/commit/59bcb49) · [Web](https://github.com/Tale-Star/frontend-web/commit/5596456). |
+| US19, US26–US41, TS03–TS04 | S1-T02. Conectar la solicitud de imágenes y la edición de cuentos. | Mariano Moises Oblitas Davila, 01/10 | 12 | Done. [Integración](https://github.com/Tale-Star/frontend-web/commit/9e57878). |
+| US42–US62, TS05 | S1-T03. Conectar la configuración y solicitud de música desde la web. | Mariano Moises Oblitas Davila, 01/10 | 8 | Done. [Integración](https://github.com/Tale-Star/frontend-web/commit/b6ea032). |
+| US63–US65, US67–US69, US73 | S1-T04. Integrar la consulta y recuperación de recursos en la Biblioteca. | Mariano Moises Oblitas Davila, 01/10 | 6 | Done. [Web integrada](https://github.com/Tale-Star/frontend-web/commit/a176967). |
+| US91–US94 | S1-T05. Implementar la landing en Vue y configurar su publicación en GitHub Pages. | Jorge Luis Diaz Fiestas, 02/10 | 8 | Done. [Implementación](https://github.com/Tale-Star/landing-page/commit/49daf24a) · [Workflow](https://github.com/Tale-Star/landing-page/commit/e49631b0). |
+| US01 | S1-T06. Añadir términos y consentimiento al formulario de registro. | Ricardo Fernando Cardenas Minaya, 26/10 | 4 | Done. [PR #1](https://github.com/Tale-Star/frontend-web/pull/1). |
+| Transversal | S1-T07. Documentar la guía de estilo general, web y móvil. | Diego Antonio Seijas Vasquez, 02/10 | 4 | Done. [Guía de estilo](https://github.com/Tale-Star/docs/commit/ca549f7). |
+| US85–US90 | S1-T08. Documentar recorridos y prototipo de lectura AR para apoyar el desarrollo posterior. | Ricardo Fernando Cardenas Minaya, 30/10 | 6 | Diseño entregado. [Flujos y prototipo](https://github.com/Tale-Star/docs/commit/7f75b8f). |
+| Transversal | S1-T09. Registrar cambios, inventario de pruebas, capturas locales y evidencia de Swagger. | Ariana Huapaya Buitron, 30/10 | 5 | Done. [Evidencias](https://github.com/Tale-Star/docs/commit/c058b6b). |
+| Transversal | S1-T10. Documentar la publicación de la landing, el estado de los servicios y los aportes del equipo. | Fabiola Dayane Becerra Llempen, 30/10 | 4 | Done. [Despliegue y colaboración](https://github.com/Tale-Star/docs/commit/33f9f13). |
+| Transversal | S1-T11. Actualizar el registro de versiones y los aportes del Student Outcome. | Diego Antonio Seijas Vasquez, 30/10 | 3 | Done. [Registro](https://github.com/Tale-Star/docs/commit/5487061). |
+| Transversal | S1-T12. Documentar la configuración del proyecto y los estados del tablero. | Jorge Luis Diaz Fiestas, 30/10 | 4 | Done. [SCM y tablero](https://github.com/Tale-Star/docs/commit/b3dee2c). |
+
+La [colaboración del Sprint 1](#7218-team-collaboration-insights-during-sprint) reúne los aportes por integrante. En el segundo incremento se verificaron la publicación de la web y la API, el APK conectado y la lectura AR en un teléfono compatible.
 
 #### 7.2.1.3. Development Evidence for Sprint Review
 
@@ -4277,7 +4310,8 @@ La tabla reúne los cambios del incremento, con fecha y autor de cada commit. Ma
 | `frontend-web` | `9e57878` — 01/10/2026 — `vr700` | Integración de creación de imágenes e historias. |
 | `frontend-web` | `b6ea032` — 01/10/2026 — `vr700` | Integración de generación musical. |
 | `frontend-web` | `a176967` — 01/10/2026 — `vr700` | Aplicación web integrada con backend. |
-| `frontend-web` | `366ddf1`, `d48b11d` — 26/10/2026 — Ricardo Cardenas | Consentimiento de registro/términos y merge del PR #1 desde `develop`. |
+| `frontend-web` | [366ddf1](https://github.com/Tale-Star/frontend-web/commit/366ddf1) y [d48b11d](https://github.com/Tale-Star/frontend-web/commit/d48b11d), 26/10/2026 (Lima), Ricardo Fernando Cardenas Minaya | Términos y consentimiento en el registro. [PR #1](https://github.com/Tale-Star/frontend-web/pull/1) desde `develop`. |
+| `landing-page` | [49daf24](https://github.com/Tale-Star/landing-page/commit/49daf24a) y [e49631b](https://github.com/Tale-Star/landing-page/commit/e49631b0), 02/10/2026 (Lima), Jorge Luis Diaz Fiestas | Implementación en Vue y flujo de despliegue. [Primera publicación registrada](https://github.com/Tale-Star/landing-page/actions/runs/37080846978). |
 | `backend` | `bb39932`, `59bcb49` — 30/09/2026 — `vr700` | Pruebas de base del backend y publicación del MVP de la API. |
 | `backend` | `d4056f3`, `efecb87` — 30/09/2026 — `vr700` | Documentación de la API y contenedores para API/worker. |
 | `backend` | `8a1ed45`, `603d153` — 01–02/10/2026 — `vr700` | Preparación de despliegue y configuración de descargas de modelos/prompts. |
@@ -4325,7 +4359,7 @@ En el primer incremento publicamos la [landing en GitHub Pages](https://tale-sta
 | --- | --- |
 | Diego Antonio Seijas Vasquez | Guías de estilo y navegación de la landing y del informe. [Registro del aporte](https://github.com/Tale-Star/docs/commit/5487061). |
 | Jorge Luis Diaz Fiestas | Diseño de la landing, gestión de configuración y organización del tablero del Sprint 1. [Tablero](https://github.com/Tale-Star/docs/commit/ed60ec4). |
-| Ricardo Fernando Cardenas Minaya | Base de la aplicación móvil y trabajo de realidad aumentada. Documentación de los recorridos y del prototipo. [Base Android](https://github.com/Tale-Star/frontend-mobile/commit/608f48d) · [Prototipo](https://github.com/Tale-Star/docs/commit/7f75b8f). |
+| Ricardo Fernando Cardenas Minaya | Integró los términos y el consentimiento en el registro web y documentó los recorridos y el prototipo de lectura AR. [PR de registro](https://github.com/Tale-Star/frontend-web/pull/1) · [Prototipo](https://github.com/Tale-Star/docs/commit/7f75b8f). |
 | Mariano Moises Oblitas Davila | Implementación e integración de la aplicación web y del backend. [MVP de API](https://github.com/Tale-Star/backend/commit/59bcb49) · [Historial de web](https://github.com/Tale-Star/frontend-web/commits/main/). |
 | Ariana Huapaya Buitron | Evidencias de desarrollo, pruebas, ejecución y servicios de la API. [Registro del aporte](https://github.com/Tale-Star/docs/commit/c058b6b). |
 | Fabiola Dayane Becerra Llempen | Documentación del despliegue y de los resultados del incremento. [Registro del aporte](https://github.com/Tale-Star/docs/commit/33f9f13). |
@@ -4354,7 +4388,16 @@ Este corte del Sprint 2 reúne evidencia de desarrollo, pruebas locales y valida
 
 #### 7.2.2.1. Sprint Planning 2
 
-El objetivo del segundo incremento fue conectar la web y Android a una demo pública con cuentas, cuentos, PIN parental y Biblioteca persistente.
+Nuestro objetivo fue conectar la web y Android a una demo pública con cuentas, cuentos, PIN parental y Biblioteca persistente, y comprobar el uso de AR en Android.
+
+| Fecha de la evidencia (Lima) | Avance | Registro |
+| --- | --- | --- |
+| 06/11/2026 | Ricardo Fernando Cardenas Minaya incorpora la base del cliente Android. | [Frontend móvil `608f48d`](https://github.com/Tale-Star/frontend-mobile/commit/608f48d) |
+| 14/11/2026 | Mariano Moises Oblitas Davila integra el anclaje en AR de cuentos recuperados del backend. | [Frontend móvil `cf243a0`](https://github.com/Tale-Star/frontend-mobile/commit/cf243a0) |
+| 28/11/2026 | Mariano incorpora la creación de medios y cuentos en Android y optimiza el modelo de imagen residente en el entorno local. | [Frontend móvil `badadad`](https://github.com/Tale-Star/frontend-mobile/commit/badadad) · [Backend `59bd8af`](https://github.com/Tale-Star/backend/commit/59bd8af) |
+| 29/11/2026 | Mariano integra Supabase, la web en Vercel y el APK conectado. El equipo registra la comprobación del incremento. | [Backend `c92dbe3`](https://github.com/Tale-Star/backend/commit/c92dbe3) · [Web `6efb29f`](https://github.com/Tale-Star/frontend-web/commit/6efb29f) · [APK `07b8322`](https://github.com/Tale-Star/frontend-mobile/commit/07b8322) · [Informe `2f49a21`](https://github.com/Tale-Star/docs/commit/2f49a21) |
+
+Consideramos cumplido el recorrido de entrega cuando el adulto puede entrar, configurar o validar el PIN, guardar y volver a abrir un cuento y recuperar su Biblioteca con el APK conectado. Para comprobar la persistencia reiniciamos la API y el worker y recuperamos los datos y archivos. La lectura AR tiene su propia prueba en un teléfono compatible. La evidencia técnica del incremento abarca del 6 al 29 de noviembre.
 
 #### 7.2.2.2. Sprint Backlog 2
 
