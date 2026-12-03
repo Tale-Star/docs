@@ -1186,6 +1186,28 @@ Bruno participa en el aprendizaje de sus hijos y en la elección de su contenido
   <img src="imgs/interviews/entrevista3segmento1.png" alt="Evidencia de la entrevista a Bruno Ontón, padre" title="Entrevista 2 — Segmento Padres y Cuidadores: Bruno Ontón" width="850" />
 </p>
 
+<a id="entrevista-4-segmento-1"></a>
+#### Entrevista 4 — Janiria Buitron
+
+| Dato | Información |
+| :--- | :--- |
+| Edad | 60 años |
+| Ocupación | Persona dedicada al Hogar |
+| Rol | Cuidadora de dos niños (4 y 9 años) |
+| Entrevistador | Ariana Huapaya |
+| Timing | 00:00 – 09:44 |
+| Registro | [Video de la entrevista](https://drive.google.com/file/d/1yFksb9hzE7LTo4aH3OEZcLG0rwlA5ggW/view?usp=sharing) |
+
+Janiria Buitrón, de 60 años, participa en el cuidado y aprendizaje de sus dos nietos, para lo cual busca videos educativos en YouTube, principalmente canciones que les permitan aprender de manera sencilla y entretenida. Entre los contenidos que suele buscar se encuentran canciones relacionadas con los sentidos y las partes del cuerpo vinculadas a ellos, como las manos y la boca, ya que considera que estos recursos facilitan la comprensión de los niños. Para encontrar material adecuado, revisa diferentes sitios y plataformas, escucha los videos y analiza su contenido antes de seleccionarlo. En ocasiones tiene dificultades para identificar recursos apropiados para la edad y el tema que desea enseñar, por lo que prefiere dejar de lado aquellos que no cumplen con sus expectativas y buscar alternativas. Cuando encuentra un video con información útil, pero que no se ajusta completamente a sus necesidades, suele recortarlo y conservar únicamente las partes que considera importantes. Considera que los videos y las canciones son los formatos más útiles porque presentan la información de forma sencilla y ayudan a captar la atención de los niños. No suele crear materiales desde cero; generalmente utiliza recursos existentes y realiza pequeñas modificaciones, especialmente cuando los videos son demasiado largos. Su principal dificultad es el tiempo que dedica a buscar y revisar el contenido, pues prefiere visualizar los videos completos para asegurarse de que sean educativos y apropiados, en lugar de confiar únicamente en sus títulos o descripciones. Respecto al uso de inteligencia artificial, comenta que la ha probado en algunas ocasiones, aunque los resultados no siempre han sido de su agrado, por lo que suele repetir sus solicitudes dos o tres veces hasta obtener algo que le resulte útil. Considera que una aplicación que permita crear cuentos ilustrados, imágenes y canciones según un objetivo educativo sería de gran utilidad, ya que podría obtener directamente el material que necesita sin tener que buscar entre diferentes videos. Asimismo, considera importante poder revisar y definir los personajes, las acciones, los objetos y los textos antes de presentar el contenido a los niños, así como modificar los elementos que no considere adecuados. De esta manera, podría adaptar las historias y sus imágenes para que respondan mejor a lo que desea enseñar y sean fáciles de comprender para sus nietos.
+<p align="center">
+  <img src="imgs/interviews/entrevista4segmento1.png" alt="Evidencia de la entrevista a Janiria Buitron, cuidador" title="Entrevista 4 — Segmento Padres y Cuidadores: Janiria Buitron" width="850" />
+</p>
+
+
+
+
+
+
 **Segmento objetivo 2: Docentes**
 
 <a id="entrevista-1-segmento-2"></a>
