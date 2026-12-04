@@ -10,10 +10,10 @@ Nuestro objetivo fue entregar un MVP web conectado a una API para que el adulto 
 | Dato | Registro del incremento |
 | --- | --- |
 | Periodo documentado | **30/09/2026–30/10/2026, hora de Lima**. Entre el commit del MVP de la API y el corte que usamos para registrar la revisión del primer incremento. |
-| Reunión de planificación | El registro versionado del sprint no incluye acta con fecha, hora, lugar o asistentes. El tablero y las tareas recogen el trabajo que quedó documentado en los repositorios. |
+| Evidencia de planificación | El tablero del Sprint 1 y los commits registran las tareas, sus responsables y los avances del incremento. |
 | Revisión del incremento | El 30 de octubre incorporamos el objetivo, el tablero, las capturas de ejecución y la documentación de la API. [Planificación y tablero](https://github.com/Tale-Star/docs/commit/b3dee2c) · [Evidencia de ejecución](https://github.com/Tale-Star/docs/commit/c058b6b). |
 | Suma de Story Points | **247 SP** en las 96 historias de usuario del tablero, al sumar sus valores del [Product Backlog](README.md#34-product-backlog). Las nueve historias técnicas aportan otros 63 SP al inventario general del producto. |
-| Puntos en Done | **170 SP** en 70 historias. La suma describe el estado del tablero al corte. La capacidad y velocidad comprometidas al inicio requieren el registro de planificación original. |
+| Puntos en Done | **170 SP** en 70 historias. Son los puntos de las historias terminadas en el corte del 30 de octubre. |
 
 | Fecha (Lima) | Hito | Evidencia |
 | --- | --- | --- |

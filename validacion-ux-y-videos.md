@@ -152,7 +152,7 @@ La grabación muestra el recorrido de una persona adulta desde el inicio de sesi
 <a id="video-about-the-team"></a>
 ## Video About-the-Team
 
-La grabación presenta la necesidad educativa, el trabajo de investigación con ambos segmentos y las decisiones que llevaron de Lean UX al diseño y la implementación. El equipo explica cómo delimitó la autoría, la generación multimedia, la identidad y la Biblioteca. Los seis integrantes describen sus aportes y los aprendizajes del proyecto. La duración que indica el reproductor es **10 min 43 s**.
+En la grabación presentamos la necesidad educativa, los hallazgos de ambos segmentos y las decisiones que tomamos desde Lean UX hasta la implementación. Explicamos cómo delimitamos la autoría, la generación multimedia, la identidad y la Biblioteca. Cada integrante describe sus aportes y aprendizajes. El video dura **10 min 43 s**.
 
 [![Vista previa oficial del video About-the-Team](https://i.ytimg.com/vi/uPa1ZUtRjZY/hqdefault.jpg)](https://youtu.be/uPa1ZUtRjZY)
 
