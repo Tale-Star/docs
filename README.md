@@ -1159,6 +1159,7 @@ Marjorie acompaña el aprendizaje de una niña de 7 años, principalmente cuando
 | Dato | Información |
 | :--- | :--- |
 | Edad | 28 años |
+| Departamento | Lima |
 | Distrito | Por confirmar |
 | Ocupación | Cuidador de niños |
 | Rol | Cuidador de un niño de 5 años |
@@ -1177,6 +1178,7 @@ Sebastián acompaña el aprendizaje de un niño de 5 años, ayudándolo con sus 
 | Dato | Información |
 | :--- | :--- |
 | Edad | 30 años |
+| Departamento | Lima |
 | Distrito | Por confirmar |
 | Ocupación | Mecánico |
 | Rol | Padre de dos hijos (12 y 7 años) |
@@ -1195,14 +1197,15 @@ Bruno participa en el aprendizaje de sus hijos y en la elección de su contenido
 | Dato | Información |
 | :--- | :--- |
 | Edad | 60 años |
+| Departamento | Lima |
 | Distrito | Por confirmar |
 | Ocupación | Labores del hogar |
-| Rol | Abuela y cuidadora de dos nietos (4 y 9 años) |
+| Rol | Abuela y cuidadora de tres nietos (3, 4 y 9 años) |
 | Entrevistadora | Ariana Huapaya |
 | Timing | 00:00 – 09:44 |
 | Registro | [Video de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQA9iSV0IZc8SrUzw25knglGAYxZ9a9lGAs152sgQAFnktw) |
 
-Janiria Buitrón, de 60 años, participa en el cuidado y aprendizaje de sus dos nietos, para lo cual busca videos educativos en YouTube, principalmente canciones que les permitan aprender de manera sencilla y entretenida. Entre los contenidos que suele buscar se encuentran canciones relacionadas con los sentidos y las partes del cuerpo vinculadas a ellos, como las manos y la boca, ya que considera que estos recursos facilitan la comprensión de los niños. Para encontrar material adecuado, revisa diferentes sitios y plataformas, escucha los videos y analiza su contenido antes de seleccionarlo. En ocasiones tiene dificultades para identificar recursos apropiados para la edad y el tema que desea enseñar, por lo que prefiere dejar de lado aquellos que no cumplen con sus expectativas y buscar alternativas. Cuando encuentra un video con información útil, pero que no se ajusta completamente a sus necesidades, suele recortarlo y conservar únicamente las partes que considera importantes. Considera que los videos y las canciones son los formatos más útiles porque presentan la información de forma sencilla y ayudan a captar la atención de los niños. No suele crear materiales desde cero; generalmente utiliza recursos existentes y realiza pequeñas modificaciones, especialmente cuando los videos son demasiado largos. Su principal dificultad es el tiempo que dedica a buscar y revisar el contenido, pues prefiere visualizar los videos completos para asegurarse de que sean educativos y apropiados, en lugar de confiar únicamente en sus títulos o descripciones. Respecto al uso de inteligencia artificial, comenta que la ha probado en algunas ocasiones, aunque los resultados no siempre han sido de su agrado, por lo que suele repetir sus solicitudes dos o tres veces hasta obtener algo que le resulte útil. Considera que una aplicación que permita crear cuentos ilustrados, imágenes y canciones según un objetivo educativo sería de gran utilidad, ya que podría obtener directamente el material que necesita sin tener que buscar entre diferentes videos. Asimismo, considera importante poder revisar y definir los personajes, las acciones, los objetos y los textos antes de presentar el contenido a los niños, así como modificar los elementos que no considere adecuados. De esta manera, podría adaptar las historias y sus imágenes para que respondan mejor a lo que desea enseñar y sean fáciles de comprender para sus nietos.
+Janiria busca videos educativos en YouTube para sus tres nietos. Usa sobre todo canciones que les enseñan a identificar partes de la cara, como la oreja, la nariz y el ojo. Lo que más tiempo le toma es buscar y revisar. Ve los videos completos antes de compartirlos y, si solo necesita una parte, recorta el fragmento que le sirve. Adapta materiales con poca frecuencia y suele partir de lo que encuentra. Ha probado herramientas de inteligencia artificial y, cuando el resultado no le convence, repite la solicitud dos o tres veces. Una herramienta de creación le serviría para preparar un recurso sobre el tema que quiere enseñar. Antes de mostrarlo, quiere revisar y ajustar los personajes, las acciones, los objetos y el texto.
 <p align="center">
   <img src="imgs/interviews/entrevista4segmento1.png" alt="Evidencia de la entrevista a Janiria Buitrón, cuidadora" title="Entrevista 4 — Segmento Padres y Cuidadores: Janiria Buitrón" width="850" />
 </p>
@@ -1274,28 +1277,20 @@ Diandra utiliza recursos digitales en distintas áreas curriculares y ha emplead
 <a id="223-analisis-de-entrevistas"></a>
 ### 2.2.3. Análisis de entrevistas
 
-Los tres padres/cuidadores entrevistados utilizan Google y YouTube como punto de partida cuando necesitan explicar o reforzar un tema. Revisan el material antes de presentarlo, ya que encuentran diferencias de nivel, vocabulario, duración o cantidad de estímulos. Cuando el recurso no encaja, buscan otra alternativa, combinan formatos o complementan la explicación personalmente. Para este segmento, el objetivo es encontrar con rapidez contenido apropiado para el niño sin perder el control sobre lo que se muestra.
+Los porcentajes describen las menciones en cada segmento de las siete entrevistas. Para relacionarlos con los arquetipos, registramos la conducta o necesidad y el caso que la ejemplifica.
 
-También se observa una apertura prudente hacia herramientas de inteligencia artificial. Los cuidadores las han utilizado como punto de partida para ideas, explicaciones o imágenes, pero señalan la necesidad de revisar la exactitud y adecuación del resultado. Las imágenes, cuentos y canciones se valoran por su capacidad para apoyar la comprensión y el recuerdo, no como sustitutos del acompañamiento adulto.
+**Padres y cuidadores (4 entrevistas).** Los cuatro recurren a YouTube (100 %) y dos también mencionan Google (50 %), Marjorie y Sebastián. Los cuatro describen qué hacen cuando un recurso no encaja (100 %). Marjorie combina un video con imágenes, Sebastián utiliza solo la parte pertinente o busca otro recurso, Bruno complementa el video con una explicación y Janiria recorta el fragmento que necesita después de ver la grabación completa. Marjorie, Sebastián y Janiria (75 %) mencionan dificultades para encontrar material acorde a la edad o el nivel. Bruno señala que la duración y el formato pueden hacer que su hijo pierda la atención.
 
-La entrevista a Bruno Ontón agrega la perspectiva de un padre cuyo tiempo disponible está condicionado por el trabajo. En su experiencia, los videos animados de matemáticas para su hijo menor no siempre logran mantener su atención, por lo que identifica como necesidad recursos más breves, interactivos o que permitan pintar. También considera especialmente útiles las canciones con subtítulos para que los niños puedan cantar. Aunque ha utilizado inteligencia artificial para crear una imagen destinada a colorear, recurre principalmente a materiales disponibles en YouTube porque no dispone de tiempo suficiente para adaptar o crear recursos propios. Este caso refuerza la importancia de ofrecer contenido fácil de seleccionar, revisar y ajustar, así como formatos que favorezcan la participación activa del niño.
+Los cuatro han probado herramientas de inteligencia artificial (100 %), para generar explicaciones, ideas o imágenes. Marjorie revisa el resultado, Sebastián duda de la exactitud o adecuación de algunas respuestas y Janiria repite la solicitud cuando el resultado no le sirve. Sebastián, Bruno y Janiria (75 %) destacan las canciones como un formato útil. Estos hallazgos orientan el arquetipo hacia un adulto que selecciona y ajusta recursos para un niño concreto. Para ese perfil, priorizamos elegir personajes y revisar las ilustraciones página por página antes de presentar el cuento.
 
-Las tres docentes entrevistadas confirman que los recursos digitales son parte habitual de la preparación y el desarrollo de sus clases. Cuentos, imágenes, canciones, fichas y presentaciones se utilizan para contextualizar contenidos, captar la atención de los estudiantes y reforzar actividades de aprendizaje.
+**Docentes (3 entrevistas).** Las tres integran recursos digitales en sus clases, describen trabajo de búsqueda o edición y reportan dificultades con los resultados generados por inteligencia artificial (100 % en cada caso). Sara estimó de dos a tres horas para preparar materiales, incluidas la búsqueda y la corrección. Diandra estimó de 50 a 60 minutos para seleccionar imágenes. Roxana explicó que retirar fondos y editar recursos prolonga la preparación. Esos tiempos corresponden a tareas distintas. Roxana y Diandra (67 %) describieron cómo una configuración guiada ayudaría a formular las indicaciones. Las tres (100 %) vieron potencial en usar la realidad aumentada como actividad complementaria.
 
-El patrón más consistente es el tiempo invertido en localizar, adaptar o elaborar materiales adecuados. Sara indicó que el proceso puede demandar entre dos y tres horas; Diandra señaló que la búsqueda de imágenes apropiadas puede requerir entre 50 y 60 minutos; y Roxana describió actividades adicionales, como retirar fondos y editar recursos, que prolongan la preparación. La disponibilidad de contenido no elimina el trabajo docente: los recursos deben corresponder al objetivo de la actividad, al nivel de los estudiantes y a los criterios de calidad visual de cada caso.
-
-También se identificó una necesidad clara de control sobre el contenido generado. Las participantes reportaron personajes poco consistentes, características incorrectas y cambios no deseados al iterar imágenes generadas con inteligencia artificial. Estas experiencias refuerzan que la generación automática, por sí sola, no resulta suficiente para un contexto educativo: el docente necesita revisar el resultado y conservar la posibilidad de ajustar personajes, escenarios, objetos y otros elementos relevantes antes de incorporarlo a clase.
-
-Las entrevistas muestran además que redactar instrucciones eficaces para herramientas de inteligencia artificial puede convertirse en una barrera. Roxana tuvo que ajustar varias veces sus indicaciones para obtener el resultado esperado, mientras que Diandra destacó el valor de estructurar mejor la descripción. Este hallazgo respalda el enfoque de Tale Star basado en configuraciones guiadas, donde el docente puede definir elementos concretos de una escena o cuento sin depender exclusivamente de la elaboración de prompts técnicos.
-
-Finalmente, las participantes valoraron la realidad aumentada como una experiencia complementaria para incrementar la interacción y la atención durante actividades con niños. Su utilidad se entiende como un recurso de apoyo a cuentos ya preparados, no como sustituto de la planificación pedagógica ni de la revisión del adulto.
-
-En ambos segmentos, la disponibilidad de contenido no evita el esfuerzo de buscar, evaluar y adaptar. Los cuidadores priorizan adecuación y acompañamiento individual; los docentes, además, enfrentan una preparación recurrente y la necesidad de relacionar cada material con un objetivo de clase. Estos hallazgos alimentan Needfinding y Requirements: respaldan la prioridad de configuraciones guiadas, revisión y edición por el adulto, reutilización en Biblioteca y generación visual o musical como apoyo a contenido cuyo texto es definido por el usuario. La realidad aumentada se mantiene como una experiencia complementaria de lectura móvil.
+La preparación recurrente de materiales en el aula respalda el arquetipo docente y la decisión de organizar personajes, escenarios y cuentos en la biblioteca para poder reutilizarlos. Los casos de ambos segmentos respaldan el editor guiado y la revisión previa por un adulto. La lectura en realidad aumentada responde al interés de las docentes por agregar interacción a un cuento ya preparado.
 
 <a id="23-needfinding"></a>
 ## 2.3. Needfinding
 
-Needfinding transforma los hallazgos de seis entrevistas —tres a padres/cuidadores y tres a docentes— en representaciones de los dos segmentos objetivo. Los artefactos sintetizan comportamientos actuales, necesidades, dificultades y criterios de decisión observados; no representan funcionalidades futuras de Tale Star.
+Los artefactos de Needfinding se elaboraron a partir de las seis entrevistas iniciales, tres por segmento. La cuarta entrevista con una cuidadora amplió el análisis de 2.2.3 y reforzó la necesidad de revisar y recortar recursos antes de mostrarlos a los niños. Los artefactos sintetizan comportamientos, dificultades y criterios de selección de los dos segmentos.
 
 Los User Personas, la User Task Matrix, los Empathy Maps y los As-Is Scenario Maps se elaboraron a partir de patrones repetidos en los registros de entrevistas. Estos resultados alimentan los requisitos del Capítulo III al identificar dónde se concentran el esfuerzo de búsqueda, la necesidad de adaptación y la importancia de revisar el contenido antes de utilizarlo.
 
@@ -4622,12 +4617,13 @@ El registro reúne cinco entrevistas de validación, dos con padres o cuidadores
 | Segmento | Padres y cuidadores |
 | Relación con niños | Madre de dos niños |
 | Edades de sus hijos | 3 y 5 años |
+| Departamento | Lima |
 | Distrito | Por confirmar |
 | Entrevistadora | Fabiola Dayane Becerra Llempen |
 | Inicio y duración | 00:00:03, duración 00:03:42 |
 | Registro | [Video de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQCUYjo7PunjRaDeXMjE6usyASEFYTjIBxzbFAJBVaYh6Jw) |
 
-Sintia consideró sencillo crear el cuento página por página y señaló que podría incluir personajes que sus hijos prefieren, como el conejito de peluche de su hija. Opinó que las ilustraciones pueden ayudar a los niños a reconocer animales y personas, y que el contenido debe ajustarse a la edad. Le pareció útil modificar o regenerar partes del cuento y expresó que le gustaría contar con más ilustraciones. Indicó que Tale Star podría ayudarle a conversar con su hija mediante historias ilustradas y que la usaría a diario o semanalmente para motivar a sus hijos y acompañar su aprendizaje. Lo que más destacó fue poder usar palabras propias para revisar y practicar el cuento en casa, jugar con la historia y animar a los niños a leer.
+Después de ver la demostración, Sintia consideró sencillo armar un cuento página por página. Pondría en la historia el conejito de peluche de su hija y escribiría con sus propias palabras para poder leer, conversar y jugar con el cuento en casa. Valoró la posibilidad de modificar o regenerar las ilustraciones y pidió más apoyo visual para que sus hijos reconozcan animales y personas. Señaló que la cantidad de ilustraciones dependería de la edad del niño. También estimó que encontrar en un mismo cuento las imágenes que necesita para conversar con su hija le ahorraría tiempo. Dijo que lo usaría a diario o semanalmente.
 
 ![Registro de la entrevista con Sintia Micaela Olivera y Fabiola Becerra](imgs/interviews/validation/validacion-padre-1-sintia.jpg)
 
@@ -4640,14 +4636,16 @@ Sintia consideró sencillo crear el cuento página por página y señaló que po
 | Segmento | Padres y cuidadores |
 | Relación con niños | Cuidadora de niños |
 | Edades de los niños | Por confirmar |
+| Departamento | Lima |
 | Distrito | Por confirmar |
+| Fecha de la entrevista | Por confirmar |
 | Entrevistador | Jorge Luis Diaz Fiestas |
-| Inicio y duración | Por confirmar |
+| Inicio y duración de la grabación | 00:00:00. Duración total 00:21:15, incluida la demostración |
 | Registro | [Video de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQDJ3aav95cGRJTPclTx6YwoAQqDJ8bIgLQu-T2IJu8u86I) |
 
-Alondra conoció Tale Star mediante el video About-the-Product. Le pareció una plataforma creativa que no se limita a la lectura, porque también permite crear imágenes y música. Lo que más le llamó la atención fue crear cuentos personalizados eligiendo personajes y situaciones, ya que considera que así los niños se interesan más por leer. Señaló que mantener la atención de los niños es difícil porque se distraen o prefieren jugar con el celular, y que una plataforma con imágenes y música podría captarla mejor. Consideró que personalizar personajes, emociones y escenarios ayuda a que cada niño se sienta identificado, y que Tale Star podría fortalecer su imaginación, creatividad, comprensión lectora y el reconocimiento de emociones. Calificó como muy importante el PIN parental para evitar que los niños cambien la configuración o el contenido sin supervisión. Como mejoras propuso voces que narren los cuentos, para que los niños puedan escucharlos sin que un adulto los lea, y más opciones de personalización según la edad. Indicó que la usaría como complemento para contar historias y enseñar valores, y que la recomendaría a otros padres y cuidadores. No indicó una frecuencia concreta de uso.
+Alondra observó el video About-the-Product y luego respondió preguntas sobre el recorrido. Destacó la creación de cuentos porque elegir personajes, emociones y situaciones cercanas a los niños podría despertar su interés por leer. Contó que le cuesta mantener su atención cuando prefieren jugar con el celular y que usaría imágenes y música al contar historias y enseñar valores. Valoró el PIN parental para evitar cambios de configuración o de contenido sin supervisión. Propuso añadir voces para que los niños pudieran escuchar los cuentos y ampliar las opciones de personalización por edad. Dijo que usaría la herramienta como apoyo en el cuidado y que la recomendaría a otros padres y cuidadores.
 
-[![Miniatura del video de la entrevista de validación con Alondra](https://i.ytimg.com/vi/-hVkaKWuzJU/hqdefault.jpg)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQDJ3aav95cGRJTPclTx6YwoAQqDJ8bIgLQu-T2IJu8u86I)
+[![Captura de la entrevista de validación con Alondra](imgs/interviews/validation/validacion-padre-2-alondra.jpg)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQDJ3aav95cGRJTPclTx6YwoAQqDJ8bIgLQu-T2IJu8u86I)
 
 **Segmento objetivo 2: Docentes**
 
@@ -4707,6 +4705,14 @@ Sara consideró sencillo el proceso porque las herramientas están visibles y lo
 <p align="center">
   <img src="imgs/interviews/validation/validacion-docente-3-sara.png" alt="Captura de la entrevista de validación a Sara Dávila" title="Entrevista de validación 3 — Sara Dávila, segmento Docentes" width="850" />
 </p>
+
+**Análisis por segmento**
+
+Las dos cuidadoras valoraron personalizar el cuento con personajes significativos para el niño. Sintia propuso usar sus propias palabras y añadir más ilustraciones para acompañar la lectura. Alondra priorizó el control parental y sugirió ofrecer narración con voces y opciones diferenciadas por edad. Estas respuestas respaldan que el adulto pueda adaptar y revisar cada página. La narración por voz queda como propuesta de mejora.
+
+Las tres docentes valoraron organizar o reutilizar elementos para preparar materiales. Roxana destacó reunirlos en un solo lugar y señaló que necesitaría familiarizarse con el flujo. Diandra destacó que regenerar una imagen permite corregirla desde una base y coincidió con Alondra en pedir narración. Sara explicó cómo usar cuentos personalizados para motivar una clase y suscitar preguntas o finales alternativos. Para este segmento, la biblioteca y la edición de elementos guardados responden a la necesidad de reutilizar los recursos para distintos objetivos de aula.
+
+Las entrevistas recogen apreciaciones tras una demostración. Para comprobar autonomía y ahorro de tiempo, la siguiente sesión debe registrar el desempeño individual al editar una página, recuperar un cuento de la biblioteca y salir del modo infantil. La lectura con realidad aumentada requiere una tarea en Android que mida si la persona puede colocar el cuento y pasar de página sin asistencia.
 
 <a id="733-evaluaciones-segun-heuristicas"></a>
 ### 7.3.3. Evaluaciones según heurísticas
@@ -5113,7 +5119,7 @@ La Landing Page de Tale Star está publicada en [GitHub Pages](https://tale-star
 | Numeración UX | Se documenta equivalencia entre la lista de Hito 3 y la numeración sin duplicados del ejemplo. |
 | Prototipos | [Recorridos web y Android en GitHub Pages](https://tale-star.github.io/docs/prototypes/applications/). Las capturas y grabaciones están en 6.5. |
 | Despliegue | Web Application en Vercel, API en Azure, registros en Supabase y APK Android conectado. Evidencias en 7.2.2.5 y 7.2.2.7. |
-| Validación y videos | 7.3.2 registra entrevistas de validación y 7.3.3 documenta la revisión heurística. La sección 7.4 y las conclusiones reúnen los videos del producto y del equipo publicados en YouTube. |
+| Validación y videos | 7.3.2 registra las entrevistas de validación y 7.3.3 documenta la revisión heurística. La sección 7.4 y las conclusiones incluyen About-the-Product y About-the-Team en Microsoft Stream y YouTube. El anexo [Videos de Exposiciones](#anexo-videos-de-exposiciones) reúne las grabaciones de TB1, TP, TB2 y TF. |
 | Planificación y pruebas | El objetivo y tablero del primer incremento están en 7.2.1. La [suite del cierre](#7224-testing-suite-evidence-for-sprint-review) registra pruebas de unidad, integración y aceptación con sus resultados y el commit de prueba. |
 
 La revisión conserva la trazabilidad del Hito 3. El Sprint 2 documenta la validación del despliegue y las pruebas de ejecución posteriores.
@@ -5137,3 +5143,4 @@ Tale Star. (n.d.). *Video About The Product TaleStar* [Video]. YouTube. https://
 | TB1 | [Grabación institucional de TB1](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQCNVBr8CchcSKi1QVL-aOT1Ad6klGNcFjF4p_6T0iFsEL8) |
 | TP | [Grabación institucional de TP](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQAQloyZutH3QpCpmSNHwTDHAec4ZZ5nri4itvLNBU1edUk) |
 | TB2 (Hito 3) | [Grabación institucional de TB2](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQD8bnex068dTYtolkt-SdCRAamZRsx9eTOfa-JXEQvK7mo) |
+| TF (Trabajo Final) | [Grabación institucional de TF](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQDoCq5UxTflRY_tiq-vMrhKAZyk_IeUvQMGNzwN5XMssG8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=6oeeIe) |
