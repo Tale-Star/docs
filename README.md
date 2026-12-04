@@ -152,7 +152,6 @@ Mariano firma sus commits como `vr700`. GitHub muestra esa actividad en la cuent
       - [Entrevista 1 — Marjorie Mercado](#entrevista-1--marjorie-mercado)
       - [Entrevista 2 — Sebastián Ramírez](#entrevista-2--sebastián-ramírez)
       - [Entrevista 3 — Bruno Ontón](#entrevista-3--bruno-ontón)
-      - [Entrevista 4 — Janiria Buitrón](#entrevista-4-segmento-1)
       - [Entrevista 1 — Sara Davila](#entrevista-1--sara-davila)
       - [Entrevista 2 — Roxana Alvarado](#entrevista-2--roxana-alvarado)
       - [Entrevista 3 — Diandra Valle](#entrevista-3--diandra-valle)
@@ -354,6 +353,7 @@ Mariano firma sus commits como `vr700`. GitHub muestra esa actividad en la cuent
     - [7.3.2. Registro de Entrevistas](#732-registro-de-entrevistas)
       - [Entrevista 1 — Sintia Micaela Olivera](#validacion-entrevista-sintia-micaela-olivera)
       - [Entrevista 2 — Alondra](#validacion-entrevista-2-alondra)
+      - [Entrevista 3 — Janiria Buitrón](#validacion-entrevista-3-janiria-buitron)
       - [Entrevista 1 — Roxana Alvarado](#validacion-entrevista-1-roxana-alvarado)
       - [Entrevista 2 — Diandra Valle](#validacion-entrevista-2-diandra-valle)
       - [Entrevista 3 — Sara Dávila](#validacion-entrevista-3-sara-davila)
@@ -390,7 +390,7 @@ La tabla relaciona las evidencias del equipo con los criterios del ABET – EAC 
 
 | Criterio específico | Acciones realizadas | Conclusiones |
 | :--- | :--- | :--- |
-| **3.c1.** Comunica oralmente sus ideas y/o resultados con objetividad a público de diferentes especialidades y niveles jerárquicos, en el marco del desarrollo de un proyecto en ingeniería. | **Entregas anteriores — planificación de exposición:**<br>Seijas Vasquez, Diego Antonio — tenía previsto presentar los mapas As-Is y To-Be.<br><br>Diaz Fiestas, Jorge Luis — tenía previsto presentar las entrevistas y los hallazgos de Needfinding del segmento docente.<br><br>Cardenas Minaya, Ricardo Fernando — tenía previsto presentar el Impact Map, el Product Backlog y los diagramas C4.<br><br>Oblitas Davila, Mariano Moises — tenía previsto presentar el análisis de entrevistas docentes y la consolidación documental.<br><br>Huapaya Buitron, Ariana — tenía previsto presentar los User Personas, Empathy Maps y el análisis estratégico y táctico de Identity & Access (5.3).<br><br>Becerra Llempen, Fabiola Dayane — tenía previsto presentar los recursos visuales y los artefactos de Strategic DDD y C4.<br><br>**TP1:** Seijas Vasquez, Diego Antonio; Diaz Fiestas, Jorge Luis; Cardenas Minaya, Ricardo Fernando; Oblitas Davila, Mariano Moises; Huapaya Buitron, Ariana; y Becerra Llempen, Fabiola Dayane participaron por igual en la discusión oral y revisión conjunta del EventStorming, explicando el flujo completo del dominio (1/6 del aporte cada integrante). No se atribuyen eventos o tarjetas individuales porque el trabajo se realizó simultáneamente; esta actividad evidencia coordinación oral interna y no sustituye la exposición a otras audiencias.<br><br>**TB2 (Hito 3, semana 12):** Los seis integrantes aportaron material documental para comunicar sus resultados. El registro de una contribución escrita no acredita una intervención oral individual.<br><br>**TB2:** Los videos de exposición se listan en [Videos de Exposiciones](#anexo-videos-de-exposiciones); este informe no asigna segmentos individuales por video.<br><br>**TF:**<br>**Jorge Luis Diaz Fiestas:** presentó Tale Star a una cuidadora del segmento Padres y cuidadores mediante el video About-the-Product y condujo la entrevista de validación registrada en [7.3.2](#validacion-entrevista-2-alondra). Relación con 3.c1: Explicó el objetivo de la entrevista y el funcionamiento de la plataforma a una persona sin formación técnica, y recogió su opinión sobre la utilidad, el control parental y las mejoras. | Los enlaces de exposición de TP, TB1 y TB2 se reúnen en [Videos de Exposiciones](#anexo-videos-de-exposiciones). El informe conserva como evidencia de TP1 la discusión oral conjunta de EventStorming. Las referencias a los videos documentan su disponibilidad; las intervenciones individuales se atribuyen solo cuando los registros las identifican.<br><br>**TF:** La entrevista de validación grabada evidencia comunicación oral con una usuaria del segmento Padres y cuidadores, ajena al equipo. |
+| **3.c1.** Comunica oralmente sus ideas y/o resultados con objetividad a público de diferentes especialidades y niveles jerárquicos, en el marco del desarrollo de un proyecto en ingeniería. | **Entregas anteriores — planificación de exposición:**<br>Seijas Vasquez, Diego Antonio — tenía previsto presentar los mapas As-Is y To-Be.<br><br>Diaz Fiestas, Jorge Luis — tenía previsto presentar las entrevistas y los hallazgos de Needfinding del segmento docente.<br><br>Cardenas Minaya, Ricardo Fernando — tenía previsto presentar el Impact Map, el Product Backlog y los diagramas C4.<br><br>Oblitas Davila, Mariano Moises — tenía previsto presentar el análisis de entrevistas docentes y la consolidación documental.<br><br>Huapaya Buitron, Ariana — tenía previsto presentar los User Personas, Empathy Maps y el análisis estratégico y táctico de Identity & Access (5.3).<br><br>Becerra Llempen, Fabiola Dayane — tenía previsto presentar los recursos visuales y los artefactos de Strategic DDD y C4.<br><br>**TP1:** Seijas Vasquez, Diego Antonio; Diaz Fiestas, Jorge Luis; Cardenas Minaya, Ricardo Fernando; Oblitas Davila, Mariano Moises; Huapaya Buitron, Ariana; y Becerra Llempen, Fabiola Dayane participaron por igual en la discusión oral y revisión conjunta del EventStorming, explicando el flujo completo del dominio (1/6 del aporte cada integrante). No se atribuyen eventos o tarjetas individuales porque el trabajo se realizó simultáneamente; esta actividad evidencia coordinación oral interna y no sustituye la exposición a otras audiencias.<br><br>**TB2 (Hito 3, semana 12):** Los seis integrantes aportaron material documental para comunicar sus resultados. El registro de una contribución escrita no acredita una intervención oral individual.<br><br>**TB2:** Los videos de exposición se listan en [Videos de Exposiciones](#anexo-videos-de-exposiciones); este informe no asigna segmentos individuales por video.<br><br>**TF:**<br>**Jorge Luis Diaz Fiestas:** presentó Tale Star a una cuidadora del segmento Padres y cuidadores mediante el video About-the-Product y condujo la entrevista de validación registrada en [7.3.2](#validacion-entrevista-2-alondra). Relación con 3.c1: Explicó el objetivo de la entrevista y el funcionamiento de la plataforma a una persona sin formación técnica, y recogió su opinión sobre la utilidad, el control parental y las mejoras. | Los enlaces de exposición de TB1, TP, TB2 y TF se reúnen en [Videos de Exposiciones](#anexo-videos-de-exposiciones). El informe conserva como evidencia de TP1 la discusión oral conjunta de EventStorming. Las referencias a los videos documentan su disponibilidad; las intervenciones individuales se atribuyen solo cuando los registros las identifican.<br><br>**TF:** La entrevista de validación grabada evidencia comunicación oral con una usuaria del segmento Padres y cuidadores, ajena al equipo. |
 | **3.c2.** Comunica en forma escrita ideas y/o resultados con objetividad a público de diferentes especialidades y niveles jerárquicos, en el marco del desarrollo de un proyecto en ingeniería. | Seijas Vasquez, Diego Antonio — TB1: documentó los mapas As-Is y To-Be del informe.<br><br>Diaz Fiestas, Jorge Luis — TB1: registró entrevistas de padres/cuidadores y documentó artefactos de Needfinding del segmento docente.<br><br>Cardenas Minaya, Ricardo Fernando — TB1: incorporó evidencia del Impact Map, Product Backlog y diagramas C4.<br><br>Oblitas Davila, Mariano Moises — TB1: incorporó entrevistas y análisis del segmento docente, además de avances documentales del informe.<br><br>Huapaya Buitron, Ariana — TB1: incorporó User Personas, Empathy Maps y actualizaciones del Capítulo IV.<br><br>Becerra Llempen, Fabiola Dayane — TB1: incorporó y ajustó recursos visuales y documentación de Strategic DDD y C4.<br><br>TP1 — Oblitas Davila, Mariano Moises: documentó Creative Authoring y Generative Media (5.1–5.2) y sus diagramas; Huapaya Buitron, Ariana: documentó Identity & Access (5.3), sus capas y diagramas, además de contribuir al análisis estratégico; Seijas Vasquez, Diego Antonio: desarrolló Style Guidelines (6.1); Cardenas Minaya, Ricardo Fernando: documentó Content Library (5.4) e Information Architecture (6.2); Diaz Fiestas, Jorge Luis: elaboró Landing Page UI Design (6.3) y conclusiones; Becerra Llempen, Fabiola Dayane: desarrolló Applications UX/UI Design (6.4). Los seis también contribuyeron por igual al EventStorming y a la integración de los artefactos del Capítulo IV.<br><br>**TB2 (Hito 3, semana 12):**<br>**Diego Antonio Seijas Vasquez:** `docs: update week twelve outcome and report history` — actualizó Student Outcome ABET 3, el registro de versiones de Hito 3 y las notas de colaboración del informe. Además, el equipo reporta que corrigió enlaces de la Landing Page y enlaces/correcciones del documento de la entrega anterior. Relación con 3.c2: Sus correcciones ayudan a que los enlaces y el informe comuniquen la información de forma correcta y navegable. El commit y los aportes reportados sustentan comunicación escrita del proyecto; no demuestran por sí solos el dominio completo del criterio.<br><br>**Ricardo Fernando Cardenas Minaya:** `docs: document application flows and prototype` — documentó las capturas de la landing, los objetivos y pasos de wireflows, y el prototipo navegable de las secciones 6.3.3, 6.4.2 y 6.5. Relación con 3.c2: Comunicó por escrito el recorrido de usuario y distinguió la aplicación web existente de la propuesta móvil. El contenido facilita que lectores técnicos y no técnicos comprendan el alcance.<br><br>**Jorge Luis Diaz Fiestas:** `docs: document scm and sprint one planning` — documentó el entorno y control de código, el objetivo y el tablero del Sprint 1. Relación con 3.c2: Relacionó la configuración y los cambios del primer incremento con las historias del tablero.<br><br>**Ariana Huapaya Buitron:** `docs: add sprint development and api evidence` — añadió evidencia de desarrollo, inventario de pruebas, capturas de ejecución local y documentación de Swagger/API en 7.2.1.3–7.2.1.6. Relación con 3.c2: Explicó por escrito los servicios y la evidencia de ejecución, indicando que los generadores simulados no equivalen a una prueba con modelos reales.<br><br>**Fabiola Dayane Becerra Llempen:** `docs: document deployment and report conclusions` — documentó el estado de despliegue, colaboración de sprint, alcance de Sprint 2 y conclusiones/recomendaciones. Relación con 3.c2: Sintetizó el estado de disponibilidad y las limitaciones del producto para comunicar resultados y próximos pasos de forma objetiva.<br><br>**Mariano Moises Oblitas Davila:** `docs: add course references and repo appendix` — añadió referencias del curso y documentación técnica, y completó el anexo de repositorios. La identidad Git `vr700` corresponde a Mariano. En la revisión posterior de Hito 3 integró la recuperación del historial del Student Outcome, las evidencias de GitHub, el diseño táctico objetivo, los flujos por persona y la revisión de coherencia documental. Relación con 3.c2: Organizó por escrito las fuentes y ubicaciones del código para que el lector pueda verificar el informe y sus artefactos.<br><br>**TF:**<br>**Jorge Luis Diaz Fiestas:** documentó la entrevista de validación con Alondra en [7.3.2](#validacion-entrevista-2-alondra): datos de la participante, enlace a la grabación y síntesis de sus respuestas. Relación con 3.c2: Resumió por escrito la opinión de una usuaria no técnica, incluida la mejora que propuso (narración de los cuentos por voz), para contrastarla con las demás entrevistas de validación. | Los seis integrantes realizaron contribuciones escritas verificables mediante los commits del repositorio y la documentación consolidada en el informe. La trazabilidad entre entrevistas, artefactos de Needfinding, requisitos, backlog, decisiones arquitectónicas y diagramas permite que el lector comprenda el razonamiento que conecta el problema con la solución propuesta. La documentación distribuye los aportes del equipo sin perder coherencia editorial, emplea evidencia identificable y diferencia los hallazgos observados de los supuestos que deberán validarse en etapas posteriores. De este modo, el informe comunica el avance de Tale Star con suficiente claridad para su evaluación académica y para la comprensión de lectores técnicos. En TP1, la documentación táctica de Creative Authoring, Generative Media e Identity & Access, junto con los aportes de UX/UI, amplía esa evidencia escrita, mientras el EventStorming registra la explicación oral colaborativa del equipo.<br><br>**TB2 (Hito 3):** La documentación reúne los seis aportes iniciales de Hito 3 y diferencia las integraciones posteriores por sus autores y SHAs en el Registro de Versiones. Las correcciones de enlaces reportadas como aporte de Diego se mantienen diferenciadas del commit de integración de Mariano (`vr700`). Los commits y el informe respaldan comunicación escrita del proyecto; no se infieren intervenciones orales ni una evaluación global a partir del historial Git.<br><br>**TF:** El registro de validación del segmento Padres y cuidadores suma una síntesis escrita con enlace a su grabación. |
 
 Las acciones y conclusiones se acumulan por entrega. Las correcciones de enlaces de la landing y del informe anterior atribuidas a Diego se registran como información proporcionada por el equipo; los seis commits documentales iniciales no sustituyen la referencia a los commits de código donde se hicieron esas correcciones. La rúbrica ABET distingue comunicación oral y escrita; no se infiere una calificación automática a partir del número de commits.
@@ -530,7 +530,7 @@ La problemática aparece cuando un padre o docente necesita introducir, explicar
 
 Puede ser especialmente relevante cuando el contenido debe adaptarse a características particulares, como la edad del niño, sus intereses, personajes que reconoce, una situación específica o un tema poco cubierto por recursos existentes.
 
-Las [entrevistas de descubrimiento](#222-registro-de-entrevistas) muestran que esta situación aparece en ambos segmentos. La muestra cualitativa de cuatro padres o cuidadores y tres docentes permite describir sus experiencias.
+Las [entrevistas principales](#222-registro-de-entrevistas) muestran que esta situación aparece en ambos segmentos. La muestra cualitativa de tres padres o cuidadores y tres docentes permite describir sus experiencias.
 
 ##### **¿Dónde ocurre? (Where)**
 
@@ -1131,7 +1131,7 @@ Cada entrevista comprende hasta tres preguntas de introducción y diez preguntas
 <a id="222-registro-de-entrevistas"></a>
 ### 2.2.2. Registro de entrevistas
 
-El registro reúne siete entrevistas de descubrimiento con cuatro padres o cuidadores y tres docentes de educación inicial. Las entrevistas exploran cómo buscan, adaptan y crean recursos digitales para el aprendizaje y las actividades pedagógicas. Las seis entrevistas iniciales se grabaron con autorización de las personas participantes.
+El registro reúne seis entrevistas principales con tres padres o cuidadores y tres docentes de educación inicial. Las entrevistas exploran cómo buscan, adaptan y crean recursos digitales para el aprendizaje y las actividades pedagógicas. Las sesiones se grabaron con autorización de las personas participantes.
 
 **Segmento objetivo 1: Padres y cuidadores**
 
@@ -1190,30 +1190,6 @@ Bruno participa en el aprendizaje de sus hijos y en la elección de su contenido
 <p align="center">
   <img src="imgs/interviews/entrevista3segmento1.png" alt="Evidencia de la entrevista a Bruno Ontón, padre" title="Entrevista 3 — Segmento Padres y Cuidadores: Bruno Ontón" width="850" />
 </p>
-
-<a id="entrevista-4-segmento-1"></a>
-#### Entrevista 4 — Janiria Buitrón
-
-| Dato | Información |
-| :--- | :--- |
-| Edad | 60 años |
-| Departamento | Lima |
-| Distrito | Por confirmar |
-| Ocupación | Labores del hogar |
-| Rol | Abuela y cuidadora de tres nietos (3, 4 y 9 años) |
-| Entrevistadora | Ariana Huapaya |
-| Timing | 00:00 – 09:44 |
-| Registro | [Video de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQA9iSV0IZc8SrUzw25knglGAYxZ9a9lGAs152sgQAFnktw) |
-
-Janiria busca videos educativos en YouTube para sus tres nietos. Usa sobre todo canciones que les enseñan a identificar partes de la cara, como la oreja, la nariz y el ojo. Lo que más tiempo le toma es buscar y revisar. Ve los videos completos antes de compartirlos y, si solo necesita una parte, recorta el fragmento que le sirve. Adapta materiales con poca frecuencia y suele partir de lo que encuentra. Ha probado herramientas de inteligencia artificial y, cuando el resultado no le convence, repite la solicitud dos o tres veces. Una herramienta de creación le serviría para preparar un recurso sobre el tema que quiere enseñar. Antes de mostrarlo, quiere revisar y ajustar los personajes, las acciones, los objetos y el texto.
-<p align="center">
-  <img src="imgs/interviews/entrevista4segmento1.png" alt="Evidencia de la entrevista a Janiria Buitrón, cuidadora" title="Entrevista 4 — Segmento Padres y Cuidadores: Janiria Buitrón" width="850" />
-</p>
-
-
-
-
-
 
 **Segmento objetivo 2: Docentes**
 
@@ -1277,11 +1253,11 @@ Diandra utiliza recursos digitales en distintas áreas curriculares y ha emplead
 <a id="223-analisis-de-entrevistas"></a>
 ### 2.2.3. Análisis de entrevistas
 
-Los porcentajes describen las menciones en cada segmento de las siete entrevistas. Para relacionarlos con los arquetipos, registramos la conducta o necesidad y el caso que la ejemplifica.
+Los porcentajes describen las menciones en cada segmento de las seis entrevistas principales. Para relacionarlos con los arquetipos, identificamos las conductas y necesidades que se repiten en las respuestas.
 
-**Padres y cuidadores (4 entrevistas).** Los cuatro recurren a YouTube (100 %) y dos también mencionan Google (50 %), Marjorie y Sebastián. Los cuatro describen qué hacen cuando un recurso no encaja (100 %). Marjorie combina un video con imágenes, Sebastián utiliza solo la parte pertinente o busca otro recurso, Bruno complementa el video con una explicación y Janiria recorta el fragmento que necesita después de ver la grabación completa. Marjorie, Sebastián y Janiria (75 %) mencionan dificultades para encontrar material acorde a la edad o el nivel. Bruno señala que la duración y el formato pueden hacer que su hijo pierda la atención.
+**Padres y cuidadores (3 entrevistas).** Los tres recurren a YouTube (100 %) y dos también buscan en Google (67 %), Marjorie y Sebastián. Ambos encontraron dificultades para ajustar el material a la edad o al nivel del niño. Marjorie combina imágenes y videos, Sebastián usa solo el fragmento que le sirve o busca otro recurso y Bruno complementa el video con una explicación cuando su hijo pierde la atención.
 
-Los cuatro han probado herramientas de inteligencia artificial (100 %), para generar explicaciones, ideas o imágenes. Marjorie revisa el resultado, Sebastián duda de la exactitud o adecuación de algunas respuestas y Janiria repite la solicitud cuando el resultado no le sirve. Sebastián, Bruno y Janiria (75 %) destacan las canciones como un formato útil. Estos hallazgos orientan el arquetipo hacia un adulto que selecciona y ajusta recursos para un niño concreto. Para ese perfil, priorizamos elegir personajes y revisar las ilustraciones página por página antes de presentar el cuento.
+Los tres han probado herramientas de inteligencia artificial (100 %) para generar explicaciones, ideas o imágenes. Marjorie revisa el material y Sebastián indicó que algunas respuestas pueden ser poco adecuadas para un niño pequeño. Sebastián y Bruno mencionaron las canciones como un formato útil (67 %). Estos hallazgos orientan el arquetipo hacia un adulto que selecciona y ajusta recursos para un niño concreto. Para ese perfil, priorizamos elegir personajes y revisar las ilustraciones página por página antes de presentar el cuento.
 
 **Docentes (3 entrevistas).** Las tres integran recursos digitales en sus clases, describen trabajo de búsqueda o edición y reportan dificultades con los resultados generados por inteligencia artificial (100 % en cada caso). Sara estimó de dos a tres horas para preparar materiales, incluidas la búsqueda y la corrección. Diandra estimó de 50 a 60 minutos para seleccionar imágenes. Roxana explicó que retirar fondos y editar recursos prolonga la preparación. Esos tiempos corresponden a tareas distintas. Roxana y Diandra (67 %) describieron cómo una configuración guiada ayudaría a formular las indicaciones. Las tres (100 %) vieron potencial en usar la realidad aumentada como actividad complementaria.
 
@@ -1290,7 +1266,7 @@ La preparación recurrente de materiales en el aula respalda el arquetipo docent
 <a id="23-needfinding"></a>
 ## 2.3. Needfinding
 
-Los artefactos de Needfinding se elaboraron a partir de las seis entrevistas iniciales, tres por segmento. La cuarta entrevista con una cuidadora amplió el análisis de 2.2.3 y reforzó la necesidad de revisar y recortar recursos antes de mostrarlos a los niños. Los artefactos sintetizan comportamientos, dificultades y criterios de selección de los dos segmentos.
+Los artefactos de Needfinding se elaboraron a partir de las seis entrevistas principales, tres por segmento. Sintetizan comportamientos, dificultades y criterios de selección de padres, cuidadores y docentes.
 
 Los User Personas, la User Task Matrix, los Empathy Maps y los As-Is Scenario Maps se elaboraron a partir de patrones repetidos en los registros de entrevistas. Estos resultados alimentan los requisitos del Capítulo III al identificar dónde se concentran el esfuerzo de búsqueda, la necesidad de adaptación y la importancia de revisar el contenido antes de utilizarlo.
 
@@ -4561,9 +4537,9 @@ Ricardo aportó la base de Android y el recorrido de AR. Mariano integró el ser
 <a id="731-diseno-de-entrevistas-de-validacion"></a>
 ### 7.3.1. Diseño de entrevistas de validación
 
-El diseño de las entrevistas de validación busca conocer la percepción de padres, cuidadores y docentes después de observar una demostración del funcionamiento de Tale Star. Las entrevistas serán semiestructuradas e individuales, y el mismo recorrido de demostración se presentará antes de formular las preguntas principales para cada segmento.
+Las entrevistas de validación buscan conocer la percepción de padres, cuidadores y docentes sobre Tale Star. El guion semiestructurado recoge cómo preparan materiales educativos y qué valoran de la propuesta. Las preguntas sobre el funcionamiento se apoyan en un recorrido de demostración cuando la sesión lo incluye.
 
-Cada entrevista comienza con preguntas de introducción para contextualizar la experiencia de la persona participante. Luego de la demostración, se realizan las preguntas principales sobre facilidad de uso, adecuación del contenido, utilidad y oportunidades de mejora. Se pueden solicitar ejemplos para profundizar las respuestas sin cambiar las preguntas centrales del guion.
+Las preguntas iniciales contextualizan la experiencia de la persona participante. El guion aborda la utilidad, la adecuación del contenido y las oportunidades de mejora. En las sesiones con demostración, también se pregunta por la facilidad de uso que percibió cada participante.
 
 ### Segmento 1: Padres y cuidadores
 
@@ -4604,7 +4580,7 @@ Cada entrevista comienza con preguntas de introducción para contextualizar la e
 <a id="732-registro-de-entrevistas"></a>
 ### 7.3.2. Registro de Entrevistas
 
-El registro reúne cinco entrevistas de validación, dos con padres o cuidadores y tres con docentes. Las síntesis recogen sus apreciaciones después de ver una demostración de Tale Star.
+El registro reúne seis entrevistas de validación, tres con padres o cuidadores y tres con docentes. Las fichas recogen la percepción de la propuesta y las apreciaciones sobre los recorridos presentados durante las sesiones.
 
 **Segmento objetivo 1: Padres y cuidadores**
 
@@ -4646,6 +4622,26 @@ Después de ver la demostración, Sintia consideró sencillo armar un cuento pá
 Alondra observó el video About-the-Product y luego respondió preguntas sobre el recorrido. Destacó la creación de cuentos porque elegir personajes, emociones y situaciones cercanas a los niños podría despertar su interés por leer. Contó que le cuesta mantener su atención cuando prefieren jugar con el celular y que usaría imágenes y música al contar historias y enseñar valores. Valoró el PIN parental para evitar cambios de configuración o de contenido sin supervisión. Propuso añadir voces para que los niños pudieran escuchar los cuentos y ampliar las opciones de personalización por edad. Dijo que usaría la herramienta como apoyo en el cuidado y que la recomendaría a otros padres y cuidadores.
 
 [![Captura de la entrevista de validación con Alondra](imgs/interviews/validation/validacion-padre-2-alondra.jpg)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQDJ3aav95cGRJTPclTx6YwoAQqDJ8bIgLQu-T2IJu8u86I)
+
+<a id="validacion-entrevista-3-janiria-buitron"></a>
+#### Entrevista 3 — Janiria Buitrón
+
+| Dato | Información |
+| :--- | :--- |
+| Edad | 60 años |
+| Departamento | Lima |
+| Distrito | Por confirmar |
+| Ocupación | Labores del hogar |
+| Segmento | Padres y cuidadores |
+| Relación con niños | Abuela y cuidadora de tres nietos (3, 4 y 9 años) |
+| Entrevistadora | Ariana Huapaya |
+| Inicio y duración | 00:00:00 de la grabación, duración 00:09:44 |
+| Registro | [Video de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQA9iSV0IZc8SrUzw25knglGAYxZ9a9lGAs152sgQAFnktw) |
+
+Janiria busca videos educativos en YouTube para sus tres nietos. Usa sobre todo canciones que les enseñan a identificar partes de la cara, como la oreja, la nariz y el ojo. Lo que más tiempo le toma es buscar y revisar. Ve los videos completos antes de compartirlos y, si solo necesita una parte, recorta el fragmento que le sirve. Adapta materiales con poca frecuencia y suele partir de lo que encuentra. Ha probado herramientas de inteligencia artificial y, cuando el resultado no le convence, repite la solicitud dos o tres veces. Una herramienta de creación le serviría para preparar un recurso sobre el tema que quiere enseñar. Antes de mostrarlo, quiere revisar y ajustar los personajes, las acciones, los objetos y el texto.
+<p align="center">
+  <img src="imgs/interviews/entrevista4segmento1.png" alt="Evidencia de la entrevista a Janiria Buitrón, cuidadora" title="Entrevista de validación 3 — Segmento Padres y Cuidadores: Janiria Buitrón" width="850" />
+</p>
 
 **Segmento objetivo 2: Docentes**
 
@@ -4708,11 +4704,11 @@ Sara consideró sencillo el proceso porque las herramientas están visibles y lo
 
 **Análisis por segmento**
 
-Las dos cuidadoras valoraron personalizar el cuento con personajes significativos para el niño. Sintia propuso usar sus propias palabras y añadir más ilustraciones para acompañar la lectura. Alondra priorizó el control parental y sugirió ofrecer narración con voces y opciones diferenciadas por edad. Estas respuestas respaldan que el adulto pueda adaptar y revisar cada página. La narración por voz queda como propuesta de mejora.
+Las tres participantes del segmento de padres y cuidadores valoraron contar con materiales ajustados a sus niños. Micaela propuso usar sus propias palabras y añadir ilustraciones para acompañar la lectura. Alondra valoró el control parental y sugirió ofrecer narración por voz y más opciones según la edad. Janiria consideró útil preparar materiales para un objetivo concreto y poder revisar personajes, acciones, objetos y textos antes de mostrarlos a sus nietos. Su respuesta se refiere a la propuesta de creación, planteada durante la entrevista. Las tres respuestas respaldan que el adulto pueda adaptar y revisar el material.
 
 Las tres docentes valoraron organizar o reutilizar elementos para preparar materiales. Roxana destacó reunirlos en un solo lugar y señaló que necesitaría familiarizarse con el flujo. Diandra destacó que regenerar una imagen permite corregirla desde una base y coincidió con Alondra en pedir narración. Sara explicó cómo usar cuentos personalizados para motivar una clase y suscitar preguntas o finales alternativos. Para este segmento, la biblioteca y la edición de elementos guardados responden a la necesidad de reutilizar los recursos para distintos objetivos de aula.
 
-Las entrevistas recogen apreciaciones tras una demostración. Para comprobar autonomía y ahorro de tiempo, la siguiente sesión debe registrar el desempeño individual al editar una página, recuperar un cuento de la biblioteca y salir del modo infantil. La lectura con realidad aumentada requiere una tarea en Android que mida si la persona puede colocar el cuento y pasar de página sin asistencia.
+Las respuestas expresan utilidad y facilidad percibidas. Para comprobar autonomía y ahorro de tiempo, la siguiente sesión debe registrar el desempeño individual al editar una página, recuperar un cuento de la biblioteca y salir del modo infantil. La lectura con realidad aumentada requiere una tarea en Android que mida si la persona puede colocar el cuento y pasar de página sin asistencia.
 
 <a id="733-evaluaciones-segun-heuristicas"></a>
 ### 7.3.3. Evaluaciones según heurísticas
@@ -5047,13 +5043,13 @@ Tale Star. (n.d.). *Landing page* [Repositorio de código fuente]. GitHub. https
 <a id="anexo-b-entrevistas"></a>
 ## Anexo B. Entrevistas
 
+### Entrevistas principales
+
 Tale Star. (n.d.). *Entrevista 1: Marjorie, segmento padres y cuidadores* [Video]. Microsoft Stream. https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQAuh99hTh2qRKMx6I6-T8pKAf6S1MfL703AmardkHpPpMw
 
 Tale Star. (n.d.). *Entrevista 2: Sebastián Ramírez, segmento padres y cuidadores* [Video]. Microsoft Stream. https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQAaSMwf20taQqz1gVzQcceIAWwl5gsNVblT00weFF1QH8M
 
 Tale Star. (n.d.). *Entrevista 3: Bruno Ontón, segmento padres y cuidadores* [Video]. Microsoft Stream. https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQAaQF1ElH3RSoOEUO9Kq-UNAQd6Rr26rTxHsilBMCbir34
-
-Tale Star. (n.d.). *Entrevista 4: Janiria Buitrón, segmento padres y cuidadores* [Video]. Microsoft Stream. https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQA9iSV0IZc8SrUzw25knglGAYxZ9a9lGAs152sgQAFnktw
 
 Tale Star. (n.d.). *Entrevista 1: Sara Davila, segmento docentes* [Video]. Microsoft Stream. https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQDTrjralpxJSoA-KNhJnXSCAX1femnYy_OdEzuehF9TTpc
 
@@ -5061,15 +5057,19 @@ Tale Star. (n.d.). *Entrevista 2: Roxana Alvarado, segmento docentes* [Video]. M
 
 Tale Star. (n.d.). *Entrevista 3: Diandra Valle, segmento docentes* [Video]. Microsoft Stream. https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQAm6BmgqkrdRYyqK10MEl_5AbZeRJdK_EjZeQdWs0SfbsQ
 
+### Entrevistas de validación
+
+Tale Star. (n.d.). *Entrevista de validación 1: Sintia Micaela Olivera, segmento padres y cuidadores* [Video]. Microsoft Stream. https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQCUYjo7PunjRaDeXMjE6usyASEFYTjIBxzbFAJBVaYh6Jw
+
+Tale Star. (n.d.). *Entrevista de validación 2: Alondra, segmento padres y cuidadores* [Video]. Microsoft Stream. https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQDJ3aav95cGRJTPclTx6YwoAQqDJ8bIgLQu-T2IJu8u86I
+
+Tale Star. (n.d.). *Entrevista de validación 3: Janiria Buitrón, segmento padres y cuidadores* [Video]. Microsoft Stream. https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQA9iSV0IZc8SrUzw25knglGAYxZ9a9lGAs152sgQAFnktw
+
 Tale Star. (n.d.). *Entrevista de validación 1: Roxana Alvarado, segmento docentes* [Video]. Microsoft Stream. https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQBIUbc2ZaTiSbD1Wo42ePbwAXXtcOhqjS2CqrCADwJLmHA
 
 Tale Star. (n.d.). *Entrevista de validación 2: Diandra Valle, segmento docentes* [Video]. Microsoft Stream. https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQDH5duZQDysTZw9i2RY2JFoATdmBH8PhF7JvMF8OZN2tPI
 
 Tale Star. (n.d.). *Entrevista de validación 3: Sara Dávila, segmento docentes* [Video]. Microsoft Stream. https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQAt9_bCWl5EToCvhi8JEsgyASxJNFsxWfInsv2xiUL9kF4
-
-Tale Star. (n.d.). *Entrevista de validación 1: Sintia Micaela Olivera, segmento padres y cuidadores* [Video]. Microsoft Stream. https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQCUYjo7PunjRaDeXMjE6usyASEFYTjIBxzbFAJBVaYh6Jw
-
-Tale Star. (n.d.). *Entrevista de validación 2: Alondra, segmento padres y cuidadores* [Video]. Microsoft Stream. https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQDJ3aav95cGRJTPclTx6YwoAQqDJ8bIgLQu-T2IJu8u86I
 
 <a id="anexo-c-desplegables"></a>
 ## Anexo C. Desplegables
