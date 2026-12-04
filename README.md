@@ -152,6 +152,7 @@ Mariano firma sus commits como `vr700`. GitHub muestra esa actividad en la cuent
       - [Entrevista 1 — Marjorie Mercado](#entrevista-1--marjorie-mercado)
       - [Entrevista 2 — Sebastián Ramírez](#entrevista-2--sebastián-ramírez)
       - [Entrevista 3 — Bruno Ontón](#entrevista-3--bruno-ontón)
+      - [Entrevista 4 — Janiria Buitrón](#entrevista-4-segmento-1)
       - [Entrevista 1 — Sara Davila](#entrevista-1--sara-davila)
       - [Entrevista 2 — Roxana Alvarado](#entrevista-2--roxana-alvarado)
       - [Entrevista 3 — Diandra Valle](#entrevista-3--diandra-valle)
@@ -529,7 +530,7 @@ La problemática aparece cuando un padre o docente necesita introducir, explicar
 
 Puede ser especialmente relevante cuando el contenido debe adaptarse a características particulares, como la edad del niño, sus intereses, personajes que reconoce, una situación específica o un tema poco cubierto por recursos existentes.
 
-Las entrevistas realizadas confirman que esta situación aparece en ambos segmentos, aunque su frecuencia no se estima estadísticamente con una muestra cualitativa de seis participantes: tres padres o cuidadores y tres docentes.
+Las [entrevistas de descubrimiento](#222-registro-de-entrevistas) muestran que esta situación aparece en ambos segmentos. La muestra cualitativa de cuatro padres o cuidadores y tres docentes permite describir sus experiencias.
 
 ##### **¿Dónde ocurre? (Where)**
 
@@ -1130,7 +1131,7 @@ Cada entrevista comprende hasta tres preguntas de introducción y diez preguntas
 <a id="222-registro-de-entrevistas"></a>
 ### 2.2.2. Registro de entrevistas
 
-Las seis entrevistas fueron registradas con autorización de las personas participantes. Los siguientes registros documentan la experiencia de tres padres o cuidadores y tres docentes de educación inicial respecto a la búsqueda, adaptación y creación de recursos digitales para el aprendizaje y las actividades pedagógicas.
+El registro reúne siete entrevistas de descubrimiento con cuatro padres o cuidadores y tres docentes de educación inicial. Las entrevistas exploran cómo buscan, adaptan y crean recursos digitales para el aprendizaje y las actividades pedagógicas. Las seis entrevistas iniciales se grabaron con autorización de las personas participantes.
 
 **Segmento objetivo 1: Padres y cuidadores**
 
@@ -1158,6 +1159,7 @@ Marjorie acompaña el aprendizaje de una niña de 7 años, principalmente cuando
 | Dato | Información |
 | :--- | :--- |
 | Edad | 28 años |
+| Distrito | Por confirmar |
 | Ocupación | Cuidador de niños |
 | Rol | Cuidador de un niño de 5 años |
 | Entrevistador | Jorge Díaz |
@@ -1175,6 +1177,7 @@ Sebastián acompaña el aprendizaje de un niño de 5 años, ayudándolo con sus 
 | Dato | Información |
 | :--- | :--- |
 | Edad | 30 años |
+| Distrito | Por confirmar |
 | Ocupación | Mecánico |
 | Rol | Padre de dos hijos (12 y 7 años) |
 | Entrevistador | Ricardo Cardenas |
@@ -1183,24 +1186,25 @@ Sebastián acompaña el aprendizaje de un niño de 5 años, ayudándolo con sus 
 
 Bruno participa en el aprendizaje de sus hijos y en la elección de su contenido digital solo cuando su trabajo se lo permite, ya que a veces lo hace él y otras su esposa. En su experiencia más reciente buscó reforzar matemáticas básicas, como sumar y restar, para su hijo menor, a quien le cuesta el tema. Para eso recurrió a videos animados de YouTube. Su principal dificultad no fue tanto que el contenido no fuera apropiado para la edad, sino cómo estaba planteado el video: su hijo menor suele distraerse incluso con un video de matemáticas, por lo que le serviría un recurso más corto o uno en el que pueda pintar. Cuando el material no se ajusta, se lo explica él mismo al final, en tono de broma para que el niño se divierta. Considera que las canciones son el formato más útil por ser interactivas, sobre todo las que muestran la letra como subtítulos para que los niños canten. Adapta, combina o crea material propio muy poco: lo que más le limita es el tiempo, porque le gustaría hacerlo pero su trabajo no se lo permite, y tampoco se considera lo bastante creativo, por lo que recurre a lo que ya está en YouTube. Ha usado inteligencia artificial una vez, para crear una imagen que sus hijos pudieran pintar y así desarrollar su habilidad con el lápiz y los colores, y no comentó preocupaciones al respecto. Le parecería útil una aplicación o programa que le permita elegir qué quiere que su hijo vea, escuche o con qué interactúe, y la usaría sobre todo cuando esté en casa con él. Sobre definir los elementos de un cuento antes de usarlo, mencionó que le gustaría incluir personajes con los que su hijo pueda identificarse o personajes que ya existen, como los héroes de Marvel.
 <p align="center">
-  <img src="imgs/interviews/entrevista3segmento1.png" alt="Evidencia de la entrevista a Bruno Ontón, padre" title="Entrevista 2 — Segmento Padres y Cuidadores: Bruno Ontón" width="850" />
+  <img src="imgs/interviews/entrevista3segmento1.png" alt="Evidencia de la entrevista a Bruno Ontón, padre" title="Entrevista 3 — Segmento Padres y Cuidadores: Bruno Ontón" width="850" />
 </p>
 
 <a id="entrevista-4-segmento-1"></a>
-#### Entrevista 4 — Janiria Buitron
+#### Entrevista 4 — Janiria Buitrón
 
 | Dato | Información |
 | :--- | :--- |
 | Edad | 60 años |
-| Ocupación | Persona dedicada al Hogar |
-| Rol | Cuidadora de dos niños (4 y 9 años) |
-| Entrevistador | Ariana Huapaya |
+| Distrito | Por confirmar |
+| Ocupación | Labores del hogar |
+| Rol | Abuela y cuidadora de dos nietos (4 y 9 años) |
+| Entrevistadora | Ariana Huapaya |
 | Timing | 00:00 – 09:44 |
 | Registro | [Video de la entrevista](https://drive.google.com/file/d/1yFksb9hzE7LTo4aH3OEZcLG0rwlA5ggW/view?usp=sharing) |
 
 Janiria Buitrón, de 60 años, participa en el cuidado y aprendizaje de sus dos nietos, para lo cual busca videos educativos en YouTube, principalmente canciones que les permitan aprender de manera sencilla y entretenida. Entre los contenidos que suele buscar se encuentran canciones relacionadas con los sentidos y las partes del cuerpo vinculadas a ellos, como las manos y la boca, ya que considera que estos recursos facilitan la comprensión de los niños. Para encontrar material adecuado, revisa diferentes sitios y plataformas, escucha los videos y analiza su contenido antes de seleccionarlo. En ocasiones tiene dificultades para identificar recursos apropiados para la edad y el tema que desea enseñar, por lo que prefiere dejar de lado aquellos que no cumplen con sus expectativas y buscar alternativas. Cuando encuentra un video con información útil, pero que no se ajusta completamente a sus necesidades, suele recortarlo y conservar únicamente las partes que considera importantes. Considera que los videos y las canciones son los formatos más útiles porque presentan la información de forma sencilla y ayudan a captar la atención de los niños. No suele crear materiales desde cero; generalmente utiliza recursos existentes y realiza pequeñas modificaciones, especialmente cuando los videos son demasiado largos. Su principal dificultad es el tiempo que dedica a buscar y revisar el contenido, pues prefiere visualizar los videos completos para asegurarse de que sean educativos y apropiados, en lugar de confiar únicamente en sus títulos o descripciones. Respecto al uso de inteligencia artificial, comenta que la ha probado en algunas ocasiones, aunque los resultados no siempre han sido de su agrado, por lo que suele repetir sus solicitudes dos o tres veces hasta obtener algo que le resulte útil. Considera que una aplicación que permita crear cuentos ilustrados, imágenes y canciones según un objetivo educativo sería de gran utilidad, ya que podría obtener directamente el material que necesita sin tener que buscar entre diferentes videos. Asimismo, considera importante poder revisar y definir los personajes, las acciones, los objetos y los textos antes de presentar el contenido a los niños, así como modificar los elementos que no considere adecuados. De esta manera, podría adaptar las historias y sus imágenes para que respondan mejor a lo que desea enseñar y sean fáciles de comprender para sus nietos.
 <p align="center">
-  <img src="imgs/interviews/entrevista4segmento1.png" alt="Evidencia de la entrevista a Janiria Buitron, cuidador" title="Entrevista 4 — Segmento Padres y Cuidadores: Janiria Buitron" width="850" />
+  <img src="imgs/interviews/entrevista4segmento1.png" alt="Evidencia de la entrevista a Janiria Buitrón, cuidadora" title="Entrevista 4 — Segmento Padres y Cuidadores: Janiria Buitrón" width="850" />
 </p>
 
 
@@ -4605,7 +4609,7 @@ Cada entrevista comienza con preguntas de introducción para contextualizar la e
 <a id="732-registro-de-entrevistas"></a>
 ### 7.3.2. Registro de Entrevistas
 
-Las siguientes entrevistas registran las percepciones de representantes de los dos segmentos objetivo después de observar una demostración de Tale Star. Registramos los datos de cada participante y las marcas de tiempo de las grabaciones. Las síntesis recogen las respuestas de las personas entrevistadas.
+El registro reúne cinco entrevistas de validación, dos con padres o cuidadores y tres con docentes. Las síntesis recogen sus apreciaciones después de ver una demostración de Tale Star.
 
 **Segmento objetivo 1: Padres y cuidadores**
 
@@ -4621,7 +4625,7 @@ Las siguientes entrevistas registran las percepciones de representantes de los d
 | Distrito | Por confirmar |
 | Entrevistadora | Fabiola Dayane Becerra Llempen |
 | Inicio y duración | 00:00:03, duración 00:03:42 |
-| Registro | [Video de la entrevista desde el inicio](https://www.youtube.com/watch?v=so_GaIihE0Q) |
+| Registro | [Video de la entrevista desde el inicio](https://www.youtube.com/watch?v=so_GaIihE0Q&t=3s) |
 
 Sintia consideró sencillo crear el cuento página por página y señaló que podría incluir personajes que sus hijos prefieren, como el conejito de peluche de su hija. Opinó que las ilustraciones pueden ayudar a los niños a reconocer animales y personas, y que el contenido debe ajustarse a la edad. Le pareció útil modificar o regenerar partes del cuento y expresó que le gustaría contar con más ilustraciones. Indicó que Tale Star podría ayudarle a conversar con su hija mediante historias ilustradas y que la usaría a diario o semanalmente para motivar a sus hijos y acompañar su aprendizaje. Lo que más destacó fue poder usar palabras propias para revisar y practicar el cuento en casa, jugar con la historia y animar a los niños a leer.
 
@@ -4639,7 +4643,7 @@ Sintia consideró sencillo crear el cuento página por página y señaló que po
 | Distrito | Por confirmar |
 | Entrevistador | Jorge Luis Diaz Fiestas |
 | Inicio y duración | Por confirmar |
-| Registro | [Video de la entrevista desde el inicio](https://youtu.be/-hVkaKWuzJU) |
+| Registro | [Video de la entrevista](https://youtu.be/-hVkaKWuzJU) |
 
 Alondra conoció Tale Star mediante el video About-the-Product. Le pareció una plataforma creativa que no se limita a la lectura, porque también permite crear imágenes y música. Lo que más le llamó la atención fue crear cuentos personalizados eligiendo personajes y situaciones, ya que considera que así los niños se interesan más por leer. Señaló que mantener la atención de los niños es difícil porque se distraen o prefieren jugar con el celular, y que una plataforma con imágenes y música podría captarla mejor. Consideró que personalizar personajes, emociones y escenarios ayuda a que cada niño se sienta identificado, y que Tale Star podría fortalecer su imaginación, creatividad, comprensión lectora y el reconocimiento de emociones. Calificó como muy importante el PIN parental para evitar que los niños cambien la configuración o el contenido sin supervisión. Como mejoras propuso voces que narren los cuentos, para que los niños puedan escucharlos sin que un adulto los lea, y más opciones de personalización según la edad. Indicó que la usaría como complemento para contar historias y enseñar valores, y que la recomendaría a otros padres y cuidadores. No indicó una frecuencia concreta de uso.
 
@@ -5043,6 +5047,8 @@ Tale Star. (n.d.). *Entrevista 2: Sebastián Ramírez, segmento padres y cuidado
 
 Tale Star. (n.d.). *Entrevista 3: Bruno Ontón, segmento padres y cuidadores* [Video]. Google Drive. https://drive.google.com/file/d/1hTwUpfPAk6CyrUUyQKCP9_PDfsskpAoG/view?usp=sharing
 
+Tale Star. (n.d.). *Entrevista 4: Janiria Buitrón, segmento padres y cuidadores* [Video]. Google Drive. https://drive.google.com/file/d/1yFksb9hzE7LTo4aH3OEZcLG0rwlA5ggW/view?usp=sharing
+
 Tale Star. (n.d.). *Entrevista 1: Sara Davila, segmento docentes* [Video]. YouTube. https://youtu.be/cABX9cd1hTY?t=1
 
 Tale Star. (n.d.). *Entrevista 2: Roxana Alvarado, segmento docentes* [Video]. YouTube. https://youtu.be/qM7wqQPLy8w?t=3
@@ -5055,7 +5061,9 @@ Tale Star. (n.d.). *Entrevista de validación 2: Diandra Valle, segmento docente
 
 Tale Star. (n.d.). *Entrevista de validación 3: Sara Dávila, segmento docentes* [Video]. YouTube. https://youtu.be/LhYMQi9H1YE
 
-Tale Star. (n.d.). *Entrevista 1: Sintia Micaela Olivera, segmento padres y cuidadores* [Video]. YouTube. https://www.youtube.com/watch?v=so_GaIihE0Q
+Tale Star. (n.d.). *Entrevista de validación 1: Sintia Micaela Olivera, segmento padres y cuidadores* [Video]. YouTube. https://www.youtube.com/watch?v=so_GaIihE0Q&t=3s
+
+Tale Star. (n.d.). *Entrevista de validación 2: Alondra, segmento padres y cuidadores* [Video]. YouTube. https://youtu.be/-hVkaKWuzJU
 
 <a id="anexo-c-desplegables"></a>
 ## Anexo C. Desplegables
