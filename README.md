@@ -1146,7 +1146,7 @@ El registro reúne siete entrevistas de descubrimiento con cuatro padres o cuida
 | Rol | Cuidadora de una niña de 7 años |
 | Entrevistador | Jorge Díaz |
 | Timing | 00:00 – 04:29 |
-| Registro | [Video de la entrevista desde el inicio](https://youtu.be/GYXhUYCt9OM?t=0) |
+| Registro | [Video de la entrevista desde el inicio](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQAuh99hTh2qRKMx6I6-T8pKAf6S1MfL703AmardkHpPpMw) |
 
 Marjorie acompaña el aprendizaje de una niña de 7 años, principalmente cuando tiene tareas o cuando la niña quiere aprender algo que le interesa. Suele buscar los recursos en Google y YouTube, y en su experiencia más reciente —un tema sobre el sistema solar— dedicó alrededor de 15 minutos a encontrar material utilizable. Señala que algunos contenidos resultan demasiado complejos y otros demasiado básicos, y que los videos largos la obligan a revisarlos antes de usarlos. Cuando un recurso no se ajusta por completo, combina varios: un video para explicar y luego imágenes para complementar. Prefiere imágenes y videos porque facilitan que la niña visualice lo que se le explica. Adapta o combina material varias veces al mes, sobre todo cuando los recursos están incompletos, y considera que lo que más esfuerzo le demanda es encontrar contenido acorde al nivel de aprendizaje de la niña. Ha probado herramientas de inteligencia artificial para generar explicaciones e imágenes, con buenos resultados como punto de partida, aunque siempre revisa lo generado. Valora una herramienta que permita crear cuentos, imágenes y canciones para un objetivo educativo concreto —por ejemplo, un cuento sobre el sistema solar para una niña de 7 años— y considera importante poder revisar y ajustar personajes, texto, nivel de dificultad y vocabulario antes de mostrar el contenido.
 <p align="center">
@@ -1164,7 +1164,7 @@ Marjorie acompaña el aprendizaje de una niña de 7 años, principalmente cuando
 | Rol | Cuidador de un niño de 5 años |
 | Entrevistador | Jorge Díaz |
 | Timing | 00:00 – 04:29 |
-| Registro | [Video de la entrevista desde el inicio](https://youtu.be/Jr87RMa8Z0Y?t=0) |
+| Registro | [Video de la entrevista desde el inicio](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQAaSMwf20taQqz1gVzQcceIAWwl5gsNVblT00weFF1QH8M) |
 
 Sebastián acompaña el aprendizaje de un niño de 5 años, ayudándolo con sus tareas y buscando videos, cuentos o imágenes cuando necesita reforzar algún tema. En su experiencia más reciente —enseñarle los animales y sus sonidos— comenzó buscando en YouTube y Google, y dedicó entre 20 y 30 minutos porque, si bien había bastante contenido, no todo resultaba apropiado para la edad del niño. Señala que algunos videos incluían demasiada información, vocabulario que el niño aún no comprende o un exceso de estímulos. Cuando un recurso no se ajusta, busca otro, se lo explica él mismo o utiliza solo una parte del video o de las imágenes. Prefiere imágenes y canciones: las imágenes ayudan al niño a reconocer las cosas y las canciones facilitan que recuerde la información. Adapta o combina material una o dos veces por semana, sobre todo cuando no encuentra exactamente lo que necesita, y considera que lo que más esfuerzo le demanda es verificar que el contenido sea realmente adecuado, dada la gran cantidad de resultados. Ha usado ChatGPT para generar ideas de cuentos, con buena ayuda, aunque le preocupa que la información no siempre sea correcta o apropiada para un niño pequeño. Considera muy útil una herramienta que permita crear cuentos, imágenes y canciones para un objetivo educativo específico, y valora poder revisar y definir personajes, acciones, objetos y texto antes de usar el contenido para asegurar que sea apropiado y contenga exactamente lo que desea enseñar.
 <p align="center">
@@ -1182,7 +1182,7 @@ Sebastián acompaña el aprendizaje de un niño de 5 años, ayudándolo con sus 
 | Rol | Padre de dos hijos (12 y 7 años) |
 | Entrevistador | Ricardo Cardenas |
 | Timing | 00:00 – 05:19 |
-| Registro | [Video de la entrevista](https://drive.google.com/file/d/1hTwUpfPAk6CyrUUyQKCP9_PDfsskpAoG/view?usp=sharing) |
+| Registro | [Video de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQAaQF1ElH3RSoOEUO9Kq-UNAQd6Rr26rTxHsilBMCbir34) |
 
 Bruno participa en el aprendizaje de sus hijos y en la elección de su contenido digital solo cuando su trabajo se lo permite, ya que a veces lo hace él y otras su esposa. En su experiencia más reciente buscó reforzar matemáticas básicas, como sumar y restar, para su hijo menor, a quien le cuesta el tema. Para eso recurrió a videos animados de YouTube. Su principal dificultad no fue tanto que el contenido no fuera apropiado para la edad, sino cómo estaba planteado el video: su hijo menor suele distraerse incluso con un video de matemáticas, por lo que le serviría un recurso más corto o uno en el que pueda pintar. Cuando el material no se ajusta, se lo explica él mismo al final, en tono de broma para que el niño se divierta. Considera que las canciones son el formato más útil por ser interactivas, sobre todo las que muestran la letra como subtítulos para que los niños canten. Adapta, combina o crea material propio muy poco: lo que más le limita es el tiempo, porque le gustaría hacerlo pero su trabajo no se lo permite, y tampoco se considera lo bastante creativo, por lo que recurre a lo que ya está en YouTube. Ha usado inteligencia artificial una vez, para crear una imagen que sus hijos pudieran pintar y así desarrollar su habilidad con el lápiz y los colores, y no comentó preocupaciones al respecto. Le parecería útil una aplicación o programa que le permita elegir qué quiere que su hijo vea, escuche o con qué interactúe, y la usaría sobre todo cuando esté en casa con él. Sobre definir los elementos de un cuento antes de usarlo, mencionó que le gustaría incluir personajes con los que su hijo pueda identificarse o personajes que ya existen, como los héroes de Marvel.
 <p align="center">
@@ -1200,7 +1200,7 @@ Bruno participa en el aprendizaje de sus hijos y en la elección de su contenido
 | Rol | Abuela y cuidadora de dos nietos (4 y 9 años) |
 | Entrevistadora | Ariana Huapaya |
 | Timing | 00:00 – 09:44 |
-| Registro | [Video de la entrevista](https://drive.google.com/file/d/1yFksb9hzE7LTo4aH3OEZcLG0rwlA5ggW/view?usp=sharing) |
+| Registro | [Video de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQA9iSV0IZc8SrUzw25knglGAYxZ9a9lGAs152sgQAFnktw) |
 
 Janiria Buitrón, de 60 años, participa en el cuidado y aprendizaje de sus dos nietos, para lo cual busca videos educativos en YouTube, principalmente canciones que les permitan aprender de manera sencilla y entretenida. Entre los contenidos que suele buscar se encuentran canciones relacionadas con los sentidos y las partes del cuerpo vinculadas a ellos, como las manos y la boca, ya que considera que estos recursos facilitan la comprensión de los niños. Para encontrar material adecuado, revisa diferentes sitios y plataformas, escucha los videos y analiza su contenido antes de seleccionarlo. En ocasiones tiene dificultades para identificar recursos apropiados para la edad y el tema que desea enseñar, por lo que prefiere dejar de lado aquellos que no cumplen con sus expectativas y buscar alternativas. Cuando encuentra un video con información útil, pero que no se ajusta completamente a sus necesidades, suele recortarlo y conservar únicamente las partes que considera importantes. Considera que los videos y las canciones son los formatos más útiles porque presentan la información de forma sencilla y ayudan a captar la atención de los niños. No suele crear materiales desde cero; generalmente utiliza recursos existentes y realiza pequeñas modificaciones, especialmente cuando los videos son demasiado largos. Su principal dificultad es el tiempo que dedica a buscar y revisar el contenido, pues prefiere visualizar los videos completos para asegurarse de que sean educativos y apropiados, en lugar de confiar únicamente en sus títulos o descripciones. Respecto al uso de inteligencia artificial, comenta que la ha probado en algunas ocasiones, aunque los resultados no siempre han sido de su agrado, por lo que suele repetir sus solicitudes dos o tres veces hasta obtener algo que le resulte útil. Considera que una aplicación que permita crear cuentos ilustrados, imágenes y canciones según un objetivo educativo sería de gran utilidad, ya que podría obtener directamente el material que necesita sin tener que buscar entre diferentes videos. Asimismo, considera importante poder revisar y definir los personajes, las acciones, los objetos y los textos antes de presentar el contenido a los niños, así como modificar los elementos que no considere adecuados. De esta manera, podría adaptar las historias y sus imágenes para que respondan mejor a lo que desea enseñar y sean fáciles de comprender para sus nietos.
 <p align="center">
@@ -1225,7 +1225,7 @@ Janiria Buitrón, de 60 años, participa en el cuidado y aprendizaje de sus dos 
 | Nivel | Educación inicial |
 | Entrevistador | Mariano Oblitas |
 | Timing | 00:01 – 11:01 |
-| Registro | [Video de la entrevista desde el inicio de la entrevista](https://youtu.be/cABX9cd1hTY?t=1) |
+| Registro | [Video de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQDTrjralpxJSoA-KNhJnXSCAX1femnYy_OdEzuehF9TTpc) |
 
 Sara utiliza recursos digitales diariamente y suele crear o adaptar cuentos, imágenes y canciones para vincularlos con las actividades de sus estudiantes. El proceso puede tomar entre dos y tres horas debido a la búsqueda, generación y corrección del material. Señaló dificultades con imágenes generadas por inteligencia artificial, especialmente cuando los personajes son repetitivos o no representan las características solicitadas. Considera necesario revisar el contenido antes de utilizarlo y valora una herramienta que simplifique la configuración mediante elementos reutilizables. También reconoce el potencial de la realidad aumentada para hacer las actividades más interactivas.
 
@@ -1244,7 +1244,7 @@ Sara utiliza recursos digitales diariamente y suele crear o adaptar cuentos, im�
 | Nivel | Educación inicial |
 | Entrevistador | Mariano Oblitas |
 | Timing | 00:03 – 10:19 |
-| Registro | [Video de la entrevista desde el inicio de la entrevista](https://youtu.be/qM7wqQPLy8w?t=3) |
+| Registro | [Video de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQB7ucugiiCXTpKR5FC7-7BGAXxIRBOHcpqKwx264xSh4eg) |
 
 Roxana emplea recursos digitales de forma continua para motivar y complementar sus clases. Utiliza principalmente PowerPoint y Canva para elaborar cuentos, fichas y otros materiales; sin embargo, la búsqueda de imágenes adecuadas, la eliminación de fondos y la edición incrementan el tiempo de preparación. Al usar inteligencia artificial para generar recursos visuales, tuvo que modificar varias veces sus indicaciones antes de obtener un resultado apropiado. Por ello, considera útil una interfaz guiada que permita definir características sin depender de prompts complejos. Asimismo, percibe la realidad aumentada como un recurso complementario capaz de captar la atención de los niños.
 
@@ -1263,7 +1263,7 @@ Roxana emplea recursos digitales de forma continua para motivar y complementar s
 | Nivel | Educación inicial, aula de 5 años |
 | Entrevistador | Mariano Oblitas |
 | Timing | 00:04 – 11:04 |
-| Registro | [Video de la entrevista desde el inicio de la entrevista](https://youtu.be/VIJUaUCygm4?t=4) |
+| Registro | [Video de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQAm6BmgqkrdRYyqK10MEl_5AbZeRJdK_EjZeQdWs0SfbsQ) |
 
 Diandra utiliza recursos digitales en distintas áreas curriculares y ha empleado Gemini para crear cuentos personalizados. Para buscar imágenes recurre principalmente a Pinterest y estima que seleccionar recursos claros, nítidos y adecuados puede tomar entre 50 y 60 minutos. Aunque reconoce el potencial de la inteligencia artificial, identifica problemas de precisión y consistencia: al corregir un elemento de una imagen pueden aparecer errores en otros. Considera importante controlar personajes, escenarios, objetos y calidad visual, y valora una interfaz organizada por categorías que ayude a formular instrucciones más precisas. También considera la realidad aumentada útil como actividad complementaria para sus estudiantes.
 
@@ -4181,8 +4181,8 @@ Las decisiones de interacción priorizan orientación por tarea, un paso activo 
 
 | Aplicación | Grabación del prototipo | Cobertura |
 | :--- | :--- | :--- |
-| Web Application | [Recorrido web con subtítulos en pantalla](assets/videos/prototype-web.mp4) | Acceso, cuentos, imágenes, música y biblioteca para ambas personas; una recuperación por recorrido. |
-| Aplicación móvil — diseño de Hito 3 | [Recorrido móvil con subtítulos en pantalla](assets/videos/prototype-mobile.mp4) | Lectura AR propuesta para ambas personas y salida hacia lectura convencional. |
+| Web Application | [Recorrido web con subtítulos en pantalla](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQBR6oEfqszRQZzT8ihnyHoAAdAIcUPMyVPDDzqtzdL7gZ0) | Acceso, cuentos, imágenes, música y biblioteca para ambas personas; una recuperación por recorrido. |
+| Aplicación móvil — diseño de Hito 3 | [Recorrido móvil con subtítulos en pantalla](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQCDqBos0-MJTrPi18BJ7rhkAZELTNISSf2NNYjFwvQ5Iec) | Lectura AR propuesta para ambas personas y salida hacia lectura convencional. |
 
 ![Cuadro de la grabación web](imgs/evidence/prototype-web-video.png)
 
@@ -4496,10 +4496,10 @@ La navegación local con Caddy permitió iniciar sesión, guardar una imagen de 
 | Inicio del APK en emulador | <img src="imgs/evidence/sprint2-local-android.png" alt="Pantalla de inicio de sesión en emulador Android Pixel 8" width="270" /> |
 
 <a id="sprint2-image-inference-local"></a>
-**Caso de prueba: inferencia de imagen en local.** El equipo envía una instrucción desde Tale Star y graba la pantalla mientras se procesa la solicitud. La prueba muestra la actividad de los procesos de generación en el Administrador de tareas y la imagen resultante en la interfaz. El resultado esperado es que el trabajo pase de la solicitud a una imagen visible mientras el procesamiento se ejecuta en el equipo. La grabación reúne ambos momentos de la prueba. [Video de generación local · 1 min 27 s](https://youtu.be/VP7V8xh58Mg).
+**Caso de prueba: inferencia de imagen en local.** El equipo envía una instrucción desde Tale Star y graba la pantalla mientras se procesa la solicitud. La prueba muestra la actividad de los procesos de generación en el Administrador de tareas y la imagen resultante en la interfaz. El resultado esperado es que el trabajo pase de la solicitud a una imagen visible mientras el procesamiento se ejecuta en el equipo. La grabación reúne ambos momentos de la prueba. [Video de generación local · 1 min 27 s](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQCoyJI8h14aT68j_QG2RAaLAVor-LCzurDZ3mClCVnyC7o).
 
 <a id="sprint2-ar-demo"></a>
-**Demostración de realidad aumentada.** El equipo grabó el flujo de lectura con AR en un dispositivo Android físico. Esta evidencia complementa la prueba de instalación, inicio de sesión y consulta de Biblioteca con el APK conectado en el emulador. [Video de la demostración móvil · 3 min 7 s](https://youtu.be/b3CzHCrduWg).
+**Demostración de realidad aumentada.** El equipo grabó el flujo de lectura con AR en un dispositivo Android físico. Esta evidencia complementa la prueba de instalación, inicio de sesión y consulta de Biblioteca con el APK conectado en el emulador. [Video de la demostración móvil · 3 min 7 s](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQCWCpj3Wj4yR6JAJG5t0_CHAc9jJgVt6XimupOo7VOlmOE).
 
 En el entorno público se completaron trabajos de imagen y música con el catálogo de muestras. Después de reiniciar API y worker, se inició sesión con la misma cuenta y se recuperaron el texto editado, las tres clases de recursos guardados y archivos PNG y FLAC con los mismos hashes SHA-256. En la web se comprobó la reproducción del audio y la carga de las vistas de biblioteca.
 
@@ -4625,7 +4625,7 @@ El registro reúne cinco entrevistas de validación, dos con padres o cuidadores
 | Distrito | Por confirmar |
 | Entrevistadora | Fabiola Dayane Becerra Llempen |
 | Inicio y duración | 00:00:03, duración 00:03:42 |
-| Registro | [Video de la entrevista desde el inicio](https://www.youtube.com/watch?v=so_GaIihE0Q&t=3s) |
+| Registro | [Video de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQCUYjo7PunjRaDeXMjE6usyASEFYTjIBxzbFAJBVaYh6Jw) |
 
 Sintia consideró sencillo crear el cuento página por página y señaló que podría incluir personajes que sus hijos prefieren, como el conejito de peluche de su hija. Opinó que las ilustraciones pueden ayudar a los niños a reconocer animales y personas, y que el contenido debe ajustarse a la edad. Le pareció útil modificar o regenerar partes del cuento y expresó que le gustaría contar con más ilustraciones. Indicó que Tale Star podría ayudarle a conversar con su hija mediante historias ilustradas y que la usaría a diario o semanalmente para motivar a sus hijos y acompañar su aprendizaje. Lo que más destacó fue poder usar palabras propias para revisar y practicar el cuento en casa, jugar con la historia y animar a los niños a leer.
 
@@ -4643,11 +4643,11 @@ Sintia consideró sencillo crear el cuento página por página y señaló que po
 | Distrito | Por confirmar |
 | Entrevistador | Jorge Luis Diaz Fiestas |
 | Inicio y duración | Por confirmar |
-| Registro | [Video de la entrevista](https://youtu.be/-hVkaKWuzJU) |
+| Registro | [Video de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQDJ3aav95cGRJTPclTx6YwoAQqDJ8bIgLQu-T2IJu8u86I) |
 
 Alondra conoció Tale Star mediante el video About-the-Product. Le pareció una plataforma creativa que no se limita a la lectura, porque también permite crear imágenes y música. Lo que más le llamó la atención fue crear cuentos personalizados eligiendo personajes y situaciones, ya que considera que así los niños se interesan más por leer. Señaló que mantener la atención de los niños es difícil porque se distraen o prefieren jugar con el celular, y que una plataforma con imágenes y música podría captarla mejor. Consideró que personalizar personajes, emociones y escenarios ayuda a que cada niño se sienta identificado, y que Tale Star podría fortalecer su imaginación, creatividad, comprensión lectora y el reconocimiento de emociones. Calificó como muy importante el PIN parental para evitar que los niños cambien la configuración o el contenido sin supervisión. Como mejoras propuso voces que narren los cuentos, para que los niños puedan escucharlos sin que un adulto los lea, y más opciones de personalización según la edad. Indicó que la usaría como complemento para contar historias y enseñar valores, y que la recomendaría a otros padres y cuidadores. No indicó una frecuencia concreta de uso.
 
-[![Miniatura del video de la entrevista de validación con Alondra](https://i.ytimg.com/vi/-hVkaKWuzJU/hqdefault.jpg)](https://youtu.be/-hVkaKWuzJU)
+[![Miniatura del video de la entrevista de validación con Alondra](https://i.ytimg.com/vi/-hVkaKWuzJU/hqdefault.jpg)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQDJ3aav95cGRJTPclTx6YwoAQqDJ8bIgLQu-T2IJu8u86I)
 
 **Segmento objetivo 2: Docentes**
 
@@ -4662,7 +4662,7 @@ Alondra conoció Tale Star mediante el video About-the-Product. Le pareció una 
 | Nivel | Educación inicial |
 | Entrevistador | Mariano Oblitas |
 | Inicio y duración | 00:00:00 de la grabación, duración 00:05:55 |
-| Registro | [Video de la entrevista desde el inicio](https://youtu.be/dpScmTNNNnA) |
+| Registro | [Video de la entrevista desde el inicio](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQBIUbc2ZaTiSbD1Wo42ePbwAXXtcOhqjS2CqrCADwJLmHA) |
 
 Roxana valoró que la plataforma reúna en un mismo lugar la creación, edición y organización de cuentos, imágenes y canciones, pues así resulta más sencillo encontrar lo trabajado y se evita alternar entre herramientas como ChatGPT y Gemini, descargar archivos y reunirlos después. Consideró que las imágenes pueden adaptarse al trabajo con niños de inicial y destacó la posibilidad de utilizar personajes disponibles o crear y guardar personajes propios, además de preparar fondos. Señaló que modificar o regenerar contenido puede ser útil, aunque primero necesitaría familiarizarse con el funcionamiento de la plataforma. Para su trabajo, destacó especialmente los cuentos, las imágenes y los fondos; también consideró valiosa la creación de canciones. No indicó una frecuencia concreta de uso ni propuso una mejora específica en la transcripción.
 
@@ -4681,7 +4681,7 @@ Roxana valoró que la plataforma reúna en un mismo lugar la creación, edición
 | Nivel | Educación inicial, aula de 5 años |
 | Entrevistador | Mariano Oblitas |
 | Inicio y duración | 00:00:00 de la grabación, duración 00:05:38 |
-| Registro | [Video de la entrevista desde el inicio](https://youtu.be/TGzRloTDTcE) |
+| Registro | [Video de la entrevista desde el inicio](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQDH5duZQDysTZw9i2RY2JFoATdmBH8PhF7JvMF8OZN2tPI) |
 
 Diandra describió el proceso como sencillo y práctico, y señaló que los recursos visuales resultan atractivos para los niños. Consideró útil personalizar los personajes según sus fortalezas y debilidades, y propuso que pudieran tener voz para convertir los cuentos en audiocuentos. Valoró guardar y editar personajes y escenarios para reutilizarlos en historias posteriores y acercarlos al contexto de los estudiantes, por ejemplo, usando un parque conocido del distrito. También observó que un personaje reutilizable podría cambiar junto con el aprendizaje del niño. La opción de regenerar una imagen le pareció práctica porque permite corregir una base sin repetir el proceso desde cero. Identificó como principal valor la creación de cuentos personalizados según el contexto del niño y destacó el ahorro de tiempo. No indicó una frecuencia concreta de uso; la propuesta de incorporar narración de voz fue su mejora explícita.
 
@@ -4700,7 +4700,7 @@ Diandra describió el proceso como sencillo y práctico, y señaló que los recu
 | Nivel | Educación inicial |
 | Entrevistador | Mariano Oblitas |
 | Inicio y duración | 00:00:00 de la grabación, duración 00:08:25 |
-| Registro | [Video de la entrevista desde el inicio](https://youtu.be/LhYMQi9H1YE) |
+| Registro | [Video de la entrevista desde el inicio](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQAt9_bCWl5EToCvhi8JEsgyASxJNFsxWfInsv2xiUL9kF4) |
 
 Sara consideró sencillo el proceso porque las herramientas están visibles y los pasos le resultaron fáciles de seguir. Comentó que la personalización de personajes, escenarios y música puede ayudar a establecer un vínculo con los niños y a ajustar los recursos a su edad. Valoró guardar los elementos creados porque mantiene organizados personajes, escenarios y textos, y facilita alinearlos con lo que solicita el área curricular. Señaló que los cuentos pueden utilizarse en distintas áreas para motivar, generar expectativas, invitar a los estudiantes a formular hipótesis o proponer nuevos finales que después puedan representarse visualmente. Consideró valiosos los recursos centralizados, el ahorro de tiempo, la música y el control parental que se le presentó, al que atribuyó importancia para ofrecer contenido apropiado. No indicó una frecuencia concreta de uso ni formuló otra mejora específica en la transcripción.
 
@@ -4843,7 +4843,7 @@ La grabación muestra el recorrido de una persona adulta desde el inicio de sesi
 
 [![Vista previa oficial del video About-the-Product](https://i.ytimg.com/vi/5qs1HM4F4bk/hqdefault.jpg)](https://youtu.be/5qs1HM4F4bk)
 
-[Ver About-the-Product en YouTube](https://youtu.be/5qs1HM4F4bk).
+[Ver About-the-Product en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQC0UiRcIET9T491EZsvH-dwAdMh1heJC5ePOp70dfhJp14).
 
 | Inicio | Recorrido |
 |---|---|
@@ -4907,7 +4907,7 @@ La grabación presenta la necesidad educativa, el trabajo de investigación con 
 
 [![Vista previa oficial del video About-the-Team](https://i.ytimg.com/vi/uPa1ZUtRjZY/hqdefault.jpg)](https://youtu.be/uPa1ZUtRjZY)
 
-[Ver About-the-Team en YouTube](https://youtu.be/uPa1ZUtRjZY).
+[Ver About-the-Team en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQBave9dWLDDR5i-5MTcGXHpAcujZkvmZzub4jSzLutDOjo).
 
 | Inicio | Secuencia |
 |---|---|
@@ -5041,29 +5041,29 @@ Tale Star. (n.d.). *Landing page* [Repositorio de código fuente]. GitHub. https
 <a id="anexo-b-entrevistas"></a>
 ## Anexo B. Entrevistas
 
-Tale Star. (n.d.). *Entrevista 1: Marjorie, segmento padres y cuidadores* [Video]. YouTube. https://youtu.be/GYXhUYCt9OM?t=0
+Tale Star. (n.d.). *Entrevista 1: Marjorie, segmento padres y cuidadores* [Video]. Microsoft Stream. https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQAuh99hTh2qRKMx6I6-T8pKAf6S1MfL703AmardkHpPpMw
 
-Tale Star. (n.d.). *Entrevista 2: Sebastián Ramírez, segmento padres y cuidadores* [Video]. YouTube. https://youtu.be/Jr87RMa8Z0Y?t=0
+Tale Star. (n.d.). *Entrevista 2: Sebastián Ramírez, segmento padres y cuidadores* [Video]. Microsoft Stream. https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQAaSMwf20taQqz1gVzQcceIAWwl5gsNVblT00weFF1QH8M
 
-Tale Star. (n.d.). *Entrevista 3: Bruno Ontón, segmento padres y cuidadores* [Video]. Google Drive. https://drive.google.com/file/d/1hTwUpfPAk6CyrUUyQKCP9_PDfsskpAoG/view?usp=sharing
+Tale Star. (n.d.). *Entrevista 3: Bruno Ontón, segmento padres y cuidadores* [Video]. Microsoft Stream. https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQAaQF1ElH3RSoOEUO9Kq-UNAQd6Rr26rTxHsilBMCbir34
 
-Tale Star. (n.d.). *Entrevista 4: Janiria Buitrón, segmento padres y cuidadores* [Video]. Google Drive. https://drive.google.com/file/d/1yFksb9hzE7LTo4aH3OEZcLG0rwlA5ggW/view?usp=sharing
+Tale Star. (n.d.). *Entrevista 4: Janiria Buitrón, segmento padres y cuidadores* [Video]. Microsoft Stream. https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQA9iSV0IZc8SrUzw25knglGAYxZ9a9lGAs152sgQAFnktw
 
-Tale Star. (n.d.). *Entrevista 1: Sara Davila, segmento docentes* [Video]. YouTube. https://youtu.be/cABX9cd1hTY?t=1
+Tale Star. (n.d.). *Entrevista 1: Sara Davila, segmento docentes* [Video]. Microsoft Stream. https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQDTrjralpxJSoA-KNhJnXSCAX1femnYy_OdEzuehF9TTpc
 
-Tale Star. (n.d.). *Entrevista 2: Roxana Alvarado, segmento docentes* [Video]. YouTube. https://youtu.be/qM7wqQPLy8w?t=3
+Tale Star. (n.d.). *Entrevista 2: Roxana Alvarado, segmento docentes* [Video]. Microsoft Stream. https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQB7ucugiiCXTpKR5FC7-7BGAXxIRBOHcpqKwx264xSh4eg
 
-Tale Star. (n.d.). *Entrevista 3: Diandra Valle, segmento docentes* [Video]. YouTube. https://youtu.be/VIJUaUCygm4?t=4
+Tale Star. (n.d.). *Entrevista 3: Diandra Valle, segmento docentes* [Video]. Microsoft Stream. https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQAm6BmgqkrdRYyqK10MEl_5AbZeRJdK_EjZeQdWs0SfbsQ
 
-Tale Star. (n.d.). *Entrevista de validación 1: Roxana Alvarado, segmento docentes* [Video]. YouTube. https://youtu.be/dpScmTNNNnA
+Tale Star. (n.d.). *Entrevista de validación 1: Roxana Alvarado, segmento docentes* [Video]. Microsoft Stream. https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQBIUbc2ZaTiSbD1Wo42ePbwAXXtcOhqjS2CqrCADwJLmHA
 
-Tale Star. (n.d.). *Entrevista de validación 2: Diandra Valle, segmento docentes* [Video]. YouTube. https://youtu.be/TGzRloTDTcE
+Tale Star. (n.d.). *Entrevista de validación 2: Diandra Valle, segmento docentes* [Video]. Microsoft Stream. https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQDH5duZQDysTZw9i2RY2JFoATdmBH8PhF7JvMF8OZN2tPI
 
-Tale Star. (n.d.). *Entrevista de validación 3: Sara Dávila, segmento docentes* [Video]. YouTube. https://youtu.be/LhYMQi9H1YE
+Tale Star. (n.d.). *Entrevista de validación 3: Sara Dávila, segmento docentes* [Video]. Microsoft Stream. https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQAt9_bCWl5EToCvhi8JEsgyASxJNFsxWfInsv2xiUL9kF4
 
-Tale Star. (n.d.). *Entrevista de validación 1: Sintia Micaela Olivera, segmento padres y cuidadores* [Video]. YouTube. https://www.youtube.com/watch?v=so_GaIihE0Q&t=3s
+Tale Star. (n.d.). *Entrevista de validación 1: Sintia Micaela Olivera, segmento padres y cuidadores* [Video]. Microsoft Stream. https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQCUYjo7PunjRaDeXMjE6usyASEFYTjIBxzbFAJBVaYh6Jw
 
-Tale Star. (n.d.). *Entrevista de validación 2: Alondra, segmento padres y cuidadores* [Video]. YouTube. https://youtu.be/-hVkaKWuzJU
+Tale Star. (n.d.). *Entrevista de validación 2: Alondra, segmento padres y cuidadores* [Video]. Microsoft Stream. https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQDJ3aav95cGRJTPclTx6YwoAQqDJ8bIgLQu-T2IJu8u86I
 
 <a id="anexo-c-desplegables"></a>
 ## Anexo C. Desplegables
@@ -5123,6 +5123,8 @@ La revisión conserva la trazabilidad del Hito 3. El Sprint 2 documenta la valid
 
 Tale Star. (n.d.). *Video About The Product TaleStar* [Video]. YouTube. https://youtu.be/5qs1HM4F4bk
 
+[Acceso institucional en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQC0UiRcIET9T491EZsvH-dwAdMh1heJC5ePOp70dfhJp14).
+
 [Reseña y duración en la sección About-the-Product](#74-video-about-the-product).
 
 [Pauta de secuencias del video About-the-Team](#video-about-the-team).
@@ -5132,6 +5134,6 @@ Tale Star. (n.d.). *Video About The Product TaleStar* [Video]. YouTube. https://
 
 | Entrega | Grabación |
 | --- | --- |
-| TB1 | [Video de TB1 en YouTube](https://youtu.be/JvVU5fyiSs4) |
-| TP | [Video de TP en YouTube](https://youtu.be/IL7HL_-5bB8) |
-| TB2 (Hito 3) | [Video de TB2 en YouTube](https://youtu.be/Vh5-4LumUlc) |
+| TB1 | [Grabación institucional de TB1](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQCNVBr8CchcSKi1QVL-aOT1Ad6klGNcFjF4p_6T0iFsEL8) |
+| TP | [Grabación institucional de TP](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQAQloyZutH3QpCpmSNHwTDHAec4ZZ5nri4itvLNBU1edUk) |
+| TB2 (Hito 3) | [Grabación institucional de TB2](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQD8bnex068dTYtolkt-SdCRAamZRsx9eTOfa-JXEQvK7mo) |

@@ -137,7 +137,7 @@ La grabación muestra el recorrido de una persona adulta desde el inicio de sesi
 
 [![Vista previa oficial del video About-the-Product](https://i.ytimg.com/vi/5qs1HM4F4bk/hqdefault.jpg)](https://youtu.be/5qs1HM4F4bk)
 
-[Ver About-the-Product en YouTube](https://youtu.be/5qs1HM4F4bk).
+[Ver About-the-Product en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQC0UiRcIET9T491EZsvH-dwAdMh1heJC5ePOp70dfhJp14).
 
 | Inicio | Recorrido |
 |---|---|
@@ -156,7 +156,7 @@ La grabación presenta la necesidad educativa, el trabajo de investigación con 
 
 [![Vista previa oficial del video About-the-Team](https://i.ytimg.com/vi/uPa1ZUtRjZY/hqdefault.jpg)](https://youtu.be/uPa1ZUtRjZY)
 
-[Ver About-the-Team en YouTube](https://youtu.be/uPa1ZUtRjZY).
+[Ver About-the-Team en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQBave9dWLDDR5i-5MTcGXHpAcujZkvmZzub4jSzLutDOjo).
 
 | Inicio | Secuencia |
 |---|---|
