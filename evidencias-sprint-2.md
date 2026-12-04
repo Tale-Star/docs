@@ -142,7 +142,7 @@ El proyecto Tale Star Demo en Supabase Free quedó activo en Oregon con PostgreS
 
 ## 7.2.2.8. Team Collaboration Insights during Sprint
 
-Ricardo aportó la base de Android y el recorrido de AR. Mariano integró la web, el servidor y el APK conectado a la demo. Los [aportes por integrante](README.md#7218-team-collaboration-insights-during-sprint) están en el informe.
+Ricardo desarrolló la base de Android y el primer recorrido de realidad aumentada. Mariano conectó ese recorrido con los cuentos de la API e integró la web, el servidor y el APK de la demo. Los [aportes por integrante](README.md#7218-team-collaboration-insights-during-sprint) están en el informe.
 
 La propuesta de tecnologías emergentes y el uso hipotético de n8n se documentan ahora en [4.1.1. Design Purpose del informe principal](README.md#411-design-purpose).
 

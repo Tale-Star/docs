@@ -3817,7 +3817,7 @@ Los recorridos se derivan de las tareas de las personas de 2.3.1 y del backlog d
 
 #### P06 — Valeria Torres: Leer un cuento en AR
 
-**User Goal:** Como padre o cuidador, quiero acompañar al niño en una lectura aumentada con posibilidad de volver al lector convencional.
+**User Goal:** Como padre o cuidador, quiero acompañar al niño en una lectura en realidad aumentada con posibilidad de volver al lector convencional.
 
 **Persona:** padre o cuidador. **Trazabilidad:** US85–US90. **Precondición:** Diseño de interacción del Hito 3; cuento disponible y adulto acompañante.
 
@@ -3913,7 +3913,7 @@ Los recorridos se derivan de las tareas de las personas de 2.3.1 y del backlog d
 
 #### D06 — Daniela Rojas: Leer un cuento en AR
 
-**User Goal:** Como docente, quiero presentar una lectura aumentada durante una actividad guiada sin depender de la cámara para continuar.
+**User Goal:** Como docente, quiero presentar una lectura en realidad aumentada durante una actividad guiada sin depender de la cámara para continuar.
 
 **Persona:** docente. **Trazabilidad:** US85–US90. **Precondición:** Diseño de interacción del Hito 3; cuento disponible y adulto acompañante.
 
@@ -4053,7 +4053,7 @@ Los recorridos se derivan de las tareas de las personas de 2.3.1 y del backlog d
 
 #### P06 — Valeria Torres: Leer un cuento en AR
 
-**User Goal:** Como padre o cuidador, quiero acompañar al niño en una lectura aumentada con posibilidad de volver al lector convencional.
+**User Goal:** Como padre o cuidador, quiero acompañar al niño en una lectura en realidad aumentada con posibilidad de volver al lector convencional.
 
 **Persona:** padre o cuidador. **Trazabilidad:** US85–US90. **Precondición:** Diseño de interacción del Hito 3; cuento disponible y adulto acompañante.
 
@@ -4149,7 +4149,7 @@ Los recorridos se derivan de las tareas de las personas de 2.3.1 y del backlog d
 
 #### D06 — Daniela Rojas: Leer un cuento en AR
 
-**User Goal:** Como docente, quiero presentar una lectura aumentada durante una actividad guiada sin depender de la cámara para continuar.
+**User Goal:** Como docente, quiero presentar una lectura en realidad aumentada durante una actividad guiada sin depender de la cámara para continuar.
 
 **Persona:** docente. **Trazabilidad:** US85–US90. **Precondición:** Diseño de interacción del Hito 3; cuento disponible y adulto acompañante.
 
@@ -4548,7 +4548,7 @@ El proyecto Tale Star Demo en Supabase Free quedó activo en Oregon con PostgreS
 <a id="7228-team-collaboration-insights-during-sprint"></a>
 #### 7.2.2.8. Team Collaboration Insights during Sprint
 
-Ricardo aportó la base de Android y el recorrido de AR. Mariano integró el servidor, la web, la configuración del APK conectado y la validación del despliegue. Las contribuciones de diseño, documentación y evidencia del resto del equipo se registran en [7.2.1.8](#7218-team-collaboration-insights-during-sprint). Los commits del incremento se reúnen en [7.2.2.3](#7223-development-evidence-for-sprint-review).
+Ricardo desarrolló la base de Android y el primer recorrido de realidad aumentada. Mariano conectó ese recorrido con los cuentos recuperados de la API y coordinó la integración de la web, el servidor y el APK de la demo. Las contribuciones de diseño, documentación y evidencia del resto del equipo se registran en [7.2.1.8](#7218-team-collaboration-insights-during-sprint). Los commits del incremento se reúnen en [7.2.2.3](#7223-development-evidence-for-sprint-review).
 
 <a id="73-validation-interviews"></a>
 ## 7.3. Validation Interviews
@@ -4677,7 +4677,7 @@ Janiria busca videos educativos en YouTube para sus tres nietos. Usa sobre todo 
 | Inicio y duración | 00:00:00 de la grabación, duración 00:05:55 |
 | Registro | [Video de la entrevista desde el inicio](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQBIUbc2ZaTiSbD1Wo42ePbwAXXtcOhqjS2CqrCADwJLmHA) |
 
-Roxana valoró que la plataforma reúna en un mismo lugar la creación, edición y organización de cuentos, imágenes y canciones, pues así resulta más sencillo encontrar lo trabajado y se evita alternar entre herramientas como ChatGPT y Gemini, descargar archivos y reunirlos después. Consideró que las imágenes pueden adaptarse al trabajo con niños de inicial y destacó la posibilidad de utilizar personajes disponibles o crear y guardar personajes propios, además de preparar fondos. Señaló que modificar o regenerar contenido puede ser útil, aunque primero necesitaría familiarizarse con el funcionamiento de la plataforma. Para su trabajo, destacó especialmente los cuentos, las imágenes y los fondos; también consideró valiosa la creación de canciones. No indicó una frecuencia concreta de uso ni propuso una mejora específica en la transcripción.
+Roxana valoró que la plataforma reúna en un mismo lugar la creación, edición y organización de cuentos, imágenes y canciones, pues así resulta más sencillo encontrar lo trabajado y se evita alternar entre herramientas como ChatGPT y Gemini, descargar archivos y reunirlos después. Consideró que las imágenes pueden adaptarse al trabajo con niños de inicial y destacó la posibilidad de utilizar personajes disponibles o crear y guardar personajes propios, además de preparar fondos. Señaló que modificar o regenerar contenido puede ser útil, aunque primero necesitaría familiarizarse con el funcionamiento de la plataforma. Para su trabajo, destacó especialmente los cuentos, las imágenes y los fondos; también consideró valiosa la creación de canciones.
 
 <p align="center">
   <img src="imgs/interviews/validation/validacion-docente-1-roxana.png" alt="Captura de la entrevista de validación a Roxana Alvarado" title="Entrevista de validación 1 — Roxana Alvarado, segmento Docentes" width="850" />
@@ -4715,7 +4715,7 @@ Diandra describió el proceso como sencillo y práctico, y señaló que los recu
 | Inicio y duración | 00:00:00 de la grabación, duración 00:08:25 |
 | Registro | [Video de la entrevista desde el inicio](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310222_upc_edu_pe/IQAt9_bCWl5EToCvhi8JEsgyASxJNFsxWfInsv2xiUL9kF4) |
 
-Sara consideró sencillo el proceso porque las herramientas están visibles y los pasos le resultaron fáciles de seguir. Comentó que la personalización de personajes, escenarios y música puede ayudar a establecer un vínculo con los niños y a ajustar los recursos a su edad. Valoró guardar los elementos creados porque mantiene organizados personajes, escenarios y textos, y facilita alinearlos con lo que solicita el área curricular. Señaló que los cuentos pueden utilizarse en distintas áreas para motivar, generar expectativas, invitar a los estudiantes a formular hipótesis o proponer nuevos finales que después puedan representarse visualmente. Consideró valiosos los recursos centralizados, el ahorro de tiempo, la música y el control parental que se le presentó, al que atribuyó importancia para ofrecer contenido apropiado. No indicó una frecuencia concreta de uso ni formuló otra mejora específica en la transcripción.
+Sara consideró sencillo el proceso porque las herramientas están visibles y los pasos le resultaron fáciles de seguir. Comentó que la personalización de personajes, escenarios y música puede ayudar a establecer un vínculo con los niños y a ajustar los recursos a su edad. Valoró guardar los elementos creados porque mantiene organizados personajes, escenarios y textos, y facilita alinearlos con lo que solicita el área curricular. Señaló que los cuentos pueden utilizarse en distintas áreas para motivar, generar expectativas, invitar a los estudiantes a formular hipótesis o proponer nuevos finales que después puedan representarse visualmente. Consideró valiosos los recursos centralizados, el ahorro de tiempo, la música y el control parental que se le presentó, al que atribuyó importancia para ofrecer contenido apropiado.
 
 <p align="center">
   <img src="imgs/interviews/validation/validacion-docente-3-sara.png" alt="Captura de la entrevista de validación a Sara Dávila" title="Entrevista de validación 3 — Sara Dávila, segmento Docentes" width="850" />
@@ -4891,11 +4891,11 @@ La grabación muestra el recorrido de una persona adulta desde el inicio de sesi
 4. Tras reiniciar API y Worker, la cuenta de prueba recuperó el cuento editado, la Biblioteca y los archivos PNG y FLAC con el mismo SHA-256. Las pruebas de ejecución se registran en el Sprint 2.
 5. El APK Android abrió la Biblioteca conectada en el emulador Pixel 8. También documentamos la lectura con AR en un teléfono Android durante el Sprint 2.
 
-6. La revisión de Hito 3 completa la especificación táctica objetivo y la trazabilidad de interacción mediante doce recorridos por persona. Los agregados, Value Objects y handlers propuestos definen una refactorización pendiente y no modifican el estado de implementación o despliegue descrito en esta entrega.
+6. En el Hito 3 documentamos doce recorridos, seis por cada perfil de usuario. El diseño táctico define los agregados, objetos de valor y manejadores propuestos para una futura revisión del backend.
 
-7. Los [Lean UX Problem Statements](#1221-lean-ux-problem-statements) describen el tiempo que dedican las familias y los docentes a buscar, adaptar y recuperar materiales apropiados para una actividad. Integramos Z-Image Turbo para ilustrar escenas que describe el adulto y ACE-Step para acompañar los cuentos con música. En local grabamos una solicitud de imagen, el procesamiento y el resultado. El flujo web de la demo comprueba la edición, el guardado y la recuperación de ambos tipos de recursos. Estas pruebas se relacionan con las hipótesis de esfuerzo, adecuación y uso de más de un formato. La reducción de esfuerzo y la adecuación percibida se evaluarán con las tareas y los umbrales definidos en la tabla.
+7. Los [Lean UX Problem Statements](#1221-lean-ux-problem-statements) describen el tiempo que dedican las familias y los docentes a buscar, adaptar y recuperar materiales apropiados para una actividad. Integramos Z-Image Turbo para ilustrar escenas que describe el adulto y ACE-Step para crear piezas musicales que se pueden reproducir por separado durante la lectura. En local grabamos una solicitud de imagen, el procesamiento y el resultado. El flujo web de la demo comprueba la edición, el guardado y la recuperación de ambos tipos de recursos. Estas pruebas se relacionan con las hipótesis de esfuerzo, adecuación y uso de más de un formato. La reducción de esfuerzo y la adecuación percibida se evaluarán con las tareas y los umbrales definidos en la tabla.
 
-8. En Android, ARCore permite anclar el cuento a una superficie y avanzar por sus páginas. Mostramos ese recorrido en un teléfono físico. El APK conectado abrió la biblioteca desde un Pixel 8 emulado. Estas pruebas respaldan la viabilidad de la lectura aumentada y el acceso desde Android. La prueba comprueba el anclaje y el cambio de página en el dispositivo utilizado.
+8. En Android, ARCore permite anclar el cuento a una superficie y avanzar por sus páginas. Mostramos ese recorrido en un teléfono físico. El APK conectado abrió la biblioteca desde un Pixel 8 emulado. En el teléfono comprobamos el anclaje y el cambio de página durante la lectura en realidad aumentada.
 
 ### Contraste de las hipótesis Lean UX
 
@@ -5132,9 +5132,9 @@ La Landing Page de Tale Star está publicada en [GitHub Pages](https://tale-star
 | :--- | :--- |
 | Domain Layer y repositorios | 5.1–5.4 presentan modelos objetivo con raíces de agregado, Entities, Value Objects, factories, Domain Services y repositorios en Domain. Se mantienen identificados los modelos del código existente para no confundir diseño con implementación. |
 | Command Handlers y Event Handlers | Cada Application Layer especifica casos de uso, eventos, handlers, transacciones e idempotencia; los diagramas de componentes explican la colaboración. Su implementación aún requiere refactorización del backend. |
-| Flujos por User Persona | Doce objetivos para Valeria Torres y Daniela Rojas, con doce wireflows y doce user flows, pantallas, condiciones y recuperación. Prototipo correspondiente en 6.5. |
+| Flujos por User Persona | Seis objetivos para Valeria Torres y seis para Daniela Rojas, con doce wireflows y doce user flows, pantallas, condiciones y recuperación. Prototipo correspondiente en 6.5. |
 | Collaboration Insights | URL del informe, tabla de commits por autor y capturas reales de analíticos/commits en docs, frontend-web y backend. |
-| Registro y Student Outcome | Aportes por autor en TB1/TP1/Hito 3; distinción de seis commits iniciales y correcciones posteriores. Acciones y conclusiones acumulativas y párrafo del Anexo A del Statement. |
+| Registro y Student Outcome | El Registro de Versiones identifica a los autores de los cambios. El Student Outcome recoge las evidencias de las entregas anteriores y los aportes de los seis integrantes al TF. |
 | Numeración UX | Se documenta equivalencia entre la lista de Hito 3 y la numeración sin duplicados del ejemplo. |
 | Prototipos | [Recorridos web y Android en GitHub Pages](https://tale-star.github.io/docs/prototypes/applications/). Las capturas y grabaciones están en 6.5. |
 | Despliegue | Web Application en Vercel, API en Azure, registros en Supabase y APK Android conectado. Evidencias en 7.2.2.5 y 7.2.2.7. |
